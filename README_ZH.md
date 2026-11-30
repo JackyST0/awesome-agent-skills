@@ -184,6 +184,7 @@ Copy-Item -LiteralPath '.\examples\code-review' -Destination $dest -Recurse -For
 | claude-code-workflows | Skills 合集 | 生产级开发工作流，自动化质量检查 | Claude | 725 | [GitHub](https://github.com/shinpr/claude-code-workflows) |
 | obra/superpowers | Skills 合集 | 完整开发工作流（调试/TDD/代码审查/计划） | All | 330.1k | [GitHub](https://github.com/obra/superpowers) |
 | context-engineering | Skills 合集 | 上下文工程和多 Agent 架构 Skills | All | 18.5k | [GitHub](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) |
+| cli-printing-press | Skills 合集 | 根据官方文档、OpenAPI 规范或网站未公开的 API，为任意 API 生成面向 Agent 的 Go CLI、Claude Code Skill 和 MCP 服务器；配套 Skills 负责打磨、评分和发布。需要本地安装 Go | Claude/Codex | 5.1k | [GitHub](https://github.com/mvanhorn/cli-printing-press) |
 
 ### 任务与效率
 

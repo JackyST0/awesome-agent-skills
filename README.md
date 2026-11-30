@@ -157,6 +157,7 @@ Choose a section by what you want to do. The **Type** column distinguishes a sin
 | claude-code-workflows | Skills Collection | Production-grade dev workflows with quality checks. | Claude | 725 | [GitHub](https://github.com/shinpr/claude-code-workflows) |
 | obra/superpowers | Skills Collection | Complete dev workflow (Debug/TDD/Code Review/Planning). | All | 330.1k | [GitHub](https://github.com/obra/superpowers) |
 | context-engineering | Skills Collection | Context engineering and multi-Agent architecture. | All | 18.5k | [GitHub](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) |
+| cli-printing-press | Skills Collection | Generates agent-first Go CLIs, Claude Code skills, and MCP servers for any API from its official docs, OpenAPI spec, or a website's undocumented API; companion skills polish, score, and publish the result. Needs Go installed. | Claude/Codex | 5.1k | [GitHub](https://github.com/mvanhorn/cli-printing-press) |
 
 ### Tasks and Productivity
 
