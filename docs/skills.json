@@ -1,283 +1,36 @@
 [
   {
-    "name": "Agent Skills Open Standard",
-    "nameZh": "Agent Skills 开放标准",
-    "desc": "Agent Skills 官方规范文档",
-    "descEn": "Official Agent Skills specification",
-    "stars": "-",
-    "platform": "all",
-    "category": "official",
-    "url": "https://skill.md"
-  },
-  {
-    "name": "Agent Skills Specification",
-    "nameZh": "Agent Skills 规范",
-    "desc": "SKILL.md 格式规范",
-    "descEn": "SKILL.md format specification",
-    "stars": "-",
-    "platform": "all",
-    "category": "official",
-    "url": "https://agentskills.io/specification"
-  },
-  {
-    "name": "agentskills/agentskills",
-    "nameZh": "agentskills/agentskills",
-    "desc": "Agent Skills 官方规范与文档仓库",
-    "descEn": "Official Agent Skills specification and documentation repository",
-    "stars": "27.3k",
-    "platform": "all",
-    "category": "official",
-    "url": "https://github.com/agentskills/agentskills"
-  },
-  {
-    "name": "anthropics/skills",
-    "nameZh": "anthropics/skills",
-    "desc": "Anthropic 官方 Agent Skills 仓库",
-    "descEn": "Official Anthropic Agent Skills repository",
-    "stars": "195.5k",
-    "platform": "all",
-    "category": "official",
-    "url": "https://github.com/anthropics/skills"
-  },
-  {
-    "name": "GitHub Docs: About agent skills",
-    "nameZh": "GitHub Docs: About agent skills",
-    "desc": "GitHub 官方 agent skills 概览，涵盖支持的宿主环境与 gh skill",
-    "descEn": "GitHub official overview of agent skills, supported hosts, and gh skill",
-    "stars": "-",
-    "platform": "copilot",
-    "category": "official",
-    "url": "https://docs.github.com/en/copilot/concepts/agents/about-agent-skills"
-  },
-  {
-    "name": "GitHub Docs: Adding agent skills for GitHub Copilot",
-    "nameZh": "GitHub Docs: Adding agent skills for GitHub Copilot",
-    "desc": "GitHub 官方创建、安装与发布 agent skills 指南",
-    "descEn": "GitHub official guide for creating, installing, and publishing agent skills",
-    "stars": "-",
-    "platform": "copilot",
-    "category": "official",
-    "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/add-skills"
-  },
-  {
-    "name": "GitHub CLI: gh skill",
-    "nameZh": "GitHub CLI: gh skill",
-    "desc": "GitHub CLI 官方 Skills 命令，用于发现、安装、更新和发布 Agent Skills",
-    "descEn": "Official GitHub CLI commands for discovering, installing, updating, and publishing Agent Skills",
-    "stars": "-",
-    "platform": "all",
-    "category": "official",
-    "url": "https://cli.github.com/manual/gh_skill"
-  },
-  {
-    "name": "VS Code Docs: Use Agent Skills in VS Code",
-    "nameZh": "VS Code Docs: Use Agent Skills in VS Code",
-    "desc": "VS Code 官方 Agent Skills 使用指南，面向 GitHub Copilot in VS Code",
-    "descEn": "Official VS Code guide for using Agent Skills with GitHub Copilot",
-    "stars": "-",
-    "platform": "copilot",
-    "category": "official",
-    "url": "https://code.visualstudio.com/docs/copilot/customization/agent-skills"
-  },
-  {
-    "name": "vercel-labs/skills",
-    "nameZh": "vercel-labs/skills",
-    "desc": "Vercel 官方 Skills CLI 工具（npx skills add）",
-    "descEn": "Vercel official Skills CLI tool",
-    "stars": "39.5k",
-    "platform": "all",
-    "category": "official",
-    "url": "https://github.com/vercel-labs/add-skill"
-  },
-  {
     "name": "microsoft/skills",
     "nameZh": "microsoft/skills",
-    "desc": "微软官方 131 个 Azure SDK Skills",
-    "descEn": "Microsoft official 131 Azure SDK Skills",
-    "stars": "3.2k",
-    "platform": "all",
-    "category": "official",
-    "url": "https://github.com/microsoft/agent-skills"
-  },
-  {
-    "name": "microsoft/azure-skills",
-    "nameZh": "microsoft/azure-skills",
-    "desc": "微软官方 Azure Skills 插件，内置 MCP 配置与 20 个 Azure 技能",
-    "descEn": "Official Azure skills plugin with MCP server configurations and 20 curated Azure skills",
-    "stars": "1.6k",
-    "platform": "all",
-    "category": "official",
-    "url": "https://github.com/microsoft/azure-skills"
-  },
-  {
-    "name": "OpenAI Codex: Agent Skills",
-    "nameZh": "OpenAI Codex: Agent Skills",
-    "desc": "OpenAI 官方 Codex Agent Skills 使用指南，覆盖 CLI、IDE 扩展和 Codex app",
-    "descEn": "OpenAI official guide for using Agent Skills in Codex CLI, IDE extension, and Codex app",
-    "stars": "-",
-    "platform": "codex",
-    "category": "official",
-    "url": "https://developers.openai.com/codex/skills"
+    "desc": "微软为使用 Azure SDK 提供的 Skills 合集",
+    "descEn": "Microsoft's collection of skills for working with Azure SDKs",
+    "stars": "3.3k",
+    "platform": "claude/copilot/opencode",
+    "category": "devtools",
+    "entryType": "collection",
+    "url": "https://github.com/microsoft/skills"
   },
   {
     "name": "GitHub Awesome Copilot",
     "nameZh": "github/awesome-copilot",
-    "desc": "GitHub 官方 Copilot 资源合集",
-    "descEn": "Official Copilot resources collection",
-    "stars": "41.2k",
+    "desc": "GitHub Copilot 的可复用 Skills，每个 Skill 都有独立目录",
+    "descEn": "Reusable skills for GitHub Copilot, with a separate directory for each skill",
+    "stars": "41.7k",
     "platform": "copilot",
-    "category": "official",
-    "url": "https://github.com/github/awesome-copilot"
+    "category": "devtools",
+    "entryType": "collection",
+    "url": "https://github.com/github/awesome-copilot/tree/main/skills"
   },
   {
-    "name": "Agent Skills Index",
-    "nameZh": "Agent Skills 索引",
-    "desc": "社区 Skills 搜索引擎",
-    "descEn": "Community Skills search engine",
-    "stars": "-",
-    "platform": "all",
-    "category": "official",
-    "url": "https://agent-skills.md"
-  },
-  {
-    "name": "Skills Leaderboard",
-    "nameZh": "Skills 排行榜",
-    "desc": "开放 Agent Skills 生态目录",
-    "descEn": "Open Agent Skills ecosystem directory",
-    "stars": "-",
-    "platform": "all",
-    "category": "official",
-    "url": "https://skills.sh"
-  },
-  {
-    "name": "Tencent SkillHub",
-    "nameZh": "腾讯 SkillHub",
-    "desc": "腾讯 Skills 社区，收录 1.3 万+ 技能，国内镜像加速",
-    "descEn": "Tencent's Skills community with 13k+ skills, optimized for Chinese users",
-    "stars": "-",
-    "platform": "all",
-    "category": "official",
-    "url": "https://skillhub.tencent.com"
-  },
-  {
-    "name": "ClawHub",
-    "nameZh": "ClawHub",
-    "desc": "OpenClaw 官方 Skills 注册中心",
-    "descEn": "OpenClaw's public skills registry for discovering and sharing skills",
-    "stars": "-",
-    "platform": "openclaw",
-    "category": "official",
-    "url": "https://docs.openclaw.ai/skills"
-  },
-  {
-    "name": "Kling AI Plugin Skill (Global)",
-    "nameZh": "Kling AI Plugin Skill (Global)",
-    "desc": "官方图像与视频生成和任务查询 Skill。使用对应地区的 OAuth 账号和积分。安装时会运行 postinstall 脚本，在本地注册共用的 kling-plugin CLI",
-    "descEn": "Official image and video generation and task-tracking Skill. A China npm package is also available. Use an OAuth account and credits for the corresponding region. Installation runs a postinstall script to register the shared kling-plugin CLI locally",
-    "stars": "-",
-    "platform": "all",
-    "category": "official",
-    "url": "https://www.npmjs.com/package/@klingai/plugin-global"
-  },
-  {
-    "name": "awesome-cursorrules",
-    "nameZh": "awesome-cursorrules",
-    "desc": "最全面的 Cursor Rules 合集",
-    "descEn": "The most comprehensive Cursor Rules collection",
-    "stars": "41.2k",
-    "platform": "cursor",
-    "category": "collection",
-    "url": "https://github.com/PatrickJS/awesome-cursorrules"
-  },
-  {
-    "name": "heilcheng/awesome-agent-skills",
-    "nameZh": "heilcheng/awesome-agent-skills",
-    "desc": "社区维护的 Agent Skills 导航，聚焦工程团队实际使用的真实 Skills",
-    "descEn": "Community-curated Agent Skills directory focused on real-world skills used by engineering teams",
-    "stars": "6.4k",
-    "platform": "all",
-    "category": "collection",
-    "url": "https://github.com/heilcheng/awesome-agent-skills"
-  },
-  {
-    "name": "ComposioHQ/awesome-claude-skills",
-    "nameZh": "ComposioHQ/awesome-claude-skills",
-    "desc": "Composio 维护的 Claude Skills 合集",
-    "descEn": "Claude Skills collection by Composio",
-    "stars": "79.6k",
-    "platform": "claude",
-    "category": "collection",
-    "url": "https://github.com/ComposioHQ/awesome-claude-skills"
-  },
-  {
-    "name": "awesome-claude-code",
-    "nameZh": "awesome-claude-code",
-    "desc": "Claude Code skills/hooks/插件合集",
-    "descEn": "Claude Code skills/hooks/plugins collection",
-    "stars": "58.1k",
-    "platform": "claude",
-    "category": "collection",
-    "url": "https://github.com/hesreallyhim/awesome-claude-code"
-  },
-  {
-    "name": "openskills",
-    "nameZh": "openskills",
-    "desc": "通用 Skills 加载器（npm 安装）",
-    "descEn": "Universal Skills loader (npm install)",
-    "stars": "10.8k",
-    "platform": "all",
-    "category": "collection",
-    "url": "https://github.com/numman-ali/openskills"
-  },
-  {
-    "name": "simonw/claude-skills",
-    "nameZh": "simonw/claude-skills",
-    "desc": "Simon Willison 的 Claude Skills 文档",
-    "descEn": "Claude Skills documentation by Simon Willison",
-    "stars": "932",
-    "platform": "claude",
-    "category": "collection",
-    "url": "https://github.com/simonw/claude-skills"
-  },
-  {
-    "name": "claude-skills-collection",
-    "nameZh": "claude-skills-collection",
-    "desc": "官方与社区 Skills 精选集合",
-    "descEn": "Curated official and community Skills",
-    "stars": "1.1k",
-    "platform": "claude",
-    "category": "collection",
-    "url": "https://github.com/abubakarsiddik31/claude-skills-collection"
-  },
-  {
-    "name": "best-skills",
-    "nameZh": "best-skills",
-    "desc": "通用高质量 Skills 合集，涵盖论文写作、开发流程、自媒体创作等",
-    "descEn": "High-quality Skills collection for paper writing, dev workflow, and content creation",
-    "stars": "3.2k",
-    "platform": "all",
-    "category": "collection",
-    "url": "https://github.com/xstongxue/best-skills"
-  },
-  {
-    "name": "skillkit",
-    "nameZh": "skillkit",
-    "desc": "跨平台 Skills 管理器，可安装、转换并同步 Skills 到 40+ Agent",
-    "descEn": "Cross-platform skills manager that installs, translates, and syncs skills across 40+ agents",
+    "name": "SkillKit methodology packs",
+    "nameZh": "SkillKit 方法集",
+    "desc": "用于调试、测试、规划和团队交接的 Skills",
+    "descEn": "Skills for debugging, testing, planning, and team handoffs",
     "stars": "1.6k",
-    "platform": "all",
-    "category": "collection",
-    "url": "https://github.com/rohitg00/skillkit"
-  },
-  {
-    "name": "youtube-skills",
-    "nameZh": "youtube-skills",
-    "desc": "面向 YouTube 的转录、视频搜索、频道浏览与播放列表 Skills，适用于 Claude Code、OpenClaw、Hermes Agent 等 Agent 运行时",
-    "descEn": "YouTube transcript, video search, channel and playlist skills for Claude Code, OpenClaw, Hermes Agent, and other agent runtimes",
-    "stars": "1.2k",
-    "platform": "openclaw",
-    "category": "collection",
-    "url": "https://github.com/ZeroPointRepo/youtube-skills"
+    "platform": "unspecified",
+    "category": "devtools",
+    "entryType": "collection",
+    "url": "https://github.com/rohitg00/skillkit/tree/main/packages/core/src/methodology/packs"
   },
   {
     "name": "oh-my-agent",
@@ -285,78 +38,31 @@
     "desc": "33 个技能和 21 个工作流，统一放在 .agents/skills，按条目软链接到 Claude Code、Codex、Cursor 等工具的技能目录；oma link --dry-run 先预览要写的文件",
     "descEn": "33 skills and 21 workflows kept in one .agents/skills folder and symlinked per skill into Claude Code, Codex, Cursor and other runtimes; oma link --dry-run previews what it will write",
     "stars": "1.5k",
-    "platform": "claude",
-    "category": "collection",
+    "platform": "cursor/claude/codex/opencode",
+    "category": "devtools",
+    "entryType": "collection",
     "url": "https://github.com/first-fluke/oh-my-agent"
-  },
-  {
-    "name": "sno-station-skills",
-    "nameZh": "sno-station-skills",
-    "desc": "面向 Claude Code 与 Codex 的 Skills 合集：两家模型互相审查、一个 Agent 用到额度上限时交给另一个接着做，以及任务委派与汇报",
-    "descEn": "Skills for Claude Code and Codex: cross-vendor peer review, handoff when one agent hits its usage limit, delegation and reporting",
-    "stars": "865",
-    "platform": "claude",
-    "category": "collection",
-    "url": "https://github.com/sno-ai/sno-station-skills"
-  },
-  {
-    "name": "laolaoshiren/claude-code-skills-zh",
-    "nameZh": "laolaoshiren/claude-code-skills-zh",
-    "desc": "面向中文开发者的 Claude Code Skills 精选集，438+ 精选 + 20 原创技能",
-    "descEn": "Curated Claude Code skills collection for Chinese developers, with 438+ curated skills and 20 original skills",
-    "stars": "911",
-    "platform": "claude",
-    "category": "collection",
-    "url": "https://github.com/laolaoshiren/claude-code-skills-zh"
-  },
-  {
-    "name": "nexscope-ai/eCommerce-Skills",
-    "nameZh": "nexscope-ai/eCommerce-Skills",
-    "desc": "面向 Amazon、Shopify、TikTok Shop 等平台的电商 Agent Skills，覆盖选品、营销与运营",
-    "descEn": "E-commerce skills for AI agents covering product research, marketing, and operations across Amazon, Shopify, TikTok Shop, and more",
-    "stars": "1.4k",
-    "platform": "all",
-    "category": "collection",
-    "url": "https://github.com/nexscope-ai/eCommerce-Skills"
-  },
-  {
-    "name": "nexscope-ai/Amazon-Skills",
-    "nameZh": "nexscope-ai/Amazon-Skills",
-    "desc": "面向亚马逊卖家的免费 Agent Skills，覆盖关键词研究、竞品分析与 Listing 诊断",
-    "descEn": "Free Amazon seller skills for keyword research, competitor analysis, listing audits, and more",
-    "stars": "871",
-    "platform": "all",
-    "category": "collection",
-    "url": "https://github.com/nexscope-ai/Amazon-Skills"
   },
   {
     "name": "addyosmani/agent-skills",
     "nameZh": "addyosmani/agent-skills",
     "desc": "面向 AI 编程代理的生产级工程技能与斜杠命令工作流",
     "descEn": "Production-grade engineering skills and slash-command workflows for AI coding agents",
-    "stars": "118.0k",
+    "stars": "121.4k",
     "platform": "all",
     "category": "devtools",
+    "entryType": "collection",
     "url": "https://github.com/addyosmani/agent-skills"
-  },
-  {
-    "name": "claude-code-security-review",
-    "nameZh": "claude-code-security-review",
-    "desc": "AI 安全审查 GitHub Action（官方）",
-    "descEn": "AI security review GitHub Action (Official)",
-    "stars": "6.9k",
-    "platform": "claude",
-    "category": "devtools",
-    "url": "https://github.com/anthropics/claude-code-security-review"
   },
   {
     "name": "trailofbits/skills",
     "nameZh": "trailofbits/skills",
     "desc": "Trail of Bits 安全研究和审计 Skills",
     "descEn": "Trail of Bits security research and audit Skills",
-    "stars": "8.2k",
+    "stars": "8.5k",
     "platform": "claude",
     "category": "devtools",
+    "entryType": "collection",
     "url": "https://github.com/trailofbits/skills"
   },
   {
@@ -367,6 +73,7 @@
     "stars": "3.3k",
     "platform": "claude",
     "category": "devtools",
+    "entryType": "single-skill",
     "url": "https://github.com/lackeyjb/playwright-skill"
   },
   {
@@ -377,6 +84,7 @@
     "stars": "3.1k",
     "platform": "all",
     "category": "devtools",
+    "entryType": "single-skill",
     "url": "https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-install"
   },
   {
@@ -387,6 +95,7 @@
     "stars": "1.5k",
     "platform": "claude",
     "category": "devtools",
+    "entryType": "single-skill",
     "url": "https://github.com/skills-directory/skill-codex"
   },
   {
@@ -394,9 +103,10 @@
     "nameZh": "claude-code-skills",
     "desc": "专业级 Skills 市场",
     "descEn": "Professional Skills marketplace",
-    "stars": "1.5k",
+    "stars": "1.6k",
     "platform": "claude",
     "category": "devtools",
+    "entryType": "collection",
     "url": "https://github.com/daymade/claude-code-skills"
   },
   {
@@ -404,9 +114,10 @@
     "nameZh": "elastic/agent-skills",
     "desc": "Elastic 官方 Skills，覆盖 Elasticsearch、Kibana、可观测性与安全工作流",
     "descEn": "Official Elastic skills for Elasticsearch, Kibana, Observability, and Security workflows",
-    "stars": "605",
+    "stars": "615",
     "platform": "all",
     "category": "devtools",
+    "entryType": "collection",
     "url": "https://github.com/elastic/agent-skills"
   },
   {
@@ -414,9 +125,10 @@
     "nameZh": "vercel-labs/agent-skills",
     "desc": "Vercel React/Web 设计最佳实践 Skills",
     "descEn": "Vercel React/Web design best practices Skills",
-    "stars": "34.1k",
+    "stars": "35.2k",
     "platform": "all",
     "category": "devtools",
+    "entryType": "collection",
     "url": "https://github.com/vercel-labs/agent-skills"
   },
   {
@@ -427,16 +139,18 @@
     "stars": "6.1k",
     "platform": "all",
     "category": "devtools",
+    "entryType": "collection",
     "url": "https://github.com/antfu/skills"
   },
   {
     "name": "Supabase Agent Skills",
     "nameZh": "supabase/agent-skills",
-    "desc": "Supabase Postgres 最佳实践 Skill",
-    "descEn": "PostgreSQL best practices Skill by Supabase",
-    "stars": "3.1k",
+    "desc": "用于 Supabase 开发和 PostgreSQL 最佳实践的 Skills",
+    "descEn": "Skills for working with Supabase and PostgreSQL",
+    "stars": "3.2k",
     "platform": "all",
     "category": "devtools",
+    "entryType": "collection",
     "url": "https://github.com/supabase/agent-skills"
   },
   {
@@ -444,9 +158,10 @@
     "nameZh": "expo/skills",
     "desc": "Expo/React Native 开发 Skills",
     "descEn": "Expo/React Native development Skills",
-    "stars": "4.2k",
+    "stars": "4.3k",
     "platform": "all",
     "category": "devtools",
+    "entryType": "collection",
     "url": "https://github.com/expo/skills"
   },
   {
@@ -454,19 +169,21 @@
     "nameZh": "browser-use/browser-use",
     "desc": "浏览器自动化 Skill",
     "descEn": "Browser automation Skill",
-    "stars": "121.1k",
+    "stars": "122.4k",
     "platform": "all",
     "category": "devtools",
-    "url": "https://github.com/browser-use/browser-use"
+    "entryType": "single-skill",
+    "url": "https://github.com/browser-use/browser-use/tree/main/skills/browser-use"
   },
   {
     "name": "code-review",
     "nameZh": "code-review",
     "desc": "智能代码审查示例 Skill",
     "descEn": "Smart code review example Skill",
-    "stars": "669",
+    "stars": "673",
     "platform": "all",
     "category": "devtools",
+    "entryType": "single-skill",
     "url": "https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/code-review"
   },
   {
@@ -474,9 +191,10 @@
     "nameZh": "git-commit",
     "desc": "Git 提交信息生成示例 Skill",
     "descEn": "Git commit message generator Skill",
-    "stars": "669",
+    "stars": "673",
     "platform": "all",
     "category": "devtools",
+    "entryType": "single-skill",
     "url": "https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/git-commit"
   },
   {
@@ -484,9 +202,10 @@
     "nameZh": "unit-test-generator",
     "desc": "单元测试自动生成 Skill",
     "descEn": "Unit test auto-generator Skill",
-    "stars": "669",
+    "stars": "673",
     "platform": "all",
     "category": "devtools",
+    "entryType": "single-skill",
     "url": "https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/unit-test-generator"
   },
   {
@@ -494,9 +213,10 @@
     "nameZh": "api-doc-generator",
     "desc": "API 文档生成 Skill",
     "descEn": "API documentation generator Skill",
-    "stars": "669",
+    "stars": "673",
     "platform": "all",
     "category": "devtools",
+    "entryType": "single-skill",
     "url": "https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/api-doc-generator"
   },
   {
@@ -504,9 +224,10 @@
     "nameZh": "debug-helper",
     "desc": "代码调试助手 Skill",
     "descEn": "Code debugging assistant Skill",
-    "stars": "669",
+    "stars": "673",
     "platform": "all",
     "category": "devtools",
+    "entryType": "single-skill",
     "url": "https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/debug-helper"
   },
   {
@@ -514,9 +235,10 @@
     "nameZh": "birdview",
     "desc": "根据源码生成带证据的架构与约束视图，在实现前审查修改范围，并记录实际验证结果",
     "descEn": "Generate evidence-linked architecture and constraint maps, review planned change scope before implementation, and record verification results",
-    "stars": "689",
+    "stars": "710",
     "platform": "claude/codex",
     "category": "devtools",
+    "entryType": "single-skill",
     "url": "https://github.com/Qiuner/birdview"
   },
   {
@@ -524,9 +246,10 @@
     "nameZh": "task-observer",
     "desc": "观察工作会话，记录 Skills 失效之处，并将修正转化为 Skills 改进建议",
     "descEn": "Watches work sessions, logs where skills fail, and turns the corrections into proposed skill improvements",
-    "stars": "3.9k",
+    "stars": "4.1k",
     "platform": "claude",
     "category": "devtools",
+    "entryType": "single-skill",
     "url": "https://github.com/rebelytics/one-skill-to-rule-them-all"
   },
   {
@@ -534,9 +257,10 @@
     "nameZh": "reverse-engineer-anything",
     "desc": "用 REA CLI/MCP 分析二进制与 JavaScript/Electron 应用并保留证据；原生深度分析需自备 Hopper、Ghidra 或 IDA",
     "descEn": "Inspect shipped binaries and JavaScript/Electron apps using REA CLI/MCP evidence; deep native analysis needs separately installed Hopper, Ghidra, or IDA",
-    "stars": "462.3k",
+    "stars": "483.7k",
     "platform": "codex",
     "category": "devtools",
+    "entryType": "single-skill",
     "url": "https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything"
   },
   {
@@ -544,49 +268,142 @@
     "nameZh": "claude-code-workflows",
     "desc": "生产级开发工作流，自动化质量检查",
     "descEn": "Production-grade dev workflows with quality checks",
-    "stars": "717",
+    "stars": "725",
     "platform": "claude",
-    "category": "productivity",
+    "category": "devtools",
+    "entryType": "collection",
     "url": "https://github.com/shinpr/claude-code-workflows"
-  },
-  {
-    "name": "alirezarezvani/claude-skills",
-    "nameZh": "alirezarezvani/claude-skills",
-    "desc": "20+ 生产力工具，含 8 个专家 Agent",
-    "descEn": "20+ productivity tools with 8 expert Agents",
-    "stars": "29.9k",
-    "platform": "claude",
-    "category": "productivity",
-    "url": "https://github.com/alirezarezvani/claude-skills"
-  },
-  {
-    "name": "claude-code-skill-factory",
-    "nameZh": "claude-code-skill-factory",
-    "desc": "Skills 工厂，批量生成和部署 Skills",
-    "descEn": "Skills factory for batch generation and deployment",
-    "stars": "901",
-    "platform": "claude",
-    "category": "productivity",
-    "url": "https://github.com/alirezarezvani/claude-code-skill-factory"
   },
   {
     "name": "obra/superpowers",
     "nameZh": "obra/superpowers",
     "desc": "完整开发工作流（调试/TDD/代码审查/计划）",
     "descEn": "Complete dev workflow (Debug/TDD/Code Review/Planning)",
-    "stars": "318.1k",
+    "stars": "330.1k",
+    "platform": "all",
+    "category": "devtools",
+    "entryType": "collection",
+    "url": "https://github.com/obra/superpowers"
+  },
+  {
+    "name": "context-engineering",
+    "nameZh": "context-engineering",
+    "desc": "上下文工程和多 Agent 架构 Skills",
+    "descEn": "Context engineering and multi-Agent architecture",
+    "stars": "18.5k",
+    "platform": "all",
+    "category": "devtools",
+    "entryType": "collection",
+    "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering"
+  },
+  {
+    "name": "anthropics/skills",
+    "nameZh": "anthropics/skills",
+    "desc": "Anthropic 的文档处理、设计等 Skills",
+    "descEn": "Anthropic's skills for document processing, design, and other tasks",
+    "stars": "202.4k",
+    "platform": "claude",
+    "category": "productivity",
+    "entryType": "collection",
+    "url": "https://github.com/anthropics/skills"
+  },
+  {
+    "name": "ComposioHQ/awesome-claude-skills",
+    "nameZh": "ComposioHQ/awesome-claude-skills",
+    "desc": "Composio 维护的 Claude Skills 合集",
+    "descEn": "Claude Skills collection by Composio",
+    "stars": "80.6k",
+    "platform": "cursor/claude/codex",
+    "category": "productivity",
+    "entryType": "collection",
+    "url": "https://github.com/ComposioHQ/awesome-claude-skills"
+  },
+  {
+    "name": "best-skills",
+    "nameZh": "best-skills",
+    "desc": "通用高质量 Skills 合集，涵盖论文写作、开发流程、自媒体创作等",
+    "descEn": "High-quality Skills collection for paper writing, dev workflow, and content creation",
+    "stars": "3.2k",
+    "platform": "cursor/claude/codex/openclaw",
+    "category": "productivity",
+    "entryType": "collection",
+    "url": "https://github.com/xstongxue/best-skills"
+  },
+  {
+    "name": "Skill Factory collection",
+    "nameZh": "Skill Factory 合集",
+    "desc": "可直接用于 AWS 架构设计、应用商店优化等任务的 Skills",
+    "descEn": "Ready-to-use skills for AWS architecture, app store optimization, and other workflows",
+    "stars": "918",
+    "platform": "claude",
+    "category": "productivity",
+    "entryType": "collection",
+    "url": "https://github.com/alirezarezvani/claude-code-skill-factory/tree/dev/generated-skills"
+  },
+  {
+    "name": "sno-station-skills",
+    "nameZh": "sno-station-skills",
+    "desc": "面向 Claude Code 与 Codex 的 Skills 合集：两家模型互相审查、一个 Agent 用到额度上限时交给另一个接着做，以及任务委派与汇报",
+    "descEn": "Skills for Claude Code and Codex: cross-vendor peer review, handoff when one agent hits its usage limit, delegation and reporting",
+    "stars": "875",
+    "platform": "cursor/claude/codex/openclaw",
+    "category": "productivity",
+    "entryType": "collection",
+    "url": "https://github.com/sno-ai/sno-station-skills"
+  },
+  {
+    "name": "laolaoshiren/claude-code-skills-zh",
+    "nameZh": "laolaoshiren/claude-code-skills-zh",
+    "desc": "面向中文开发者的 Claude Code Skills 精选集，438+ 精选 + 20 原创技能",
+    "descEn": "Curated Claude Code skills collection for Chinese developers, with 438+ curated skills and 20 original skills",
+    "stars": "928",
+    "platform": "cursor/claude/codex",
+    "category": "productivity",
+    "entryType": "collection",
+    "url": "https://github.com/laolaoshiren/claude-code-skills-zh"
+  },
+  {
+    "name": "nexscope-ai/eCommerce-Skills",
+    "nameZh": "nexscope-ai/eCommerce-Skills",
+    "desc": "面向 Amazon、Shopify、TikTok Shop 等平台的电商 Agent Skills，覆盖选品、营销与运营",
+    "descEn": "E-commerce skills for AI agents covering product research, marketing, and operations across Amazon, Shopify, TikTok Shop, and more",
+    "stars": "1.6k",
     "platform": "all",
     "category": "productivity",
-    "url": "https://github.com/obra/superpowers"
+    "entryType": "collection",
+    "url": "https://github.com/nexscope-ai/eCommerce-Skills"
+  },
+  {
+    "name": "nexscope-ai/Amazon-Skills",
+    "nameZh": "nexscope-ai/Amazon-Skills",
+    "desc": "面向亚马逊卖家的免费 Agent Skills，覆盖关键词研究、竞品分析与 Listing 诊断",
+    "descEn": "Free Amazon seller skills for keyword research, competitor analysis, listing audits, and more",
+    "stars": "917",
+    "platform": "all",
+    "category": "productivity",
+    "entryType": "collection",
+    "url": "https://github.com/nexscope-ai/Amazon-Skills"
+  },
+  {
+    "name": "alirezarezvani/claude-skills",
+    "nameZh": "alirezarezvani/claude-skills",
+    "desc": "20+ 生产力工具，含 8 个专家 Agent",
+    "descEn": "20+ productivity tools with 8 expert Agents",
+    "stars": "30.7k",
+    "platform": "claude",
+    "category": "productivity",
+    "entryType": "collection",
+    "url": "https://github.com/alirezarezvani/claude-skills"
   },
   {
     "name": "planning-with-files",
     "nameZh": "planning-with-files",
     "desc": "基于文件的持久化规划，包含任务计划、研究发现、进度跟踪和会话恢复",
     "descEn": "Persistent file-based planning with task plans, findings, progress tracking, and session recovery for long-running agent work",
-    "stars": "28.1k",
+    "stars": "28.3k",
     "platform": "all",
     "category": "productivity",
+    "entryType": "single-skill",
     "url": "https://github.com/OthmanAdi/planning-with-files"
   },
   {
@@ -594,9 +411,10 @@
     "nameZh": "coreyhaines31/marketingskills",
     "desc": "营销 Skills（SEO/文案/CRO/广告）",
     "descEn": "Marketing Skills (SEO/Copywriting/CRO/Ads)",
-    "stars": "60.6k",
+    "stars": "63.5k",
     "platform": "all",
     "category": "productivity",
+    "entryType": "collection",
     "url": "https://github.com/coreyhaines31/marketingskills"
   },
   {
@@ -604,9 +422,10 @@
     "nameZh": "changelog-generator",
     "desc": "从 Git 提交自动生成 Changelog",
     "descEn": "Generate changelogs from Git commits",
-    "stars": "79.6k",
+    "stars": "80.6k",
     "platform": "claude",
     "category": "productivity",
+    "entryType": "single-skill",
     "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/changelog-generator"
   },
   {
@@ -614,9 +433,10 @@
     "nameZh": "new-term-radar",
     "desc": "发现 X、Hugging Face、GitHub 和 sitemap 上刚出现的 AI 模型、产品和仓库名，用 Google Ads 搜索量和 DataForSEO Trends（对 Google 搜索热度的估算）给背后的搜索词排优先级。3 个 Skill 和一个 MCP 服务器；需要 AIsa API key，可选的 GoAnyAPI key 会加上 Google Trends 相关搜索和分国家的趋势",
     "descEn": "Spots new AI model, product and repo names on X, Hugging Face, GitHub and sitemaps, then ranks the search terms behind them by Google Ads volume and DataForSEO Trends (an estimate of Google search interest). Three skills and an MCP server; needs an AIsa API key, and an optional GoAnyAPI key adds Google Trends related queries and country-level trend series",
-    "stars": "2.2k",
+    "stars": "2.3k",
     "platform": "all",
     "category": "productivity",
+    "entryType": "collection",
     "url": "https://github.com/zhuyansen/new-term-radar"
   },
   {
@@ -624,9 +444,10 @@
     "nameZh": "answer-me-with-html",
     "desc": "回答难题时输出一页可离线打开的 HTML：模型只写 Markdown 草稿，由内置 CLI 渲染",
     "descEn": "Agent skill that writes the answer as a Markdown draft and renders one offline HTML page, using about 1/8 of the output tokens",
-    "stars": "6.3k",
+    "stars": "6.7k",
     "platform": "cursor/claude/codex/opencode",
     "category": "productivity",
+    "entryType": "single-skill",
     "url": "https://github.com/QingYunA/answer-me-with-html"
   },
   {
@@ -634,10 +455,33 @@
     "nameZh": "career-ops",
     "desc": "开源的 AI 求职智能体：扫描公司招聘页面，对照你的简历为每个职位打 1-5 分，定制 ATS 友好的简历并跟踪申请；每份申请都由你自己提交。无遥测，简历只发送给你选择的 AI 服务",
     "descEn": "Open-source AI job search agent for Claude Code, Codex and OpenCode: scans company career pages, scores each job posting 1-5 against your CV, tailors an ATS-friendly resume and tracks applications; you submit every application yourself. No telemetry; your CV goes only to the AI provider you choose. Website",
-    "stars": "82.8k",
+    "stars": "85.6k",
     "platform": "claude/codex/opencode",
     "category": "productivity",
+    "entryType": "single-skill",
     "url": "https://github.com/career-ops-hq/career-ops"
+  },
+  {
+    "name": "last30days",
+    "nameZh": "last30days",
+    "desc": "调研任意话题在过去 30 天内的 Reddit、X、YouTube、TikTok、Hacker News、Polymarket、GitHub 和网页讨论，按真实互动数据（点赞、投票、预测市场赔率）排序，生成一份带引用的简报。Reddit、Hacker News、Polymarket 和 GitHub 无需配置",
+    "descEn": "Researches any topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web from the last 30 days, ranks results by real engagement (upvotes, likes, prediction-market odds), and writes one cited brief. Reddit, Hacker News, Polymarket and GitHub need no setup",
+    "stars": "77.7k",
+    "platform": "all",
+    "category": "productivity",
+    "entryType": "single-skill",
+    "url": "https://github.com/mvanhorn/last30days-skill"
+  },
+  {
+    "name": "microsoft/azure-skills",
+    "nameZh": "microsoft/azure-skills",
+    "desc": "用于 Azure 服务部署、故障排查与运维的 Skills",
+    "descEn": "Skills for provisioning, troubleshooting, and operating Azure services",
+    "stars": "1.7k",
+    "platform": "cursor/claude/copilot/codex/opencode",
+    "category": "devops",
+    "entryType": "collection",
+    "url": "https://github.com/microsoft/azure-skills"
   },
   {
     "name": "claudekit-skills",
@@ -647,26 +491,29 @@
     "stars": "2.2k",
     "platform": "claude",
     "category": "devops",
+    "entryType": "collection",
     "url": "https://github.com/mrgoonie/claudekit-skills"
   },
   {
-    "name": "context-engineering",
-    "nameZh": "context-engineering",
-    "desc": "上下文工程和多 Agent 架构 Skills",
-    "descEn": "Context engineering and multi-Agent architecture",
-    "stars": "18.4k",
-    "platform": "all",
+    "name": "youtube-skills",
+    "nameZh": "youtube-skills",
+    "desc": "面向 YouTube 的转录、视频搜索、频道浏览与播放列表 Skills，适用于 Claude Code、OpenClaw、Hermes Agent 等 Agent 运行时",
+    "descEn": "YouTube transcript, video search, channel and playlist skills for Claude Code, OpenClaw, Hermes Agent, and other agent runtimes",
+    "stars": "1.2k",
+    "platform": "cursor/claude/codex/openclaw",
     "category": "data",
-    "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering"
+    "entryType": "collection",
+    "url": "https://github.com/ZeroPointRepo/youtube-skills"
   },
   {
     "name": "kordoc",
     "nameZh": "kordoc",
     "desc": "韩国文档（HWP/HWPX/PDF）转 Markdown、表单填写与 HWPX 生成 Skill",
     "descEn": "Korean document (HWP/HWPX/PDF) to Markdown conversion, form filling, and HWPX generation Skill",
-    "stars": "3.0k",
+    "stars": "3.2k",
     "platform": "claude",
     "category": "data",
+    "entryType": "single-skill",
     "url": "https://github.com/chrisryugj/kordoc/tree/main/plugins/kordoc/skills/kordoc"
   },
   {
@@ -674,9 +521,10 @@
     "nameZh": "jiangshan-atlas",
     "desc": "中国历史地图与古诗地名、人物轨迹定位可视化 Skill",
     "descEn": "Interactive Chinese historical atlas Skill for locating ancient places, classical poems, and figure trajectories",
-    "stars": "6.3k",
+    "stars": "9.7k",
     "platform": "all",
     "category": "data",
+    "entryType": "single-skill",
     "url": "https://github.com/DeanChensj/jiangshan-map/tree/main/skills/jiangshan-atlas"
   },
   {
@@ -684,9 +532,10 @@
     "nameZh": "ava",
     "desc": "连接文件和数据库，复用业务口径，核对查询结果并生成交互图表",
     "descEn": "Analyze files and databases, reuse business definitions, verify calculations, and generate interactive charts",
-    "stars": "1.6k",
+    "stars": "1.7k",
     "platform": "claude/codex",
     "category": "data",
+    "entryType": "single-skill",
     "url": "https://github.com/antvis/AVA/tree/ai/skills/ava"
   },
   {
@@ -694,9 +543,10 @@
     "nameZh": "doc-coauthoring",
     "desc": "文档协作撰写 Skill",
     "descEn": "Document co-authoring Skill",
-    "stars": "195.5k",
+    "stars": "202.4k",
     "platform": "claude",
     "category": "writing",
+    "entryType": "single-skill",
     "url": "https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring"
   },
   {
@@ -704,9 +554,10 @@
     "nameZh": "internal-comms",
     "desc": "内部沟通文档生成 Skill",
     "descEn": "Internal communications generation Skill",
-    "stars": "195.5k",
+    "stars": "202.4k",
     "platform": "claude",
     "category": "writing",
+    "entryType": "single-skill",
     "url": "https://github.com/anthropics/skills/tree/main/skills/internal-comms"
   },
   {
@@ -714,9 +565,10 @@
     "nameZh": "docx",
     "desc": "Word 文档读写处理 Skill",
     "descEn": "Word document processing Skill",
-    "stars": "195.5k",
+    "stars": "202.4k",
     "platform": "claude",
     "category": "writing",
+    "entryType": "single-skill",
     "url": "https://github.com/anthropics/skills/tree/main/skills/docx"
   },
   {
@@ -724,9 +576,10 @@
     "nameZh": "pdf",
     "desc": "PDF 文档处理 Skill",
     "descEn": "Portable document format processing Skill",
-    "stars": "195.5k",
+    "stars": "202.4k",
     "platform": "claude",
     "category": "writing",
+    "entryType": "single-skill",
     "url": "https://github.com/anthropics/skills/tree/main/skills/pdf"
   },
   {
@@ -734,9 +587,10 @@
     "nameZh": "pptx",
     "desc": "PPT 演示文稿生成 Skill",
     "descEn": "PowerPoint presentation generator Skill",
-    "stars": "195.5k",
+    "stars": "202.4k",
     "platform": "claude",
     "category": "writing",
+    "entryType": "single-skill",
     "url": "https://github.com/anthropics/skills/tree/main/skills/pptx"
   },
   {
@@ -744,9 +598,10 @@
     "nameZh": "xlsx",
     "desc": "Excel 表格处理 Skill",
     "descEn": "Excel spreadsheet processing Skill",
-    "stars": "195.5k",
+    "stars": "202.4k",
     "platform": "claude",
     "category": "writing",
+    "entryType": "single-skill",
     "url": "https://github.com/anthropics/skills/tree/main/skills/xlsx"
   },
   {
@@ -754,9 +609,10 @@
     "nameZh": "frontend-design",
     "desc": "前端 UI 设计 Skill",
     "descEn": "Frontend UI design Skill",
-    "stars": "195.5k",
+    "stars": "202.4k",
     "platform": "claude",
     "category": "design",
+    "entryType": "single-skill",
     "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design"
   },
   {
@@ -764,9 +620,10 @@
     "nameZh": "brand-guidelines",
     "desc": "品牌设计规范 Skill",
     "descEn": "Brand design guidelines Skill",
-    "stars": "195.5k",
+    "stars": "202.4k",
     "platform": "claude",
     "category": "design",
+    "entryType": "single-skill",
     "url": "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines"
   },
   {
@@ -774,9 +631,10 @@
     "nameZh": "canvas-design",
     "desc": "Canvas 画布设计 Skill",
     "descEn": "Canvas design Skill",
-    "stars": "195.5k",
+    "stars": "202.4k",
     "platform": "claude",
     "category": "design",
+    "entryType": "single-skill",
     "url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design"
   },
   {
@@ -784,9 +642,10 @@
     "nameZh": "theme-factory",
     "desc": "主题样式工厂 Skill",
     "descEn": "Theme style factory Skill",
-    "stars": "195.5k",
+    "stars": "202.4k",
     "platform": "claude",
     "category": "design",
+    "entryType": "single-skill",
     "url": "https://github.com/anthropics/skills/tree/main/skills/theme-factory"
   },
   {
@@ -794,9 +653,10 @@
     "nameZh": "algorithmic-art",
     "desc": "算法艺术生成 Skill",
     "descEn": "Algorithmic art generation Skill",
-    "stars": "195.5k",
+    "stars": "202.4k",
     "platform": "claude",
     "category": "design",
+    "entryType": "single-skill",
     "url": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art"
   },
   {
@@ -804,9 +664,10 @@
     "nameZh": "slack-gif-creator",
     "desc": "Slack GIF 创建 Skill",
     "descEn": "Slack GIF creator Skill",
-    "stars": "195.5k",
+    "stars": "202.4k",
     "platform": "claude",
     "category": "design",
+    "entryType": "single-skill",
     "url": "https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator"
   }
 ]
