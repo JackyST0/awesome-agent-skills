@@ -669,5 +669,16 @@
     "category": "design",
     "entryType": "single-skill",
     "url": "https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator"
+  },
+  {
+    "name": "heygen-com/hyperframes",
+    "nameZh": "heygen-com/hyperframes",
+    "desc": "用编码 Agent 以 HTML、CSS 和 GSAP 制作视频，并迁移 Remotion 项目的 Skills 合集",
+    "descEn": "Skills for creating videos from HTML, CSS and GSAP with a coding agent, and migrating Remotion projects",
+    "stars": "93.4k",
+    "platform": "cursor/claude/copilot/codex/opencode/gemini",
+    "category": "design",
+    "entryType": "collection",
+    "url": "https://github.com/heygen-com/hyperframes/tree/main/skills"
   }
 ]
