@@ -6,7 +6,9 @@
 
 ## 中文
 
-感谢你对 Awesome Agent Skills 的贡献兴趣！
+本仓库只收录 Skill 和合集的源码链接，不接收 Skill 文件或安装教程。安装方式、依赖和权限要求请以上游项目的说明为准。
+
+目录中原先随仓库发布的 5 个示例链接到 [v1.1.0](https://github.com/JackyST0/awesome-agent-skills/releases/tag/v1.1.0)，因为 `main` 不再包含这些文件。
 
 ### 如何贡献
 
@@ -43,7 +45,7 @@
 
 - [ ] 优先收录开源项目
 - [ ] 提供中英文描述
-- [ ] 包含使用示例
+- [ ] 优先选择上游提供使用示例的 Skill
 - [ ] 产品集成请注明所需账号、付费服务或本地依赖
 - [ ] 第三方托管试用 / Demo 入口需要清晰说明运行方式、数据处理、隐私政策和维护责任；涉及用户代码、diff、日志或凭据的外部服务通常不会直接加入 README
 
@@ -67,7 +69,7 @@
 
 #### 兼容工具
 
-只列上游明确支持、能加载该 Skill 的工具。仅在脚本中调用 Gemini API 不代表兼容 Gemini CLI；在 Cursor 中使用 Claude 模型也不代表兼容 Claude Code。只有安装方式不同时，才在安装指南中区分入口，不给条目自动添加标签。
+只列上游明确支持、能加载该 Skill 的工具。仅在脚本中调用 Gemini API 不代表兼容 Gemini CLI；在 Cursor 中使用 Claude 模型也不代表兼容 Claude Code。
 
 - 请使用[工具清单](docs/platforms.json)中的产品全称，多个工具用 ` / ` 分隔。旧简写仍有效：`Claude` = Claude Code、`Codex` = OpenAI Codex、`Copilot` = GitHub Copilot、`Gemini` = Gemini CLI。
 - `All` 表示上游明确支持目录中的所有工具；上游未注明时填 `—`，不要根据名称或安装目录推断。
@@ -122,16 +124,9 @@ npm ci
 npm run check
 ```
 
-`npm run check` 会校验双语条目、搜索索引生成结果、仓库结构和安装器，不要求提交 `docs/skills.json`。
+`npm run check` 会校验双语条目和搜索索引能否生成，并检查搜索页安全、JSON 格式和 Markdown 相对链接。不需要提交 `docs/skills.json`。
 
 PR 检查通过 GitHub API 核对新增或更换链接的条目，不采用 README 里的星数。维护者可在已登录 GitHub CLI 的环境中运行 `npm run check:stars` 核查整个目录；是否真正提供可用的 Skill 仍需审核源码。
-
-### 发布流程
-
-- 公开主分支 README 中的安装版本必须始终指向已经发布的 tag。
-- 发布新版本时，在同一个提交中更新中英文 README、安装脚本示例和 `checksums.txt`。
-- 创建 tag 前运行 `npm ci`、`npm run check`、`npm run check:search-index` 和 `git diff --check`。
-- 从上述提交创建并推送版本 tag；不要先发布引用尚不存在 tag 的安装说明。
 
 ### 报告问题
 
@@ -149,7 +144,9 @@ PR 检查通过 GitHub API 核对新增或更换链接的条目，不采用 READ
 
 ## English
 
-Thanks for your interest in contributing to Awesome Agent Skills!
+This directory lists skills and collections by source link. Submit a catalog entry, not skill files or an installation tutorial. The upstream project documents installation, dependencies, and required permissions.
+
+The five original examples link to [v1.1.0](https://github.com/JackyST0/awesome-agent-skills/releases/tag/v1.1.0) because their source files are no longer on `main`.
 
 ### How to Contribute
 
@@ -186,7 +183,7 @@ Thanks for your interest in contributing to Awesome Agent Skills!
 
 - [ ] Open source projects preferred
 - [ ] Provide bilingual description (English/Chinese)
-- [ ] Include usage examples
+- [ ] Prefer skills with usage examples in their upstream documentation
 - [ ] For product integrations, note any required accounts, paid services, or local dependencies
 - [ ] Third-party hosted trials / demos should clearly document runtime behavior, data handling, privacy policy, and maintenance responsibility; external services that process user code, diffs, logs, or credentials are generally not linked directly from the README
 
@@ -210,7 +207,7 @@ Every use case uses the same six columns. Names and descriptions may be translat
 
 #### Compatible Tools
 
-List only tools the upstream project documents as able to load the skill. Calling the Gemini API does not establish Gemini CLI support, and using a Claude model in Cursor does not establish Claude Code support. Document different installation paths in the installation guide; they do not confer a compatibility label.
+List only tools the upstream project documents as able to load the skill. Calling the Gemini API does not establish Gemini CLI support, and using a Claude model in Cursor does not establish Claude Code support.
 
 - Prefer full product names from the [tool list](docs/platforms.json), separated by ` / `. Existing short labels are also accepted: `Claude` = Claude Code, `Codex` = OpenAI Codex, `Copilot` = GitHub Copilot, `Gemini` = Gemini CLI.
 - Use `All` only for documented support for every catalog tool. Use `—` when the source does not specify tools; do not infer compatibility from a name or install path.
@@ -265,16 +262,9 @@ npm ci
 npm run check
 ```
 
-`npm run check` validates the bilingual entries, search-index generation, repository structure, and installers without requiring `docs/skills.json` in the PR.
+`npm run check` validates the bilingual entries and search-index generation, and checks search-page security, JSON syntax, and relative Markdown links. You do not need to submit `docs/skills.json`.
 
 PR checks look up new or relinked entries using the GitHub API rather than the displayed star counts. Maintainers can run `npm run check:stars` with an authenticated GitHub CLI to audit the full catalog. Reviewers still verify that the linked source ships usable skills.
-
-### Release Process
-
-- Installer versions in the public default-branch READMEs must always reference an already published tag.
-- Update both READMEs, installer examples, and `checksums.txt` in the same release commit.
-- Run `npm ci`, `npm run check`, `npm run check:search-index`, and `git diff --check` before creating the tag.
-- Create and push the version tag from that exact commit; do not publish installation instructions that reference a tag that does not exist yet.
 
 ### Report Issues
 

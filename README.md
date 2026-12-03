@@ -9,20 +9,14 @@
   <img src="https://img.shields.io/github/stars/JackyST0/awesome-agent-skills?style=social" alt="GitHub Stars">
 </p>
 
-<p align="center">
-<a href="https://jackyst0.github.io/awesome-agent-skills/">Search Skills Online</a>
-</p>
-
-> Modular instruction packages that give AI coding assistants on-demand capabilities for specific tasks, working across Cursor, Claude Code, GitHub Copilot, and more.
-
 English | [简体中文](README_ZH.md)
 
-This catalog lists usable Agent Skills and collections from public GitHub repositories with **at least 512 stars**. The same [inclusion criteria](CONTRIBUTING.md) apply to first-party and community skills.
+A curated directory of Agent Skills and collections. The public GitHub repository hosting the skills must have **at least 512 stars**. First-party and community submissions follow the [same criteria](CONTRIBUTING.md#english).
+
+Browse by use case or [search the directory](https://jackyst0.github.io/awesome-agent-skills/). Check which tools a skill supports, then follow its source link for installation instructions, dependencies, and required permissions.
 
 ## Contents
 
-- [Quick Start](#quick-start)
-- [What Are Agent Skills](#what-are-agent-skills)
 - [Skills by Use Case](#skills-by-use-case)
   - [Development and Testing](#development-and-testing)
   - [Tasks and Productivity](#tasks-and-productivity)
@@ -30,103 +24,7 @@ This catalog lists usable Agent Skills and collections from public GitHub reposi
   - [Data Processing](#data-processing)
   - [Writing](#writing)
   - [Design](#design)
-
-## Quick Start
-
-### Quick Install (Recommended)
-
-**macOS / Linux:**
-
-```bash
-curl --fail --proto '=https' --tlsv1.2 -fsSLo install.sh https://raw.githubusercontent.com/JackyST0/awesome-agent-skills/v1.1.0/install.sh && AAS_REPOSITORY_REF=v1.1.0 bash install.sh
-```
-
-**Windows (PowerShell):**
-
-```powershell
-Invoke-WebRequest -Uri "https://raw.githubusercontent.com/JackyST0/awesome-agent-skills/v1.1.0/install.ps1" -OutFile "install.ps1"; .\install.ps1 -RepositoryRef v1.1.0
-```
-
-The stable release reference is included directly in the copy-paste command, so no prior environment setup is required. For later commands, use forms such as `AAS_REPOSITORY_REF=v1.1.0 bash install.sh -p cursor -a` or `.\install.ps1 -RepositoryRef v1.1.0 -Platform cursor -All`. The installer also includes the stable release as its default; the environment variable and parameter remain available for reviewed overrides.
-
-### Verify Before Running
-
-For environments that require checksum verification:
-
-```bash
-export AAS_REF="v1.1.0"
-base_url="https://raw.githubusercontent.com/JackyST0/awesome-agent-skills/$AAS_REF"
-curl --fail --proto '=https' --tlsv1.2 -LO "$base_url/install.sh" -LO "$base_url/checksums.txt"
-shasum -a 256 -c checksums.txt --ignore-missing
-AAS_REPOSITORY_REF="$AAS_REF" bash install.sh
-```
-
-```powershell
-$AAS_REF = "v1.1.0"
-$baseUrl = "https://raw.githubusercontent.com/JackyST0/awesome-agent-skills/$AAS_REF"
-Invoke-WebRequest -Uri "$baseUrl/install.ps1" -OutFile "install.ps1"
-Invoke-WebRequest -Uri "$baseUrl/checksums.txt" -OutFile "checksums.txt"
-$expected = (Select-String -Path checksums.txt -Pattern ' install\.ps1$').Line.Split()[0]
-if ((Get-FileHash install.ps1 -Algorithm SHA256).Hash.ToLower() -ne $expected) { throw "SHA-256 verification failed." }
-.\install.ps1 -RepositoryRef $AAS_REF
-```
-
-> Note: The installer only installs the bundled example skills from this repository's `examples/` directory. It is not a package manager for every third-party project listed below.
-
-### Manual Install
-
-To install the bundled `code-review` skill for Cursor, start at the root of this repository. If you haven't cloned it yet, run:
-
-```text
-git clone https://github.com/JackyST0/awesome-agent-skills.git
-cd awesome-agent-skills
-```
-
-**Bash (macOS / Linux / Git Bash on Windows):**
-
-```bash
-dest="$HOME/.cursor/skills"
-mkdir -p "$dest"
-cp -R examples/code-review "$dest/"
-```
-
-**Windows PowerShell:**
-
-```powershell
-$dest = Join-Path $HOME '.cursor\skills'
-New-Item -ItemType Directory -Path $dest -Force | Out-Null
-Copy-Item -LiteralPath '.\examples\code-review' -Destination $dest -Recurse -Force
-```
-
-Reinstalling overwrites files with the same name. Back up any local edits to the installed skill first.
-
-For another tool, use its directory from the [installation table](#what-are-agent-skills). For a project install, set the destination to the full path of the skills directory in the **target project or workspace**. When installing from a collection, copy the individual folder containing `SKILL.md`, not the whole collection.
-
-> In WSL, `~` normally points to your Linux home directory. If your tool runs natively on Windows, use Windows PowerShell to install into your Windows profile.
-
-> 📖 See [How to Use Agent Skills](docs/how-to-use.md) for the guide, or the [Agent Skills specification](https://agentskills.io/specification) for the `SKILL.md` format.
-
-## What Are Agent Skills
-
-Agent Skills are instruction sets, scripts, and resources that AI agents can discover and use to perform specific tasks. Each skill contains a `SKILL.md` file that tells the AI how to use it.
-
-For a manual install, choose the tool that will load `SKILL.md` and the scope you want:
-
-| Tool (where you use it) | User directory | Project or workspace directory |
-| --- | --- | --- |
-| Grok Build editor (formerly Cursor) | `~/.cursor/skills/` | `.cursor/skills/` |
-| Grok Build terminal (`grok`) | `~/.grok/skills/` | `.grok/skills/` |
-| Claude Code (CLI or local desktop Code tab) | `~/.claude/skills/` | `.claude/skills/` |
-| GitHub Copilot | `~/.copilot/skills/` | `.github/skills/` |
-| Windsurf | `~/.codeium/windsurf/skills/` | `.devin/skills/` |
-| OpenAI Codex | `~/.agents/skills/` | `.agents/skills/` |
-| OpenCode | `~/.config/opencode/skills/` | `.opencode/skills/` |
-| OpenClaw | `~/.openclaw/skills/` (shared by default) | `<workspace>/skills/` or `<workspace>/.agents/skills/` |
-| Gemini CLI | `~/.gemini/skills/` | `.gemini/skills/` |
-
-For [OpenClaw](https://docs.openclaw.ai/tools/skills), `<workspace>` is the agent's workspace. With the default workspace, this means `~/.openclaw/workspace/skills/`, not `.openclaw/skills/` inside a repository.
-
-The `Cursor` catalog label does not imply the skill has been tested in the `grok` terminal. For `grok` or Gemini CLI, use [manual installation](#manual-install); the bundled installer has no dedicated option for either.
+- [Contributing](#contributing)
 
 ## Skills by Use Case
 
@@ -152,11 +50,11 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 | Supabase Agent Skills | Skills Collection | Skills for working with Supabase and PostgreSQL. | All | 3.2k | [GitHub](https://github.com/supabase/agent-skills) |
 | Expo Skills | Skills Collection | Expo/React Native development Skills. | All | 4.3k | [GitHub](https://github.com/expo/skills) |
 | browser-use/browser-use | Single Skill | Browser automation Skill. | All | 122.4k | [GitHub](https://github.com/browser-use/browser-use/tree/main/skills/browser-use) |
-| code-review | Single Skill | Smart code review example Skill. | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/code-review) |
-| git-commit | Single Skill | Git commit message generator Skill. | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/git-commit) |
-| unit-test-generator | Single Skill | Unit test auto-generator Skill. | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/unit-test-generator) |
-| api-doc-generator | Single Skill | API documentation generator Skill. | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/api-doc-generator) |
-| debug-helper | Single Skill | Code debugging assistant Skill. | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/debug-helper) |
+| code-review | Single Skill | Smart code review example Skill. | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/code-review) |
+| git-commit | Single Skill | Git commit message generator Skill. | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/git-commit) |
+| unit-test-generator | Single Skill | Unit test auto-generator Skill. | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/unit-test-generator) |
+| api-doc-generator | Single Skill | API documentation generator Skill. | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/api-doc-generator) |
+| debug-helper | Single Skill | Code debugging assistant Skill. | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/debug-helper) |
 | birdview | Single Skill | Generate evidence-linked architecture and constraint maps, review planned change scope before implementation, and record verification results. | Claude Code / OpenAI Codex | 710 | [GitHub](https://github.com/Qiuner/birdview) |
 | task-observer | Single Skill | Watches work sessions, logs where skills fail, and turns the corrections into proposed skill improvements. | Claude Code | 4.1k | [GitHub](https://github.com/rebelytics/one-skill-to-rule-them-all) |
 | reverse-engineer-anything | Single Skill | Inspect shipped binaries and JavaScript/Electron apps using REA CLI/MCP evidence; deep native analysis needs separately installed Hopper, Ghidra, or IDA. | OpenAI Codex | 483.7k | [GitHub](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) |
@@ -225,19 +123,9 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 
 ## Contributing
 
-We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
+To submit a skill or collection, add one row to the same category in both READMEs. The [contribution guide](CONTRIBUTING.md#english) lists the criteria and the required `SKILL.md` links.
 
-## Footnotes
-
-### Create Your Own Skill
-
-📁 **Examples**: Check out [examples/](examples/) for 5 ready-to-use skill templates.
-
-📖 **Guide**: See [How to Create a Skill](docs/how-to-create.md) for the complete guide.
-
-📋 **Specification**: See [SKILL.md Specification](docs/skill-spec.md) for format standards and best practices.
-
-### Support
+## Support
 
 If this project helps you, you can support its maintenance:
 
@@ -250,6 +138,6 @@ PayPal: [paypal.me/JackyST0](https://paypal.me/JackyST0)
 
 </details>
 
-### Star History
+## Star History
 
 [![Star History Chart](https://star-history.dera.page/svg?repos=JackyST0/awesome-agent-skills&type=Date)](https://star-history.dera.page/#JackyST0/awesome-agent-skills&Date)

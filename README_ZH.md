@@ -9,76 +9,14 @@
   <img src="https://img.shields.io/github/stars/JackyST0/awesome-agent-skills?style=social" alt="GitHub Stars">
 </p>
 
-<p align="center">
-<a href="https://jackyst0.github.io/awesome-agent-skills/">在线搜索 Skills</a>
-</p>
-
-> 🤖 模块化的指令包，赋予 AI 编程助手按需完成特定任务的能力，可在 Cursor、Claude Code、GitHub Copilot 等工具中使用。
-
 [English](README.md) | 简体中文
 
-本目录只收录可直接使用的 Agent Skill 和合集。实际托管 Skill 的公开 GitHub 仓库必须**至少有 512 星**，官方与社区项目适用[同一套收录标准](CONTRIBUTING.md)。
+本目录收录 Agent Skill 和 Skills 合集。实际托管 Skill 的公开 GitHub 仓库必须**至少有 512 星**，官方与社区项目适用[同一套收录标准](CONTRIBUTING.md#中文)。
 
----
-
-## 快速开始
-
-### 快速安装（推荐）
-
-**macOS / Linux:**
-
-```bash
-curl --fail --proto '=https' --tlsv1.2 -fsSLo install.sh https://raw.githubusercontent.com/JackyST0/awesome-agent-skills/v1.1.0/install.sh && AAS_REPOSITORY_REF=v1.1.0 bash install.sh
-```
-
-**Windows (PowerShell):**
-
-```powershell
-Invoke-WebRequest -Uri "https://raw.githubusercontent.com/JackyST0/awesome-agent-skills/v1.1.0/install.ps1" -OutFile "install.ps1"; .\install.ps1 -RepositoryRef v1.1.0
-```
-
-稳定版本已经内联在可复制命令中，无需提前设置环境变量。后续命令可使用 `AAS_REPOSITORY_REF=v1.1.0 bash install.sh -p cursor -a` 或 `.\install.ps1 -RepositoryRef v1.1.0 -Platform cursor -All`。安装器也会内置稳定版本作为默认值，同时保留环境变量和参数用于覆盖到其他已审核版本。
-
-### 执行前校验
-
-对完整性校验要求较高的环境，可先验证 SHA-256：
-
-```bash
-export AAS_REF="v1.1.0"
-base_url="https://raw.githubusercontent.com/JackyST0/awesome-agent-skills/$AAS_REF"
-curl --fail --proto '=https' --tlsv1.2 -LO "$base_url/install.sh" -LO "$base_url/checksums.txt"
-shasum -a 256 -c checksums.txt --ignore-missing
-AAS_REPOSITORY_REF="$AAS_REF" bash install.sh
-```
-
-```powershell
-$AAS_REF = "v1.1.0"
-$baseUrl = "https://raw.githubusercontent.com/JackyST0/awesome-agent-skills/$AAS_REF"
-Invoke-WebRequest -Uri "$baseUrl/install.ps1" -OutFile "install.ps1"
-Invoke-WebRequest -Uri "$baseUrl/checksums.txt" -OutFile "checksums.txt"
-$expected = (Select-String -Path checksums.txt -Pattern ' install\.ps1$').Line.Split()[0]
-if ((Get-FileHash install.ps1 -Algorithm SHA256).Hash.ToLower() -ne $expected) { throw "SHA-256 校验失败。" }
-.\install.ps1 -RepositoryRef $AAS_REF
-```
-
-> 注意：安装脚本仅用于安装本仓库 `examples/` 目录中的内置示例 Skills，并不负责安装下方 awesome list 中的所有第三方项目。
-
-### 手动安装
-
-只想安装单个 Skill？见[手动复制的 Bash 和 Windows PowerShell 示例](#如何使用)。`SKILL.md` 的格式见 [Agent Skills 规范](https://agentskills.io/specification)。
-
----
-
-## 在线搜索
-
-不想翻阅长列表？试试 **[在线搜索工具](https://jackyst0.github.io/awesome-agent-skills/)**，可按用途和类型组合筛选，也可搜索名称、描述或兼容工具。
-
----
+按用途浏览或[在线搜索 Skill](https://jackyst0.github.io/awesome-agent-skills/)，查看兼容工具，点击「源码」了解安装方式、依赖和权限要求。
 
 ## 目录
 
-- [什么是 Agent Skills](#什么是-agent-skills)
-- [如何使用](#如何使用)
 - [按用途浏览 Skills](#按用途浏览-skills)
   - [开发与测试](#开发与测试)
   - [任务与效率](#任务与效率)
@@ -86,74 +24,7 @@ if ((Get-FileHash install.ps1 -Algorithm SHA256).Hash.ToLower() -ne $expected) {
   - [数据处理](#数据处理)
   - [写作](#写作)
   - [设计](#设计)
-
-## 什么是 Agent Skills
-
-Agent Skills 是一种让 AI Agent 更智能的方式。每个 Skill 包含：
-
-- `SKILL.md` - 核心说明文件，告诉 AI 如何使用这个技能
-- `scripts/` - 可选的脚本文件
-- `templates/` - 可选的模板文件
-- `resources/` - 其他资源文件
-
-手动安装时，先选实际加载 `SKILL.md` 的工具，再选用户目录或项目目录：
-
-| 工具（适用入口） | 用户目录 | 项目或工作区目录 |
-| --- | --- | --- |
-| Grok Build 编辑器（原 Cursor） | `~/.cursor/skills/` | `.cursor/skills/` |
-| Grok Build 终端（`grok`） | `~/.grok/skills/` | `.grok/skills/` |
-| Claude Code（终端或桌面 Code 页签的本地会话） | `~/.claude/skills/` | `.claude/skills/` |
-| GitHub Copilot | `~/.copilot/skills/` | `.github/skills/` |
-| Windsurf | `~/.codeium/windsurf/skills/` | `.devin/skills/` |
-| OpenAI Codex | `~/.agents/skills/` | `.agents/skills/` |
-| OpenCode | `~/.config/opencode/skills/` | `.opencode/skills/` |
-| OpenClaw | `~/.openclaw/skills/`（默认共享） | `<workspace>/skills/` 或 `<workspace>/.agents/skills/` |
-| Gemini CLI | `~/.gemini/skills/` | `.gemini/skills/` |
-
-[OpenClaw](https://docs.openclaw.ai/tools/skills) 的 `<workspace>` 是该 Agent 的工作区。使用默认工作区时，完整路径是 `~/.openclaw/workspace/skills/`，不是仓库里的 `.openclaw/skills/`。
-
-目录里的 `Cursor` 标签不表示该 Skill 已在 `grok` 终端验证。`grok` 和 Gemini CLI 请按[手动安装说明](#如何使用)复制 Skill；内置安装器不提供专用选项。
-
-## 如何使用
-
-### 方式一：手动复制
-
-以给 Cursor 安装 `code-review` 为例。在本仓库根目录运行对应终端的命令；如果尚未克隆，先执行：
-
-```text
-git clone https://github.com/JackyST0/awesome-agent-skills.git
-cd awesome-agent-skills
-```
-
-**Bash（macOS / Linux / Windows 上的 Git Bash）：**
-
-```bash
-dest="$HOME/.cursor/skills"
-mkdir -p "$dest"
-cp -R examples/code-review "$dest/"
-```
-
-**Windows PowerShell：**
-
-```powershell
-$dest = Join-Path $HOME '.cursor\skills'
-New-Item -ItemType Directory -Path $dest -Force | Out-Null
-Copy-Item -LiteralPath '.\examples\code-review' -Destination $dest -Recurse -Force
-```
-
-重复安装会覆盖同名文件。如果改过已安装的 Skill，请先备份。
-
-换用其他工具时，把目标目录改为上表中对应的目录。若只想在某个项目使用，请填写**目标项目**内 skills 目录的完整路径，避免复制到本示例仓库。
-
-> WSL 中的 `~` 默认是 Linux 家目录。如果工具运行在 Windows 本机，请用 Windows PowerShell 安装到 Windows 用户目录。
-
-### 方式二：Git Clone
-
-如果上游仓库根目录直接包含 `SKILL.md`，可以在工具的 skills 目录中运行 `git clone <仓库地址> <技能名>`（先替换两个占位符）。如果是合集，先把仓库克隆到安装目录以外，再按方式一复制包含 `SKILL.md` 的单个技能文件夹。
-
-> 💡 **提示**：全局 skills 对所有项目生效，项目级 skills 仅对当前项目生效。
->
-> 📖 **详细指南**：查看 [如何使用 Agent Skills](docs/how-to-use.md)
+- [参与贡献](#contributing)
 
 ## 按用途浏览 Skills
 
@@ -179,11 +50,11 @@ Copy-Item -LiteralPath '.\examples\code-review' -Destination $dest -Recurse -For
 | supabase/agent-skills | Skills 合集 | 用于 Supabase 开发和 PostgreSQL 最佳实践的 Skills | All | 3.2k | [GitHub](https://github.com/supabase/agent-skills) |
 | expo/skills | Skills 合集 | Expo/React Native 开发 Skills | All | 4.3k | [GitHub](https://github.com/expo/skills) |
 | browser-use/browser-use | 单个 Skill | 浏览器自动化 Skill | All | 122.4k | [GitHub](https://github.com/browser-use/browser-use/tree/main/skills/browser-use) |
-| code-review | 单个 Skill | 智能代码审查示例 Skill | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/code-review) |
-| git-commit | 单个 Skill | Git 提交信息生成示例 Skill | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/git-commit) |
-| unit-test-generator | 单个 Skill | 单元测试自动生成 Skill | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/unit-test-generator) |
-| api-doc-generator | 单个 Skill | API 文档生成 Skill | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/api-doc-generator) |
-| debug-helper | 单个 Skill | 代码调试助手 Skill | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/debug-helper) |
+| code-review | 单个 Skill | 智能代码审查示例 Skill | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/code-review) |
+| git-commit | 单个 Skill | Git 提交信息生成示例 Skill | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/git-commit) |
+| unit-test-generator | 单个 Skill | 单元测试自动生成 Skill | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/unit-test-generator) |
+| api-doc-generator | 单个 Skill | API 文档生成 Skill | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/api-doc-generator) |
+| debug-helper | 单个 Skill | 代码调试助手 Skill | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/debug-helper) |
 | birdview | 单个 Skill | 根据源码生成带证据的架构与约束视图，在实现前审查修改范围，并记录实际验证结果 | Claude Code / OpenAI Codex | 710 | [GitHub](https://github.com/Qiuner/birdview) |
 | task-observer | 单个 Skill | 观察工作会话，记录 Skills 失效之处，并将修正转化为 Skills 改进建议 | Claude Code | 4.1k | [GitHub](https://github.com/rebelytics/one-skill-to-rule-them-all) |
 | reverse-engineer-anything | 单个 Skill | 用 REA CLI/MCP 分析二进制与 JavaScript/Electron 应用并保留证据；原生深度分析需自备 Hopper、Ghidra 或 IDA | OpenAI Codex | 483.7k | [GitHub](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) |
@@ -252,36 +123,9 @@ Copy-Item -LiteralPath '.\examples\code-review' -Destination $dest -Recurse -For
 
 ## Contributing
 
-欢迎提交 PR！请遵循以下步骤：
+提交单个 Skill 或合集时，请在两份 README 的同一分类各添加一行。[贡献指南](CONTRIBUTING.md#中文)列出了收录要求，以及 PR 需要附上的 `SKILL.md` 链接。
 
-1. Fork 这个仓库
-2. 将 Skill 放入对应的用途栏目
-3. 中英文都填写名称、类型、描述、兼容工具、Stars 和源码链接
-4. 提交 Pull Request
-
-详细指南请查看 [CONTRIBUTING.md](CONTRIBUTING.md)。
-
-## Footnotes
-
-### 创建你自己的 Skill
-
-基本结构：
-
-```
-my-skill/
-├── SKILL.md          # 必需：说明文件
-├── scripts/          # 可选：脚本
-├── templates/        # 可选：模板
-└── examples/         # 可选：示例
-```
-
-📁 **查看示例**：本仓库的 [examples/](examples/) 目录包含 5 个可直接使用的示例 Skills。
-
-📖 **创建指南**：查看 [如何创建 Skill](docs/how-to-create.md) 了解详细步骤。
-
-📋 **规范文档**：查看 [SKILL.md 规范](docs/skill-spec.md) 了解格式标准和最佳实践。
-
-### 支持项目
+## 支持项目
 
 如果这个项目对你有帮助，可以支持我继续维护：
 
@@ -297,6 +141,6 @@ my-skill/
 
 </details>
 
-### Star History
+## Star History
 
 [![Star History Chart](https://star-history.dera.page/svg?repos=JackyST0/awesome-agent-skills&type=Date)](https://star-history.dera.page/#JackyST0/awesome-agent-skills&Date)
