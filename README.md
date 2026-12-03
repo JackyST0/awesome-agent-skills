@@ -105,6 +105,7 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 | kordoc | Single Skill | Korean document (HWP/HWPX/PDF) to Markdown conversion, form filling, and HWPX generation Skill. | Claude Code | 3.2k | [GitHub](https://github.com/chrisryugj/kordoc/tree/main/plugins/kordoc/skills/kordoc) |
 | jiangshan-atlas | Single Skill | Interactive Chinese historical atlas Skill for locating ancient places, classical poems, and figure trajectories. | All | 9.7k | [GitHub](https://github.com/DeanChensj/jiangshan-map/tree/main/skills/jiangshan-atlas) |
 | ava | Single Skill | Analyze files and databases, reuse business definitions, verify calculations, and generate interactive charts. | Claude Code / OpenAI Codex | 1.7k | [GitHub](https://github.com/antvis/AVA/tree/ai/skills/ava) |
+| alphasift | Single Skill | Screen and rank stocks across seven markets and evaluate saved screening results. | Cursor / Claude Code / OpenAI Codex / OpenClaw | 656 | [GitHub](https://github.com/ZhuLinsen/alphasift) |
 
 ### Writing
 
