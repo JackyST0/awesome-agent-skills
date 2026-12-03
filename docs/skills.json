@@ -184,7 +184,7 @@
     "platform": "all",
     "category": "devtools",
     "entryType": "single-skill",
-    "url": "https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/code-review"
+    "url": "https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/code-review"
   },
   {
     "name": "git-commit",
@@ -195,7 +195,7 @@
     "platform": "all",
     "category": "devtools",
     "entryType": "single-skill",
-    "url": "https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/git-commit"
+    "url": "https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/git-commit"
   },
   {
     "name": "unit-test-generator",
@@ -206,7 +206,7 @@
     "platform": "all",
     "category": "devtools",
     "entryType": "single-skill",
-    "url": "https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/unit-test-generator"
+    "url": "https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/unit-test-generator"
   },
   {
     "name": "api-doc-generator",
@@ -217,7 +217,7 @@
     "platform": "all",
     "category": "devtools",
     "entryType": "single-skill",
-    "url": "https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/api-doc-generator"
+    "url": "https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/api-doc-generator"
   },
   {
     "name": "debug-helper",
@@ -228,7 +228,7 @@
     "platform": "all",
     "category": "devtools",
     "entryType": "single-skill",
-    "url": "https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/debug-helper"
+    "url": "https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/debug-helper"
   },
   {
     "name": "birdview",
