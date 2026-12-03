@@ -539,6 +539,17 @@
     "url": "https://github.com/antvis/AVA/tree/ai/skills/ava"
   },
   {
+    "name": "alphasift",
+    "nameZh": "alphasift",
+    "desc": "按策略筛选七个市场的股票并排序，评估已保存的筛选结果",
+    "descEn": "Screen and rank stocks across seven markets and evaluate saved screening results",
+    "stars": "656",
+    "platform": "cursor/claude/codex/openclaw",
+    "category": "data",
+    "entryType": "single-skill",
+    "url": "https://github.com/ZhuLinsen/alphasift"
+  },
+  {
     "name": "doc-coauthoring",
     "nameZh": "doc-coauthoring",
     "desc": "文档协作撰写 Skill",
