@@ -59,11 +59,6 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 | Supabase Agent Skills | Skills Collection | Skills for working with Supabase and PostgreSQL. | All | 3.2k | [GitHub](https://github.com/supabase/agent-skills) |
 | Expo Skills | Skills Collection | Expo/React Native development Skills. | All | 4.3k | [GitHub](https://github.com/expo/skills) |
 | browser-use/browser-use | Single Skill | Browser automation Skill. | All | 122.4k | [GitHub](https://github.com/browser-use/browser-use/tree/main/skills/browser-use) |
-| code-review | Single Skill | Smart code review example Skill. | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/code-review) |
-| git-commit | Single Skill | Git commit message generator Skill. | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/git-commit) |
-| unit-test-generator | Single Skill | Unit test auto-generator Skill. | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/unit-test-generator) |
-| api-doc-generator | Single Skill | API documentation generator Skill. | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/api-doc-generator) |
-| debug-helper | Single Skill | Code debugging assistant Skill. | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/debug-helper) |
 | birdview | Single Skill | Generate evidence-linked architecture and constraint maps, review planned change scope before implementation, and record verification results. | Claude Code / OpenAI Codex | 710 | [GitHub](https://github.com/Qiuner/birdview) |
 | task-observer | Single Skill | Watches work sessions, logs where skills fail, and turns the corrections into proposed skill improvements. | Claude Code | 4.1k | [GitHub](https://github.com/rebelytics/one-skill-to-rule-them-all) |
 | reverse-engineer-anything | Single Skill | Inspect shipped binaries and JavaScript/Electron apps using REA CLI/MCP evidence; deep native analysis needs separately installed Hopper, Ghidra, or IDA. | OpenAI Codex | 483.7k | [GitHub](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) |

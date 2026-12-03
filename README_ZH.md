@@ -59,11 +59,6 @@
 | supabase/agent-skills | Skills 合集 | 用于 Supabase 开发和 PostgreSQL 最佳实践的 Skills | All | 3.2k | [GitHub](https://github.com/supabase/agent-skills) |
 | expo/skills | Skills 合集 | Expo/React Native 开发 Skills | All | 4.3k | [GitHub](https://github.com/expo/skills) |
 | browser-use/browser-use | 单个 Skill | 浏览器自动化 Skill | All | 122.4k | [GitHub](https://github.com/browser-use/browser-use/tree/main/skills/browser-use) |
-| code-review | 单个 Skill | 智能代码审查示例 Skill | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/code-review) |
-| git-commit | 单个 Skill | Git 提交信息生成示例 Skill | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/git-commit) |
-| unit-test-generator | 单个 Skill | 单元测试自动生成 Skill | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/unit-test-generator) |
-| api-doc-generator | 单个 Skill | API 文档生成 Skill | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/api-doc-generator) |
-| debug-helper | 单个 Skill | 代码调试助手 Skill | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/debug-helper) |
 | birdview | 单个 Skill | 根据源码生成带证据的架构与约束视图，在实现前审查修改范围，并记录实际验证结果 | Claude Code / OpenAI Codex | 710 | [GitHub](https://github.com/Qiuner/birdview) |
 | task-observer | 单个 Skill | 观察工作会话，记录 Skills 失效之处，并将修正转化为 Skills 改进建议 | Claude Code | 4.1k | [GitHub](https://github.com/rebelytics/one-skill-to-rule-them-all) |
 | reverse-engineer-anything | 单个 Skill | 用 REA CLI/MCP 分析二进制与 JavaScript/Electron 应用并保留证据；原生深度分析需自备 Hopper、Ghidra 或 IDA | OpenAI Codex | 483.7k | [GitHub](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) |
