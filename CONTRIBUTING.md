@@ -8,8 +8,6 @@
 
 本仓库只收录 Skill 和合集的源码链接，不接收 Skill 文件或安装教程。安装方式、依赖和权限要求请以上游项目的说明为准。
 
-目录中原先随仓库发布的 5 个示例链接到 [v1.1.0](https://github.com/JackyST0/awesome-agent-skills/releases/tag/v1.1.0)，因为 `main` 不再包含这些文件。
-
 ### 如何贡献
 
 #### 添加新的条目
@@ -19,9 +17,9 @@
 3. 按下方六列表头各添加一行，在「类型」列标明是单个 Skill 还是 Skills 合集。
 4. 提交 **Pull Request**
 
-> 在线搜索页的数据会在 PR 合并后由 GitHub Actions 从 `README.md` 和 `README_ZH.md` 自动生成，无需手动编辑。
+> 目录随 `main` 更新。新增或修改条目无需打标签，也无需发布 GitHub Release。
 >
-> 普通条目 PR 只需修改 `README.md` 和 `README_ZH.md`。`docs/skills.json` 由 CI 自动生成和同步，请勿手动编辑或提交。
+> 普通条目 PR 只需修改 `README.md` 和 `README_ZH.md`。合并后，GitHub Actions 会根据这两份文件生成在线搜索索引 `docs/skills.json`，请勿手动编辑或提交该文件。
 
 ### 收录要求
 
@@ -146,8 +144,6 @@ PR 检查通过 GitHub API 核对新增或更换链接的条目，不采用 READ
 
 This directory lists skills and collections by source link. Submit a catalog entry, not skill files or an installation tutorial. The upstream project documents installation, dependencies, and required permissions.
 
-The five original examples link to [v1.1.0](https://github.com/JackyST0/awesome-agent-skills/releases/tag/v1.1.0) because their source files are no longer on `main`.
-
 ### How to Contribute
 
 #### Adding a New Entry
@@ -157,9 +153,9 @@ The five original examples link to [v1.1.0](https://github.com/JackyST0/awesome-
 3. Add one six-column row to each table and mark it as a single skill or a collection in the Type column.
 4. Submit a **Pull Request**
 
-> The online search page is generated automatically from `README.md` and `README_ZH.md` by GitHub Actions after PRs are merged. No manual search-index edits are required.
+> The catalog tracks `main`. Adding or updating an entry requires neither a Git tag nor a GitHub Release.
 >
-> Regular entry PRs only need to update `README.md` and `README_ZH.md`. `docs/skills.json` is generated and synchronized by CI; do not edit or submit it manually.
+> For a catalog entry, update only `README.md` and `README_ZH.md`. After merge, GitHub Actions generates the online search index (`docs/skills.json`) from those files. Do not edit or submit the index manually.
 
 ### Inclusion Requirements
 
