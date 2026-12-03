@@ -68,6 +68,7 @@
 | claude-code-workflows | Skills 合集 | 生产级开发工作流，自动化质量检查 | Claude Code | 725 | [GitHub](https://github.com/shinpr/claude-code-workflows) |
 | obra/superpowers | Skills 合集 | 完整开发工作流（调试/TDD/代码审查/计划） | All | 330.1k | [GitHub](https://github.com/obra/superpowers) |
 | context-engineering | Skills 合集 | 上下文工程和多 Agent 架构 Skills | All | 18.5k | [GitHub](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) |
+| 100x Engineer Skill | Skills 合集 | 规划开发任务，测试实现，并对指定性质进行形式化验证。需安装 `100x` CLI、Node.js 22+ 和 Git | Claude Code / Cursor / OpenAI Codex | 3.7k | [GitHub](https://github.com/DeadInternetStudios/100x-engineer-skill) |
 
 ### 任务与效率
 

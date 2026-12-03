@@ -68,6 +68,7 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 | claude-code-workflows | Skills Collection | Production-grade dev workflows with quality checks. | Claude Code | 725 | [GitHub](https://github.com/shinpr/claude-code-workflows) |
 | obra/superpowers | Skills Collection | Complete dev workflow (Debug/TDD/Code Review/Planning). | All | 330.1k | [GitHub](https://github.com/obra/superpowers) |
 | context-engineering | Skills Collection | Context engineering and multi-Agent architecture. | All | 18.5k | [GitHub](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) |
+| 100x Engineer Skill | Skills Collection | Plan coding tasks, test the implementation, and formally verify stated properties. Requires the `100x` CLI, Node.js 22+, and Git. | Claude Code / Cursor / OpenAI Codex | 3.7k | [GitHub](https://github.com/DeadInternetStudios/100x-engineer-skill) |
 
 ### Tasks and Productivity
 
