@@ -9,7 +9,9 @@
   <img src="https://img.shields.io/github/stars/JackyST0/awesome-agent-skills?style=social" alt="GitHub Stars">
 </p>
 
-English | [简体中文](README_ZH.md)
+<p align="center">
+  English | <a href="README_ZH.md">简体中文</a>
+</p>
 
 A curated directory of Agent Skills and collections. The public GitHub repository hosting the skills must have **at least 512 stars**. First-party and community submissions follow the [same criteria](CONTRIBUTING.md#english).
 

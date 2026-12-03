@@ -9,7 +9,9 @@
   <img src="https://img.shields.io/github/stars/JackyST0/awesome-agent-skills?style=social" alt="GitHub Stars">
 </p>
 
-[English](README.md) | 简体中文
+<p align="center">
+  <a href="README.md">English</a> | 简体中文
+</p>
 
 本目录收录 Agent Skill 和 Skills 合集。实际托管 Skill 的公开 GitHub 仓库必须**至少有 512 星**，官方与社区项目适用[同一套收录标准](CONTRIBUTING.md#中文)。
 
