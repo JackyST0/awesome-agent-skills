@@ -3,7 +3,7 @@
 **名称 / Name**:
 **类型 / Type**: Single Skill / Skills Collection
 **描述 / Description**:
-**平台 / Platforms**:
+**兼容工具 / Compatible tools**（能加载该 Skill 的工具，不是模型 / tools that load the skill, not models）:
 **Stars**:
 **源码 / Source**（仓库或 Skill 目录 / repository or skill directory）:
 **主要用途 / Primary use case**:
