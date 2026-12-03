@@ -6,20 +6,17 @@
 
 ## 中文
 
-感谢你对 Awesome Agent Skills 的贡献兴趣！
+本仓库只收录 Skill 和合集的源码链接，不接收 Skill 文件或安装教程。安装方式、依赖和权限要求请以上游项目的说明为准。
+
+目录中原先随仓库发布的 5 个示例链接到 [v1.1.0](https://github.com/JackyST0/awesome-agent-skills/releases/tag/v1.1.0)，因为 `main` 不再包含这些文件。
 
 ### 如何贡献
 
 #### 添加新的条目
 
 1. **Fork** 这个仓库
-2. 在 README.md 和 README_ZH.md 中找到合适的分类
-3. 按照格式添加你的条目：
-
-```markdown
-| skill-name | 简短描述 | 支持平台 | [GitHub](URL) |
-```
-
+2. 在两份 README 的「按用途浏览 Skills」中选择同一个主要用途。
+3. 按下方六列表头各添加一行，在「类型」列标明是单个 Skill 还是 Skills 合集。
 4. 提交 **Pull Request**
 
 > 在线搜索页的数据会在 PR 合并后由 GitHub Actions 从 `README.md` 和 `README_ZH.md` 自动生成，无需手动编辑。
@@ -39,53 +36,56 @@
 
 #### 按条目类型区分
 
-- [ ] 社区项目默认需要至少 **512 GitHub Stars**；维护者明确认可的特殊项目可例外
-- [ ] 单个 Skill 仓库：必须包含 `SKILL.md`，并满足社区项目 Stars 门槛
-- [ ] Skills 合集 / 管理器 / 安装器：必须明确服务于 Skills 的发现、安装、同步、分发或管理；不强制仓库根目录包含 `SKILL.md`，但必须满足社区项目 Stars 门槛
-- [ ] 官方资源：可不受 Stars 限制，但必须是官方项目、官方文档或公认的生态基础设施
+- [ ] **所有条目的源码仓库在审核时必须至少有 512 个 GitHub Stars（含 512）。** 以实际托管所提交 Skill 的公开仓库为准，不能借用同一组织其他项目的星数。官方、社区和已提交但尚未合并的 PR 均适用，没有豁免。
+- [ ] 单个 Skill：仓库必须实际提供可使用的 `SKILL.md`。条目链接指向源码仓库或 Skill 目录，在 PR 中附上 `SKILL.md` 链接。
+- [ ] Skills 合集：同一仓库必须实际提供至少两个不同的 Skill，在 PR 中附上两个对应的 `SKILL.md` 链接。指向其他仓库的链接不计入。
+- [ ] 纯文档、规范、排行榜、外链导航以及安装器或管理器本身不作为条目收录。工具若随附可独立使用的 Skill，可以提交该 Skill，而不是工具首页。
 
 #### 建议
 
 - [ ] 优先收录开源项目
 - [ ] 提供中英文描述
-- [ ] 包含使用示例
-- [ ] 商业产品封装通常需要更高的社区认可度
+- [ ] 优先选择上游提供使用示例的 Skill
+- [ ] 产品集成请注明所需账号、付费服务或本地依赖
 - [ ] 第三方托管试用 / Demo 入口需要清晰说明运行方式、数据处理、隐私政策和维护责任；涉及用户代码、diff、日志或凭据的外部服务通常不会直接加入 README
 
 ### 格式规范
 
 #### Skill 条目格式
 
+每个用途采用相同的六列。名称和描述可以翻译；两份 README 的用途、类型、兼容工具、星数和源码链接须对应。只添加数据行，不重复表头；示例星数请替换为源码仓库的实际星数。
+
 ```markdown
-| 名称 | 描述 | 平台 | 链接 |
-|------|------|------|------|
-| my-skill | 做什么的简短描述（10-20字） | All | [链接](https://github.com/...) |
+| Name | Type | Description | Compatible tools | Stars | Source |
+| --- | --- | --- | --- | --- | --- |
+| my-skill | Single Skill | What the skill does. | Claude Code / OpenAI Codex | 512 | [GitHub](URL) |
 ```
 
-#### 平台标识
+```markdown
+| 名称 | 类型 | 描述 | 兼容工具 | Stars | 源码 |
+| --- | --- | --- | --- | --- | --- |
+| my-skill | 单个 Skill | 简短说明该 Skill 的用途 | Claude Code / OpenAI Codex | 512 | [GitHub](URL) |
+```
 
-- `All` - 支持所有平台
-- `Cursor` - 仅 Cursor
-- `Claude` - 仅 Claude
-- `Copilot` - 仅 GitHub Copilot
-- `Windsurf` - 仅 Windsurf
-- `Codex` - 仅 Codex
-- `OpenCode` - 仅 OpenCode
-- `OpenClaw` - 仅 OpenClaw
-- 多个平台用 `/` 分隔：`Cursor/Claude`（仅列出已验证支持的平台）
+#### 兼容工具
 
-### 分类说明
+只列上游明确支持、能加载该 Skill 的工具。仅在脚本中调用 Gemini API 不代表兼容 Gemini CLI；在 Cursor 中使用 Claude 模型也不代表兼容 Claude Code。
 
-| 分类 | 说明 |
+- 请使用[工具清单](docs/platforms.json)中的产品全称，多个工具用 ` / ` 分隔。旧简写仍有效：`Claude` = Claude Code、`Codex` = OpenAI Codex、`Copilot` = GitHub Copilot、`Gemini` = Gemini CLI。
+- `All` 表示上游明确支持目录中的所有工具；上游未注明时填 `—`，不要根据名称或安装目录推断。
+
+### 用途和类型
+
+**用途**回答「帮用户做什么」，决定条目出现在哪个栏目。每个条目只列一次；跨多个领域且没有单一主用途的综合合集放在「任务与效率」。**类型**回答「收录的是一个还是一组 Skill」：`单个 Skill` / `Skills 合集`（英文 `Single Skill` / `Skills Collection`）。同一个 Skill 的平台适配或翻译不算不同的 Skill。
+
+| 用途 | 说明 |
 |------|------|
-| 官方资源 | 官方维护的资源、文档和生态基础设施 |
-| Skills 合集 | 多个 skills 的集合仓库，以及 skills 管理/安装工具 |
-| 开发工具 | 代码审查、调试、测试等 |
-| 效率提升 | 通用生产力工具 |
-| 写作创作 | 文档、文章相关 |
+| 开发与测试 | 编程、代码审查、调试和测试 |
+| 任务与效率 | 任务规划、协作、业务流程和跨领域工作 |
+| 部署运维 | 部署、基础设施和运维 |
 | 数据处理 | 数据分析、转换 |
-| DevOps | 部署、运维相关 |
-| 设计相关 | UI/UX 设计 |
+| 写作 | 撰写或编辑文档、文章 |
+| 设计 | 视觉、界面和创意设计 |
 
 如果你的条目不属于现有分类，可以在 PR 中建议新分类。
 
@@ -97,10 +97,13 @@
 ## 添加条目
 
 **名称**：
-**链接**：
+**类型**：单个 Skill / Skills 合集
 **描述**：
-**分类**：
-**类型**：单个 Skill / Skills 合集 / 管理器 / 安装器 / 官方资源
+**兼容工具**：
+**Stars**：
+**源码**（仓库或 Skill 目录）：
+**主要用途**：
+**SKILL.md 链接**（合集提供两个）：
 
 ## 检查清单
 
@@ -110,9 +113,8 @@
 - [ ] 放在正确分类
 - [ ] 没有为单个项目新增独立 section
 - [ ] 保持该分类现有的有意义顺序；不要求对整个历史列表重新排序
-- [ ] 单个 Skill 仓库包含 SKILL.md
-- [ ] Skills 合集 / 管理器 / 安装器明确服务于 Skills 生态
-- [ ] GitHub 仓库满足最低门槛（社区项目 512+ Stars）
+- [ ] 所附 SKILL.md 来自该源码仓库（单个 Skill 一个，合集两个不同的 Skill）
+- [ ] 实际托管该 Skill 的公开 GitHub 仓库已有至少 512 Stars
 ```
 
 ### 本地检查
@@ -122,14 +124,9 @@ npm ci
 npm run check
 ```
 
-`npm run check` 会校验双语条目、搜索索引生成结果、仓库结构和安装器，不要求提交 `docs/skills.json`。
+`npm run check` 会校验双语条目和搜索索引能否生成，并检查搜索页安全、JSON 格式和 Markdown 相对链接。不需要提交 `docs/skills.json`。
 
-### 发布流程
-
-- 公开主分支 README 中的安装版本必须始终指向已经发布的 tag。
-- 发布新版本时，在同一个提交中更新中英文 README、安装脚本示例和 `checksums.txt`。
-- 创建 tag 前运行 `npm ci`、`npm run check`、`npm run check:search-index` 和 `git diff --check`。
-- 从上述提交创建并推送版本 tag；不要先发布引用尚不存在 tag 的安装说明。
+PR 检查通过 GitHub API 核对新增或更换链接的条目，不采用 README 里的星数。维护者可在已登录 GitHub CLI 的环境中运行 `npm run check:stars` 核查整个目录；是否真正提供可用的 Skill 仍需审核源码。
 
 ### 报告问题
 
@@ -147,20 +144,17 @@ npm run check
 
 ## English
 
-Thanks for your interest in contributing to Awesome Agent Skills!
+This directory lists skills and collections by source link. Submit a catalog entry, not skill files or an installation tutorial. The upstream project documents installation, dependencies, and required permissions.
+
+The five original examples link to [v1.1.0](https://github.com/JackyST0/awesome-agent-skills/releases/tag/v1.1.0) because their source files are no longer on `main`.
 
 ### How to Contribute
 
 #### Adding a New Entry
 
 1. **Fork** this repository
-2. Find the appropriate category in both README.md and README_ZH.md
-3. Add your entry following the format:
-
-```markdown
-| skill-name | Short description | Platform | [GitHub](URL) |
-```
-
+2. Choose the same primary use case under “Skills by Use Case” in both READMEs.
+3. Add one six-column row to each table and mark it as a single skill or a collection in the Type column.
 4. Submit a **Pull Request**
 
 > The online search page is generated automatically from `README.md` and `README_ZH.md` by GitHub Actions after PRs are merged. No manual search-index edits are required.
@@ -180,53 +174,56 @@ Thanks for your interest in contributing to Awesome Agent Skills!
 
 #### By Entry Type
 
-- [ ] Community submissions should have at least **512 GitHub Stars** by default; maintainers may make explicit exceptions for special cases
-- [ ] Single Skill repositories: must contain a `SKILL.md` file and meet the community stars threshold
-- [ ] Skills collections / managers / installers: must clearly serve skill discovery, installation, sync, distribution, or management; `SKILL.md` at the repo root is not required, but the repository must meet the community stars threshold
-- [ ] Official Resources: may be exempt from the stars threshold, but must be official projects, official docs, or widely recognized ecosystem infrastructure
+- [ ] **Every entry's public source repository must have at least 512 GitHub stars at review time.** Count the stars of the repository that actually hosts the submitted skills, not another project from the same organization. This applies equally to first-party and community entries, including open PRs, without exceptions.
+- [ ] Single skill: the repository must ship a usable `SKILL.md`. Link the catalog entry to the source repository or skill directory, and provide the `SKILL.md` link in the PR.
+- [ ] Collection: the same repository must ship at least two distinct skills. Link two of their `SKILL.md` files in the PR. Links to skills hosted elsewhere do not count.
+- [ ] Standalone documentation, specifications, rankings, link directories, installers, and managers are not catalog entries. If a tool ships a standalone skill, submit that skill rather than the tool's homepage.
 
 #### Recommended
 
 - [ ] Open source projects preferred
 - [ ] Provide bilingual description (English/Chinese)
-- [ ] Include usage examples
-- [ ] Commercial product wrappers typically require higher community validation
+- [ ] Prefer skills with usage examples in their upstream documentation
+- [ ] For product integrations, note any required accounts, paid services, or local dependencies
 - [ ] Third-party hosted trials / demos should clearly document runtime behavior, data handling, privacy policy, and maintenance responsibility; external services that process user code, diffs, logs, or credentials are generally not linked directly from the README
 
 ### Format Guidelines
 
 #### Skill Entry Format
 
+Every use case uses the same six columns. Names and descriptions may be translated; the use case, type, compatible tools, stars, and source URL must agree across both READMEs. Add only a data row, not another header. Replace the example star count with the actual count for the source repository.
+
 ```markdown
-| Name | Description | Platform | Link |
-|------|-------------|----------|------|
-| my-skill | Short description of what it does (10-20 words) | All | [Link](https://github.com/...) |
+| Name | Type | Description | Compatible tools | Stars | Source |
+| --- | --- | --- | --- | --- | --- |
+| my-skill | Single Skill | What the skill does. | Claude Code / OpenAI Codex | 512 | [GitHub](URL) |
 ```
 
-#### Platform Labels
+```markdown
+| 名称 | 类型 | 描述 | 兼容工具 | Stars | 源码 |
+| --- | --- | --- | --- | --- | --- |
+| my-skill | 单个 Skill | 简短说明该 Skill 的用途 | Claude Code / OpenAI Codex | 512 | [GitHub](URL) |
+```
 
-- `All` - Supports all platforms
-- `Cursor` - Cursor only
-- `Claude` - Claude only
-- `Copilot` - GitHub Copilot only
-- `Windsurf` - Windsurf only
-- `Codex` - Codex only
-- `OpenCode` - OpenCode only
-- `OpenClaw` - OpenClaw only
-- Multiple platforms separated by `/`: `Cursor/Claude` (list only platforms the project has verified)
+#### Compatible Tools
 
-### Categories
+List only tools the upstream project documents as able to load the skill. Calling the Gemini API does not establish Gemini CLI support, and using a Claude model in Cursor does not establish Claude Code support.
 
-| Category | Description |
+- Prefer full product names from the [tool list](docs/platforms.json), separated by ` / `. Existing short labels are also accepted: `Claude` = Claude Code, `Codex` = OpenAI Codex, `Copilot` = GitHub Copilot, `Gemini` = Gemini CLI.
+- Use `All` only for documented support for every catalog tool. Use `—` when the source does not specify tools; do not infer compatibility from a name or install path.
+
+### Use Cases and Types
+
+The **use case** describes the task and determines the section. List each entry once; put broad collections with no single primary use case in **Tasks and Productivity**. The **type** describes what is being listed: `Single Skill` or `Skills Collection` (`单个 Skill` or `Skills 合集` in Chinese). Translations or runtime variants of the same skill do not make it a collection.
+
+| Use case | Description |
 |----------|-------------|
-| Official Resources | Officially maintained resources, docs, and ecosystem infrastructure |
-| Skills Collections | Repositories containing multiple skills, plus skill managers/installers |
-| Development Tools | Code review, debugging, testing, etc. |
-| Productivity | General productivity tools |
-| Writing | Documentation, articles |
+| Development and Testing | Programming, code review, debugging, and testing |
+| Tasks and Productivity | Task planning, collaboration, business workflows, and cross-domain work |
+| Deployment and Operations | Deployment, infrastructure, and operations |
 | Data Processing | Data analysis, transformation |
-| DevOps | Deployment, operations |
-| Design | UI/UX design |
+| Writing | Writing and editing documents or articles |
+| Design | Visual, interface, and creative design |
 
 If your entry doesn't fit existing categories, feel free to suggest a new one in your PR.
 
@@ -238,10 +235,13 @@ Please include the following information when submitting a PR:
 ## Add Entry
 
 **Name**:
-**Link**:
+**Type**: Single Skill / Skills Collection
 **Description**:
-**Category**:
-**Type**: Single Skill / Skills Collection / Manager / Installer / Official Resource
+**Compatible tools**:
+**Stars**:
+**Source** (repository or skill directory):
+**Primary use case**:
+**SKILL.md link(s)** (two for a collection):
 
 ## Checklist
 
@@ -251,9 +251,8 @@ Please include the following information when submitting a PR:
 - [ ] Placed in correct category
 - [ ] Did not create a standalone section for a single project
 - [ ] Preserves the category's existing meaningful order; do not reorder the historical list solely for alphabetization
-- [ ] Single Skill repository contains SKILL.md
-- [ ] Skills collections / managers / installers clearly serve the skills ecosystem
-- [ ] Repository meets the minimum threshold (512+ Stars for community projects)
+- [ ] Linked SKILL.md files belong to the source repository (one for a single skill, two distinct skills for a collection)
+- [ ] The public GitHub repository hosting the submitted skills has at least 512 stars
 ```
 
 ### Local Validation
@@ -263,14 +262,9 @@ npm ci
 npm run check
 ```
 
-`npm run check` validates the bilingual entries, search-index generation, repository structure, and installers without requiring `docs/skills.json` in the PR.
+`npm run check` validates the bilingual entries and search-index generation, and checks search-page security, JSON syntax, and relative Markdown links. You do not need to submit `docs/skills.json`.
 
-### Release Process
-
-- Installer versions in the public default-branch READMEs must always reference an already published tag.
-- Update both READMEs, installer examples, and `checksums.txt` in the same release commit.
-- Run `npm ci`, `npm run check`, `npm run check:search-index`, and `git diff --check` before creating the tag.
-- Create and push the version tag from that exact commit; do not publish installation instructions that reference a tag that does not exist yet.
+PR checks look up new or relinked entries using the GitHub API rather than the displayed star counts. Maintainers can run `npm run check:stars` with an authenticated GitHub CLI to audit the full catalog. Reviewers still verify that the linked source ships usable skills.
 
 ### Report Issues
 
