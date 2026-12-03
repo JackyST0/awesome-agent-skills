@@ -15,10 +15,15 @@
 
 本目录收录 Agent Skill 和 Skills 合集。实际托管 Skill 的公开 GitHub 仓库必须**至少有 512 星**，官方与社区项目适用[同一套收录标准](CONTRIBUTING.md#中文)。
 
-按用途浏览或[在线搜索 Skill](https://jackyst0.github.io/awesome-agent-skills/)，查看兼容工具，点击「源码」了解安装方式、依赖和权限要求。
+## 快速开始
+
+1. [按用途浏览](#按用途浏览-skills)，或在[在线目录](https://jackyst0.github.io/awesome-agent-skills/)搜索关键词。例如，想做浏览器测试，可以搜 `Playwright`。
+2. 在线目录可以按用途和类型（单个 Skill 或合集）筛选，再看「兼容工具」，确认是否支持你使用的工具。
+3. 点击表格中的「源码」或搜索结果里的 Skill 名称，阅读对应的 `SKILL.md`，并查看上游说明中的安装方式、依赖和权限要求。
 
 ## 目录
 
+- [快速开始](#快速开始)
 - [按用途浏览 Skills](#按用途浏览-skills)
   - [开发与测试](#开发与测试)
   - [任务与效率](#任务与效率)

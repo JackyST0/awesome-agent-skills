@@ -15,10 +15,15 @@
 
 A curated directory of Agent Skills and collections. The public GitHub repository hosting the skills must have **at least 512 stars**. First-party and community submissions follow the [same criteria](CONTRIBUTING.md#english).
 
-Browse by use case or [search the directory](https://jackyst0.github.io/awesome-agent-skills/). Check which tools a skill supports, then follow its source link for installation instructions, dependencies, and required permissions.
+## Quick Start
+
+1. [Browse by use case](#skills-by-use-case) or [search the online directory](https://jackyst0.github.io/awesome-agent-skills/). For browser testing, try `Playwright`.
+2. Filter the online directory by use case and type (single skill or collection), then check **Compatible tools** to see whether the skill supports your tool.
+3. Follow the **Source** link in the table or click the skill name in the search results. Read the skill’s `SKILL.md` and check the upstream installation instructions, dependencies, and required permissions.
 
 ## Contents
 
+- [Quick Start](#quick-start)
 - [Skills by Use Case](#skills-by-use-case)
   - [Development and Testing](#development-and-testing)
   - [Tasks and Productivity](#tasks-and-productivity)
