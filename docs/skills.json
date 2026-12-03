@@ -308,6 +308,17 @@
     "url": "https://github.com/DeadInternetStudios/100x-engineer-skill"
   },
   {
+    "name": "cli-printing-press",
+    "nameZh": "cli-printing-press",
+    "desc": "根据 API 文档或 OpenAPI 规范生成 Go CLI、配套 Skill 和 MCP 服务器，并对生成的 CLI 进行审查、评分和发布。运行需 cli-printing-press 程序；标准安装需 Go 1.26.11+ 和 Node.js/npm",
+    "descEn": "Generate Go CLIs, companion skills, and MCP servers from API docs or OpenAPI specs, then review, score, and publish the CLIs. Requires the cli-printing-press binary; the standard installer needs Go 1.26.11+ and Node.js/npm",
+    "stars": "5.1k",
+    "platform": "claude/codex",
+    "category": "devtools",
+    "entryType": "collection",
+    "url": "https://github.com/mvanhorn/cli-printing-press"
+  },
+  {
     "name": "anthropics/skills",
     "nameZh": "anthropics/skills",
     "desc": "Anthropic 的文档处理、设计等 Skills",
