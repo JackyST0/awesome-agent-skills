@@ -64,7 +64,7 @@
       </div>
       <div class="bg-white rounded-xl p-4 text-center shadow-sm">
         <div class="text-2xl font-bold gradient-text" id="stat-platforms">—</div>
-        <div class="text-gray-500 text-sm" id="stat-platforms-label">支持平台</div>
+        <div class="text-gray-500 text-sm" id="stat-platforms-label">兼容工具</div>
       </div>
       <div class="bg-white rounded-xl p-4 text-center shadow-sm">
         <div class="text-2xl font-bold gradient-text">≥512</div>
@@ -76,7 +76,7 @@
     <div class="max-w-2xl mx-auto mb-6">
       <div class="relative">
         <svg class="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        <input type="text" id="searchInput" placeholder="搜索名称、描述、类型、用途或平台..." class="w-full pl-12 pr-4 py-3 rounded-xl border border-gray-200 focus:border-purple-500 focus:ring-2 focus:ring-purple-200 outline-none transition text-sm">
+        <input type="text" id="searchInput" placeholder="搜索名称、描述、类型、用途或兼容工具..." class="w-full pl-12 pr-4 py-3 rounded-xl border border-gray-200 focus:border-purple-500 focus:ring-2 focus:ring-purple-200 outline-none transition text-sm">
       </div>
     </div>
 
@@ -145,21 +145,21 @@
     const i18n = {
       zh: {
         subtitle: '精选 AI Agent Skills，让 AI 编程更专业',
-        placeholder: '搜索名称、描述、类型、用途或平台...',
+        placeholder: '搜索名称、描述、类型、用途或兼容工具...',
         noResults: '没有找到匹配的 Skills',
         showing: (count, total) => `显示 ${count} / ${total} 个条目`,
-        all: '全部', useCase: '用途', type: '类型', unspecified: '平台未注明',
+        all: '全部', useCase: '用途', type: '类型', unspecified: '兼容工具未注明',
         footer: 'Made with ❤️ by',
-        totalLabel: '收录条目', catLabel: '用途分类', platLabel: '支持平台', minStarsLabel: '源码仓库最低星数'
+        totalLabel: '收录条目', catLabel: '用途分类', platLabel: '兼容工具', minStarsLabel: '源码仓库最低星数'
       },
       en: {
         subtitle: 'Curated AI Agent Skills for smarter coding',
-        placeholder: 'Search by name, description, type, use case, or platform...',
+        placeholder: 'Search by name, description, type, use case, or compatible tool...',
         noResults: 'No skills found matching your search.',
         showing: (count, total) => `Showing ${count} of ${total} entries`,
-        all: 'All', useCase: 'Use case', type: 'Type', unspecified: 'Platform not specified',
+        all: 'All', useCase: 'Use case', type: 'Type', unspecified: 'Compatible tools not specified',
         footer: 'Made with ❤️ by',
-        totalLabel: 'Entries', catLabel: 'Use cases', platLabel: 'Platforms', minStarsLabel: 'Minimum GitHub stars'
+        totalLabel: 'Entries', catLabel: 'Use cases', platLabel: 'Compatible tools', minStarsLabel: 'Minimum GitHub stars'
       }
     };
 

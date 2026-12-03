@@ -51,33 +51,26 @@
 
 #### Skill 条目格式
 
-每个用途采用相同的六列。名称和描述可以翻译；两份 README 的用途、类型、平台、星数和源码链接须对应。只添加数据行，不重复表头；示例星数请替换为源码仓库的实际星数。
+每个用途采用相同的六列。名称和描述可以翻译；两份 README 的用途、类型、兼容工具、星数和源码链接须对应。只添加数据行，不重复表头；示例星数请替换为源码仓库的实际星数。
 
 ```markdown
-| Name | Type | Description | Platforms | Stars | Source |
+| Name | Type | Description | Compatible tools | Stars | Source |
 | --- | --- | --- | --- | --- | --- |
-| my-skill | Single Skill | What the skill does. | Claude/Codex | 512 | [GitHub](URL) |
+| my-skill | Single Skill | What the skill does. | Claude Code / OpenAI Codex | 512 | [GitHub](URL) |
 ```
 
 ```markdown
-| 名称 | 类型 | 描述 | 平台 | Stars | 源码 |
+| 名称 | 类型 | 描述 | 兼容工具 | Stars | 源码 |
 | --- | --- | --- | --- | --- | --- |
-| my-skill | 单个 Skill | 简短说明该 Skill 的用途 | Claude/Codex | 512 | [GitHub](URL) |
+| my-skill | 单个 Skill | 简短说明该 Skill 的用途 | Claude Code / OpenAI Codex | 512 | [GitHub](URL) |
 ```
 
-#### 平台标识
+#### 兼容工具
 
-- `All` - 支持所有平台
-- `—` - 未注明平台；不要根据项目名称推断支持范围
-- `Cursor` - 仅 Cursor
-- `Claude` - 仅 Claude
-- `Copilot` - 仅 GitHub Copilot
-- `Windsurf` - 仅 Windsurf
-- `Codex` - 仅 Codex
-- `OpenCode` - 仅 OpenCode
-- `OpenClaw` - 仅 OpenClaw
-- `Gemini` - Gemini CLI；仅调用 Gemini 模型或 API 不算支持该平台
-- 多个平台用 `/` 分隔：`Cursor/Claude`（仅列出已验证支持的平台）
+只列上游明确支持、能加载该 Skill 的工具。仅在脚本中调用 Gemini API 不代表兼容 Gemini CLI；在 Cursor 中使用 Claude 模型也不代表兼容 Claude Code。只有安装方式不同时，才在安装指南中区分入口，不给条目自动添加标签。
+
+- 请使用[工具清单](docs/platforms.json)中的产品全称，多个工具用 ` / ` 分隔。旧简写仍有效：`Claude` = Claude Code、`Codex` = OpenAI Codex、`Copilot` = GitHub Copilot、`Gemini` = Gemini CLI。
+- `All` 表示上游明确支持目录中的所有工具；上游未注明时填 `—`，不要根据名称或安装目录推断。
 
 ### 用途和类型
 
@@ -104,7 +97,7 @@
 **名称**：
 **类型**：单个 Skill / Skills 合集
 **描述**：
-**平台**：
+**兼容工具**：
 **Stars**：
 **源码**（仓库或 Skill 目录）：
 **主要用途**：
@@ -201,33 +194,26 @@ Thanks for your interest in contributing to Awesome Agent Skills!
 
 #### Skill Entry Format
 
-Every use case uses the same six columns. Names and descriptions may be translated; the use case, type, platforms, stars, and source URL must agree across both READMEs. Add only a data row, not another header. Replace the example star count with the actual count for the source repository.
+Every use case uses the same six columns. Names and descriptions may be translated; the use case, type, compatible tools, stars, and source URL must agree across both READMEs. Add only a data row, not another header. Replace the example star count with the actual count for the source repository.
 
 ```markdown
-| Name | Type | Description | Platforms | Stars | Source |
+| Name | Type | Description | Compatible tools | Stars | Source |
 | --- | --- | --- | --- | --- | --- |
-| my-skill | Single Skill | What the skill does. | Claude/Codex | 512 | [GitHub](URL) |
+| my-skill | Single Skill | What the skill does. | Claude Code / OpenAI Codex | 512 | [GitHub](URL) |
 ```
 
 ```markdown
-| 名称 | 类型 | 描述 | 平台 | Stars | 源码 |
+| 名称 | 类型 | 描述 | 兼容工具 | Stars | 源码 |
 | --- | --- | --- | --- | --- | --- |
-| my-skill | 单个 Skill | 简短说明该 Skill 的用途 | Claude/Codex | 512 | [GitHub](URL) |
+| my-skill | 单个 Skill | 简短说明该 Skill 的用途 | Claude Code / OpenAI Codex | 512 | [GitHub](URL) |
 ```
 
-#### Platform Labels
+#### Compatible Tools
 
-- `All` - Supports all platforms
-- `—` - No platform specified; do not infer support from the project name
-- `Cursor` - Cursor only
-- `Claude` - Claude only
-- `Copilot` - GitHub Copilot only
-- `Windsurf` - Windsurf only
-- `Codex` - Codex only
-- `OpenCode` - OpenCode only
-- `OpenClaw` - OpenClaw only
-- `Gemini` - Gemini CLI; using a Gemini model or API alone does not qualify
-- Multiple platforms separated by `/`: `Cursor/Claude` (list only platforms the project has verified)
+List only tools the upstream project documents as able to load the skill. Calling the Gemini API does not establish Gemini CLI support, and using a Claude model in Cursor does not establish Claude Code support. Document different installation paths in the installation guide; they do not confer a compatibility label.
+
+- Prefer full product names from the [tool list](docs/platforms.json), separated by ` / `. Existing short labels are also accepted: `Claude` = Claude Code, `Codex` = OpenAI Codex, `Copilot` = GitHub Copilot, `Gemini` = Gemini CLI.
+- Use `All` only for documented support for every catalog tool. Use `—` when the source does not specify tools; do not infer compatibility from a name or install path.
 
 ### Use Cases and Types
 
@@ -254,7 +240,7 @@ Please include the following information when submitting a PR:
 **Name**:
 **Type**: Single Skill / Skills Collection
 **Description**:
-**Platforms**:
+**Compatible tools**:
 **Stars**:
 **Source** (repository or skill directory):
 **Primary use case**:

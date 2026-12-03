@@ -1,6 +1,6 @@
 # 如何创建 Agent Skill
 
-本指南将帮助你创建一个标准的 Agent Skill，可在 Cursor、Claude、Codex 等平台使用。
+本指南介绍如何创建标准的 Agent Skill，并在 Cursor、Claude Code、OpenAI Codex 等兼容工具中使用。
 
 > 📋 **规范文档**: 查看 [SKILL.md 规范文档](skill-spec.md) 了解完整的格式规范和最佳实践。
 

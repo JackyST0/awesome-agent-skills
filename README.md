@@ -100,7 +100,7 @@ Copy-Item -LiteralPath '.\examples\code-review' -Destination $dest -Recurse -For
 
 Reinstalling overwrites files with the same name. Back up any local edits to the installed skill first.
 
-For another tool, use its directory from the [platform table](#what-are-agent-skills). For a project install, set the destination to the full path of the skills directory in the **target project**. When installing from a collection, copy the individual folder containing `SKILL.md`, not the whole collection.
+For another tool, use its directory from the [installation table](#what-are-agent-skills). For a project install, set the destination to the full path of the skills directory in the **target project or workspace**. When installing from a collection, copy the individual folder containing `SKILL.md`, not the whole collection.
 
 > In WSL, `~` normally points to your Linux home directory. If your tool runs natively on Windows, use Windows PowerShell to install into your Windows profile.
 
@@ -110,39 +110,42 @@ For another tool, use its directory from the [platform table](#what-are-agent-sk
 
 Agent Skills are instruction sets, scripts, and resources that AI agents can discover and use to perform specific tasks. Each skill contains a `SKILL.md` file that tells the AI how to use it.
 
-Skills work across multiple platforms:
+For a manual install, choose the tool that will load `SKILL.md` and the scope you want:
 
-|Platform   |Global Directory             |Project Directory   |
-|-----------|-----------------------------|--------------------|
-|Cursor     |`~/.cursor/skills/`          |`.cursor/skills/`   |
-|Claude Code|`~/.claude/skills/`          |`.claude/skills/`   |
-|Copilot    |`~/.copilot/skills/`         |`.github/skills/`   |
-|Windsurf   |`~/.codeium/windsurf/skills/`|`.devin/skills/`    |
-|Codex      |`~/.codex/skills/`           |`.codex/skills/`    |
-|OpenCode   |`~/.config/opencode/skills/` |`.opencode/skills/` |
-|OpenClaw   |`~/.openclaw/skills/`        |`skills/`           |
-|Gemini CLI |`~/.gemini/skills/`          |`.gemini/skills/`   |
+| Tool (where you use it) | User directory | Project or workspace directory |
+| --- | --- | --- |
+| Grok Build editor (formerly Cursor) | `~/.cursor/skills/` | `.cursor/skills/` |
+| Grok Build terminal (`grok`) | `~/.grok/skills/` | `.grok/skills/` |
+| Claude Code (CLI or local desktop Code tab) | `~/.claude/skills/` | `.claude/skills/` |
+| GitHub Copilot | `~/.copilot/skills/` | `.github/skills/` |
+| Windsurf | `~/.codeium/windsurf/skills/` | `.devin/skills/` |
+| OpenAI Codex | `~/.agents/skills/` | `.agents/skills/` |
+| OpenCode | `~/.config/opencode/skills/` | `.opencode/skills/` |
+| OpenClaw | `~/.openclaw/skills/` (shared by default) | `<workspace>/skills/` or `<workspace>/.agents/skills/` |
+| Gemini CLI | `~/.gemini/skills/` | `.gemini/skills/` |
 
-For Gemini CLI (catalog label `Gemini`), use [manual installation](#manual-install); the bundled installer does not target it.
+For [OpenClaw](https://docs.openclaw.ai/tools/skills), `<workspace>` is the agent's workspace. With the default workspace, this means `~/.openclaw/workspace/skills/`, not `.openclaw/skills/` inside a repository.
+
+The `Cursor` catalog label does not imply the skill has been tested in the `grok` terminal. For `grok` or Gemini CLI, use [manual installation](#manual-install); the bundled installer has no dedicated option for either.
 
 ## Skills by Use Case
 
-Choose a section by what you want to do. The **Type** column distinguishes a single skill from a collection; each entry appears once.
+Choose a section by what you want to do. **Type** distinguishes a single skill from a collection. **Compatible tools** lists the tools the upstream project supports, not the model or API it uses. For example, `Claude` is short for Claude Code, not the Claude model family.
 
 ### Development and Testing
 
-| Name | Type | Description | Platforms | Stars | Source |
+| Name | Type | Description | Compatible tools | Stars | Source |
 | --- | --- | --- | --- | --- | --- |
-| microsoft/skills | Skills Collection | Microsoft's collection of skills for working with Azure SDKs. | Claude/Copilot/OpenCode | 3.3k | [GitHub](https://github.com/microsoft/skills) |
-| GitHub Awesome Copilot | Skills Collection | Reusable skills for GitHub Copilot, with a separate directory for each skill. | Copilot | 41.7k | [GitHub](https://github.com/github/awesome-copilot/tree/main/skills) |
+| microsoft/skills | Skills Collection | Microsoft's collection of skills for working with Azure SDKs. | Claude Code / GitHub Copilot / OpenCode | 3.3k | [GitHub](https://github.com/microsoft/skills) |
+| GitHub Awesome Copilot | Skills Collection | Reusable skills for GitHub Copilot, with a separate directory for each skill. | GitHub Copilot | 41.7k | [GitHub](https://github.com/github/awesome-copilot/tree/main/skills) |
 | SkillKit methodology packs | Skills Collection | Skills for debugging, testing, planning, and team handoffs. | — | 1.6k | [GitHub](https://github.com/rohitg00/skillkit/tree/main/packages/core/src/methodology/packs) |
-| oh-my-agent | Skills Collection | 33 skills and 21 workflows kept in one `.agents/skills` folder and symlinked per skill into Claude Code, Codex, Cursor and other runtimes; `oma link --dry-run` previews what it will write. | Cursor/Claude/Codex/OpenCode | 1.5k | [GitHub](https://github.com/first-fluke/oh-my-agent) |
+| oh-my-agent | Skills Collection | 33 skills and 21 workflows kept in one `.agents/skills` folder and symlinked per skill into Claude Code, Codex, Cursor and other runtimes; `oma link --dry-run` previews what it will write. | Cursor / Claude Code / OpenAI Codex / OpenCode | 1.5k | [GitHub](https://github.com/first-fluke/oh-my-agent) |
 | addyosmani/agent-skills | Skills Collection | Production-grade engineering skills and slash-command workflows for AI coding agents. | All | 121.4k | [GitHub](https://github.com/addyosmani/agent-skills) |
-| trailofbits/skills | Skills Collection | Trail of Bits security research and audit Skills. | Claude | 8.5k | [GitHub](https://github.com/trailofbits/skills) |
-| playwright-skill | Single Skill | Playwright browser automation testing Skill. | Claude | 3.3k | [GitHub](https://github.com/lackeyjb/playwright-skill) |
+| trailofbits/skills | Skills Collection | Trail of Bits security research and audit Skills. | Claude Code | 8.5k | [GitHub](https://github.com/trailofbits/skills) |
+| playwright-skill | Single Skill | Playwright browser automation testing Skill. | Claude Code | 3.3k | [GitHub](https://github.com/lackeyjb/playwright-skill) |
 | markstream-install | Single Skill | Install streaming Markdown renderers across Vue, React, Svelte, Angular, and Vue 2 projects. | All | 3.1k | [GitHub](https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-install) |
-| skill-codex | Single Skill | Delegate tasks to Codex Skill. | Claude | 1.5k | [GitHub](https://github.com/skills-directory/skill-codex) |
-| claude-code-skills | Skills Collection | Professional Skills marketplace. | Claude | 1.6k | [GitHub](https://github.com/daymade/claude-code-skills) |
+| skill-codex | Single Skill | Delegate tasks to Codex Skill. | Claude Code | 1.5k | [GitHub](https://github.com/skills-directory/skill-codex) |
+| claude-code-skills | Skills Collection | Professional Skills marketplace. | Claude Code | 1.6k | [GitHub](https://github.com/daymade/claude-code-skills) |
 | elastic/agent-skills | Skills Collection | Official Elastic skills for Elasticsearch, Kibana, Observability, and Security workflows. | All | 615 | [GitHub](https://github.com/elastic/agent-skills) |
 | vercel-labs/agent-skills | Skills Collection | Vercel React/Web design best practices Skills. | All | 35.2k | [GitHub](https://github.com/vercel-labs/agent-skills) |
 | antfu/skills | Skills Collection | Vue/Vite/Vitest development Skills. | All | 6.1k | [GitHub](https://github.com/antfu/skills) |
@@ -154,70 +157,70 @@ Choose a section by what you want to do. The **Type** column distinguishes a sin
 | unit-test-generator | Single Skill | Unit test auto-generator Skill. | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/unit-test-generator) |
 | api-doc-generator | Single Skill | API documentation generator Skill. | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/api-doc-generator) |
 | debug-helper | Single Skill | Code debugging assistant Skill. | All | 673 | [GitHub](https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/debug-helper) |
-| birdview | Single Skill | Generate evidence-linked architecture and constraint maps, review planned change scope before implementation, and record verification results. | Claude/Codex | 710 | [GitHub](https://github.com/Qiuner/birdview) |
-| task-observer | Single Skill | Watches work sessions, logs where skills fail, and turns the corrections into proposed skill improvements. | Claude | 4.1k | [GitHub](https://github.com/rebelytics/one-skill-to-rule-them-all) |
-| reverse-engineer-anything | Single Skill | Inspect shipped binaries and JavaScript/Electron apps using REA CLI/MCP evidence; deep native analysis needs separately installed Hopper, Ghidra, or IDA. | Codex | 483.7k | [GitHub](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) |
-| claude-code-workflows | Skills Collection | Production-grade dev workflows with quality checks. | Claude | 725 | [GitHub](https://github.com/shinpr/claude-code-workflows) |
+| birdview | Single Skill | Generate evidence-linked architecture and constraint maps, review planned change scope before implementation, and record verification results. | Claude Code / OpenAI Codex | 710 | [GitHub](https://github.com/Qiuner/birdview) |
+| task-observer | Single Skill | Watches work sessions, logs where skills fail, and turns the corrections into proposed skill improvements. | Claude Code | 4.1k | [GitHub](https://github.com/rebelytics/one-skill-to-rule-them-all) |
+| reverse-engineer-anything | Single Skill | Inspect shipped binaries and JavaScript/Electron apps using REA CLI/MCP evidence; deep native analysis needs separately installed Hopper, Ghidra, or IDA. | OpenAI Codex | 483.7k | [GitHub](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) |
+| claude-code-workflows | Skills Collection | Production-grade dev workflows with quality checks. | Claude Code | 725 | [GitHub](https://github.com/shinpr/claude-code-workflows) |
 | obra/superpowers | Skills Collection | Complete dev workflow (Debug/TDD/Code Review/Planning). | All | 330.1k | [GitHub](https://github.com/obra/superpowers) |
 | context-engineering | Skills Collection | Context engineering and multi-Agent architecture. | All | 18.5k | [GitHub](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) |
 
 ### Tasks and Productivity
 
-| Name | Type | Description | Platforms | Stars | Source |
+| Name | Type | Description | Compatible tools | Stars | Source |
 | --- | --- | --- | --- | --- | --- |
-| anthropics/skills | Skills Collection | Anthropic's skills for document processing, design, and other tasks. | Claude | 202.4k | [GitHub](https://github.com/anthropics/skills) |
-| ComposioHQ/awesome-claude-skills | Skills Collection | Claude Skills collection by Composio. | Cursor/Claude/Codex | 80.6k | [GitHub](https://github.com/ComposioHQ/awesome-claude-skills) |
-| best-skills | Skills Collection | High-quality Skills collection for paper writing, dev workflow, and content creation. | Cursor/Claude/Codex/OpenClaw | 3.2k | [GitHub](https://github.com/xstongxue/best-skills) |
-| Skill Factory collection | Skills Collection | Ready-to-use skills for AWS architecture, app store optimization, and other workflows. | Claude | 918 | [GitHub](https://github.com/alirezarezvani/claude-code-skill-factory/tree/dev/generated-skills) |
-| sno-station-skills | Skills Collection | Skills for Claude Code and Codex: cross-vendor peer review, handoff when one agent hits its usage limit, delegation and reporting. | Cursor/Claude/Codex/OpenClaw | 875 | [GitHub](https://github.com/sno-ai/sno-station-skills) |
-| laolaoshiren/claude-code-skills-zh | Skills Collection | Curated Claude Code skills collection for Chinese developers, with 438+ curated skills and 20 original skills. | Cursor/Claude/Codex | 928 | [GitHub](https://github.com/laolaoshiren/claude-code-skills-zh) |
+| anthropics/skills | Skills Collection | Anthropic's skills for document processing, design, and other tasks. | Claude Code | 202.4k | [GitHub](https://github.com/anthropics/skills) |
+| ComposioHQ/awesome-claude-skills | Skills Collection | Claude Skills collection by Composio. | Cursor / Claude Code / OpenAI Codex | 80.6k | [GitHub](https://github.com/ComposioHQ/awesome-claude-skills) |
+| best-skills | Skills Collection | High-quality Skills collection for paper writing, dev workflow, and content creation. | Cursor / Claude Code / OpenAI Codex / OpenClaw | 3.2k | [GitHub](https://github.com/xstongxue/best-skills) |
+| Skill Factory collection | Skills Collection | Ready-to-use skills for AWS architecture, app store optimization, and other workflows. | Claude Code | 918 | [GitHub](https://github.com/alirezarezvani/claude-code-skill-factory/tree/dev/generated-skills) |
+| sno-station-skills | Skills Collection | Skills for Claude Code and Codex: cross-vendor peer review, handoff when one agent hits its usage limit, delegation and reporting. | Cursor / Claude Code / OpenAI Codex / OpenClaw | 875 | [GitHub](https://github.com/sno-ai/sno-station-skills) |
+| laolaoshiren/claude-code-skills-zh | Skills Collection | Curated Claude Code skills collection for Chinese developers, with 438+ curated skills and 20 original skills. | Cursor / Claude Code / OpenAI Codex | 928 | [GitHub](https://github.com/laolaoshiren/claude-code-skills-zh) |
 | nexscope-ai/eCommerce-Skills | Skills Collection | E-commerce skills for AI agents covering product research, marketing, and operations across Amazon, Shopify, TikTok Shop, and more. | All | 1.6k | [GitHub](https://github.com/nexscope-ai/eCommerce-Skills) |
 | nexscope-ai/Amazon-Skills | Skills Collection | Free Amazon seller skills for keyword research, competitor analysis, listing audits, and more. | All | 917 | [GitHub](https://github.com/nexscope-ai/Amazon-Skills) |
-| alirezarezvani/claude-skills | Skills Collection | 20+ productivity tools with 8 expert Agents. | Claude | 30.7k | [GitHub](https://github.com/alirezarezvani/claude-skills) |
+| alirezarezvani/claude-skills | Skills Collection | 20+ productivity tools with 8 expert Agents. | Claude Code | 30.7k | [GitHub](https://github.com/alirezarezvani/claude-skills) |
 | planning-with-files | Single Skill | Persistent file-based planning with task plans, findings, progress tracking, and session recovery for long-running agent work. | All | 28.3k | [GitHub](https://github.com/OthmanAdi/planning-with-files) |
 | coreyhaines31/marketingskills | Skills Collection | Marketing Skills (SEO/Copywriting/CRO/Ads). | All | 63.5k | [GitHub](https://github.com/coreyhaines31/marketingskills) |
-| changelog-generator | Single Skill | Generate changelogs from Git commits. | Claude | 80.6k | [GitHub](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/changelog-generator) |
+| changelog-generator | Single Skill | Generate changelogs from Git commits. | Claude Code | 80.6k | [GitHub](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/changelog-generator) |
 | new-term-radar | Skills Collection | Spots new AI model, product and repo names on X, Hugging Face, GitHub and sitemaps, then ranks the search terms behind them by Google Ads volume and DataForSEO Trends (an estimate of Google search interest). Three skills and an MCP server; needs an AIsa API key, and an optional GoAnyAPI key adds Google Trends related queries and country-level trend series. | All | 2.3k | [GitHub](https://github.com/zhuyansen/new-term-radar) |
-| answer-me-with-html | Single Skill | Agent skill that writes the answer as a Markdown draft and renders one offline HTML page, using about 1/8 of the output tokens. | Cursor/Claude/Codex/OpenCode | 6.7k | [GitHub](https://github.com/QingYunA/answer-me-with-html) |
-| career-ops | Single Skill | Open-source AI job search agent for Claude Code, Codex and OpenCode: scans company career pages, scores each job posting 1-5 against your CV, tailors an ATS-friendly resume and tracks applications; you submit every application yourself. No telemetry; your CV goes only to the AI provider you choose. [Website](https://career-ops.org) | Claude/Codex/OpenCode | 85.6k | [GitHub](https://github.com/career-ops-hq/career-ops) |
+| answer-me-with-html | Single Skill | Agent skill that writes the answer as a Markdown draft and renders one offline HTML page, using about 1/8 of the output tokens. | Cursor / Claude Code / OpenAI Codex / OpenCode | 6.7k | [GitHub](https://github.com/QingYunA/answer-me-with-html) |
+| career-ops | Single Skill | Open-source AI job search agent for Claude Code, Codex and OpenCode: scans company career pages, scores each job posting 1-5 against your CV, tailors an ATS-friendly resume and tracks applications; you submit every application yourself. No telemetry; your CV goes only to the AI provider you choose. [Website](https://career-ops.org) | Claude Code / OpenAI Codex / OpenCode | 85.6k | [GitHub](https://github.com/career-ops-hq/career-ops) |
 | last30days | Single Skill | Researches any topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web from the last 30 days, ranks results by real engagement (upvotes, likes, prediction-market odds), and writes one cited brief. Reddit, Hacker News, Polymarket and GitHub need no setup. | All | 77.7k | [GitHub](https://github.com/mvanhorn/last30days-skill) |
 
 ### Deployment and Operations
 
-| Name | Type | Description | Platforms | Stars | Source |
+| Name | Type | Description | Compatible tools | Stars | Source |
 | --- | --- | --- | --- | --- | --- |
-| microsoft/azure-skills | Skills Collection | Skills for provisioning, troubleshooting, and operating Azure services. | Cursor/Claude/Copilot/Codex/OpenCode | 1.7k | [GitHub](https://github.com/microsoft/azure-skills) |
-| claudekit-skills | Skills Collection | Docker/GCP/Cloudflare deployment and management. | Claude | 2.2k | [GitHub](https://github.com/mrgoonie/claudekit-skills) |
+| microsoft/azure-skills | Skills Collection | Skills for provisioning, troubleshooting, and operating Azure services. | Cursor / Claude Code / GitHub Copilot / OpenAI Codex / OpenCode | 1.7k | [GitHub](https://github.com/microsoft/azure-skills) |
+| claudekit-skills | Skills Collection | Docker/GCP/Cloudflare deployment and management. | Claude Code | 2.2k | [GitHub](https://github.com/mrgoonie/claudekit-skills) |
 
 ### Data Processing
 
-| Name | Type | Description | Platforms | Stars | Source |
+| Name | Type | Description | Compatible tools | Stars | Source |
 | --- | --- | --- | --- | --- | --- |
-| youtube-skills | Skills Collection | YouTube transcript, video search, channel and playlist skills for Claude Code, OpenClaw, Hermes Agent, and other agent runtimes. | Cursor/Claude/Codex/OpenClaw | 1.2k | [GitHub](https://github.com/ZeroPointRepo/youtube-skills) |
-| kordoc | Single Skill | Korean document (HWP/HWPX/PDF) to Markdown conversion, form filling, and HWPX generation Skill. | Claude | 3.2k | [GitHub](https://github.com/chrisryugj/kordoc/tree/main/plugins/kordoc/skills/kordoc) |
+| youtube-skills | Skills Collection | YouTube transcript, video search, channel and playlist skills for Claude Code, OpenClaw, Hermes Agent, and other agent runtimes. | Cursor / Claude Code / OpenAI Codex / OpenClaw | 1.2k | [GitHub](https://github.com/ZeroPointRepo/youtube-skills) |
+| kordoc | Single Skill | Korean document (HWP/HWPX/PDF) to Markdown conversion, form filling, and HWPX generation Skill. | Claude Code | 3.2k | [GitHub](https://github.com/chrisryugj/kordoc/tree/main/plugins/kordoc/skills/kordoc) |
 | jiangshan-atlas | Single Skill | Interactive Chinese historical atlas Skill for locating ancient places, classical poems, and figure trajectories. | All | 9.7k | [GitHub](https://github.com/DeanChensj/jiangshan-map/tree/main/skills/jiangshan-atlas) |
-| ava | Single Skill | Analyze files and databases, reuse business definitions, verify calculations, and generate interactive charts. | Claude/Codex | 1.7k | [GitHub](https://github.com/antvis/AVA/tree/ai/skills/ava) |
+| ava | Single Skill | Analyze files and databases, reuse business definitions, verify calculations, and generate interactive charts. | Claude Code / OpenAI Codex | 1.7k | [GitHub](https://github.com/antvis/AVA/tree/ai/skills/ava) |
 
 ### Writing
 
-| Name | Type | Description | Platforms | Stars | Source |
+| Name | Type | Description | Compatible tools | Stars | Source |
 | --- | --- | --- | --- | --- | --- |
-| doc-coauthoring | Single Skill | Document co-authoring Skill. | Claude | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring) |
-| internal-comms | Single Skill | Internal communications generation Skill. | Claude | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/internal-comms) |
-| docx | Single Skill | Word document processing Skill. | Claude | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/docx) |
-| pdf | Single Skill | Portable document format processing Skill. | Claude | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/pdf) |
-| pptx | Single Skill | PowerPoint presentation generator Skill. | Claude | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/pptx) |
-| xlsx | Single Skill | Excel spreadsheet processing Skill. | Claude | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/xlsx) |
+| doc-coauthoring | Single Skill | Document co-authoring Skill. | Claude Code | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring) |
+| internal-comms | Single Skill | Internal communications generation Skill. | Claude Code | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/internal-comms) |
+| docx | Single Skill | Word document processing Skill. | Claude Code | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/docx) |
+| pdf | Single Skill | Portable document format processing Skill. | Claude Code | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/pdf) |
+| pptx | Single Skill | PowerPoint presentation generator Skill. | Claude Code | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/pptx) |
+| xlsx | Single Skill | Excel spreadsheet processing Skill. | Claude Code | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/xlsx) |
 
 ### Design
 
-| Name | Type | Description | Platforms | Stars | Source |
+| Name | Type | Description | Compatible tools | Stars | Source |
 | --- | --- | --- | --- | --- | --- |
-| frontend-design | Single Skill | Frontend UI design Skill. | Claude | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/frontend-design) |
-| brand-guidelines | Single Skill | Brand design guidelines Skill. | Claude | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/brand-guidelines) |
-| canvas-design | Single Skill | Canvas design Skill. | Claude | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/canvas-design) |
-| theme-factory | Single Skill | Theme style factory Skill. | Claude | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/theme-factory) |
-| algorithmic-art | Single Skill | Algorithmic art generation Skill. | Claude | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/algorithmic-art) |
+| frontend-design | Single Skill | Frontend UI design Skill. | Claude Code | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/frontend-design) |
+| brand-guidelines | Single Skill | Brand design guidelines Skill. | Claude Code | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/brand-guidelines) |
+| canvas-design | Single Skill | Canvas design Skill. | Claude Code | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/canvas-design) |
+| theme-factory | Single Skill | Theme style factory Skill. | Claude Code | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/theme-factory) |
+| algorithmic-art | Single Skill | Algorithmic art generation Skill. | Claude Code | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/algorithmic-art) |
 | slack-gif-creator | Single Skill | Slack GIF creator Skill. | Claude | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator) |
 
 ## Contributing

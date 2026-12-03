@@ -156,7 +156,7 @@ Use the repository that contains the skill files, not a related project's reposi
 
 ### `platforms`
 
-Declared or intended support.
+Tools the upstream project supports, not the models or APIs it calls. The catalog column is called **Compatible tools**; this draft keeps the `platforms` field and its existing IDs.
 
 Allowed values:
 

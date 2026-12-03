@@ -10,7 +10,7 @@ const minimumStars = 512;
 
 function previousSourceUrls(markdown) {
   if (markdown.split(/\r?\n/).includes(`## ${formats.en.heading}`)) {
-    return new Set(parseCatalog(markdown, 'en').map(entry => entry.url));
+    return new Set(parseCatalog(markdown, 'en', { allowLegacyHeader: true }).map(entry => entry.url));
   }
   return new Set(Array.from(markdown.matchAll(/^- \[[^\]]+\]\((https:\/\/github\.com\/[^)\s]+)\) - /gm), match => match[1].replace(/\/$/, '')));
 }

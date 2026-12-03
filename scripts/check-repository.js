@@ -285,6 +285,16 @@ function validateKnownRegressions() {
       }
     }
   }
+
+  for (const file of ['README.md', 'README_ZH.md', 'docs/how-to-use.md']) {
+    const row = read(file).split('\n').find(line => line.startsWith('| OpenClaw |') || line.startsWith('| [OpenClaw]('));
+    const [, , user = '', workspace = ''] = (row || '').split('|');
+    const paths = cell => Array.from(cell.matchAll(/`([^`]+)`/g), match => match[1]);
+    if (!sameValues(paths(user), ['~/.openclaw/skills/']) ||
+        !sameValues(paths(workspace), ['<workspace>/skills/', '<workspace>/.agents/skills/'])) {
+      report(`${file}: the OpenClaw installation table must distinguish the shared skills directory from the workspace directories.`);
+    }
+  }
 }
 
 function validateReleaseReferences() {

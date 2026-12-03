@@ -12,7 +12,7 @@ This document is a compatibility guide aligned with the official Agent Skills sp
 - [Frontmatter 规范](#frontmatter-规范--frontmatter-specification)
 - [内容结构](#内容结构--content-structure)
 - [命名规范](#命名规范--naming-conventions)
-- [平台兼容性](#平台兼容性--platform-compatibility)
+- [兼容工具](#兼容工具--compatible-tools)
 - [最佳实践](#最佳实践--best-practices)
 
 ---
@@ -188,22 +188,13 @@ allowed-tools: Bash(git:*) Read
 
 ---
 
-## 平台兼容性 / Platform Compatibility
+<a id="平台兼容性--platform-compatibility"></a>
+
+## 兼容工具 / Compatible Tools
 
 ### 目录位置 / Directory Locations
 
-| 平台 | 全局目录 | 项目目录 |
-|------|----------|----------|
-| Cursor | `~/.cursor/skills/` | `.cursor/skills/` |
-| Claude Code | `~/.claude/skills/` | `.claude/skills/` |
-| GitHub Copilot | `~/.copilot/skills/` | `.github/skills/` |
-| Windsurf | `~/.codeium/windsurf/skills/` | `.devin/skills/` |
-| OpenAI Codex | `~/.codex/skills/` | `.codex/skills/` |
-| OpenCode | `~/.config/opencode/skills/` | `.opencode/skills/` |
-| OpenClaw | `~/.openclaw/skills/` | `skills/` |
-| Gemini CLI | `~/.gemini/skills/` | `.gemini/skills/` |
-
-平台目录和优先级可能变化，安装前请核对[平台使用指南](how-to-use.md#支持的平台)中的官方文档链接。
+技能的安装位置由加载它的工具决定，不由 `SKILL.md` 格式或底层模型决定。各工具的用户目录、项目或工作区目录以及官方来源见[安装目录表](how-to-use.md#兼容工具)。
 
 ### 兼容性注意事项
 

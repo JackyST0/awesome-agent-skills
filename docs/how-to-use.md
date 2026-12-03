@@ -1,23 +1,27 @@
 # 如何使用 Agent Skills
 
-本指南介绍如何在不同平台上安装和使用 Agent Skills。
+本指南按实际加载 `SKILL.md` 的工具说明安装位置。使用哪个模型不决定安装目录。
 
-## 支持的平台
+<a id="支持的平台"></a>
 
-| 平台 | 支持状态 | 全局目录 | 项目目录 |
-|------|---------|---------|---------|
-| [Cursor](https://cursor.com/docs/context/skills) | ✅ | `~/.cursor/skills/` | `.cursor/skills/` |
-| [Claude Code](https://code.claude.com/docs/en/skills) | ✅ | `~/.claude/skills/` | `.claude/skills/` |
-| [GitHub Copilot](https://docs.github.com/en/copilot/concepts/agents/about-agent-skills) | ✅ | `~/.copilot/skills/` | `.github/skills/` |
-| [Windsurf](https://docs.windsurf.com/windsurf/cascade/skills) | ✅ | `~/.codeium/windsurf/skills/` | `.devin/skills/` |
-| [OpenAI Codex](https://developers.openai.com/codex/skills) | ✅ | `~/.codex/skills/` | `.codex/skills/` |
-| [OpenCode](https://opencode.ai/docs/skills/) | ✅ | `~/.config/opencode/skills/` | `.opencode/skills/` |
-| [OpenClaw](https://docs.openclaw.ai/tools/skills) | ✅ | `~/.openclaw/skills/` | `skills/` |
-| [Gemini CLI](https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/skills.md) | ✅ | `~/.gemini/skills/` | `.gemini/skills/` |
+## 兼容工具
 
-> Windsurf 仍兼容旧项目目录 `.windsurf/skills/`，新项目应使用官方当前推荐的 `.devin/skills/`。
+| 工具（适用入口） | 用户目录 | 项目或工作区目录 |
+| --- | --- | --- |
+| [Grok Build 编辑器（原 Cursor）](https://docs.grok.com/build/agents-window/skills) | `~/.cursor/skills/` | `.cursor/skills/` |
+| [Grok Build 终端（`grok`）](https://github.com/xai-org/grok-build/blob/main/crates/codegen/xai-grok-pager/docs/user-guide/08-skills.md) | `~/.grok/skills/` | `.grok/skills/` |
+| [Claude Code](https://code.claude.com/docs/en/skills)（终端或[桌面 Code 页签](https://code.claude.com/docs/en/desktop)的本地会话） | `~/.claude/skills/` | `.claude/skills/` |
+| [GitHub Copilot](https://docs.github.com/en/copilot/concepts/agents/about-agent-skills) | `~/.copilot/skills/` | `.github/skills/` |
+| [Windsurf](https://docs.windsurf.com/windsurf/cascade/skills) | `~/.codeium/windsurf/skills/` | `.devin/skills/` |
+| [OpenAI Codex](https://developers.openai.com/codex/skills) | `~/.agents/skills/` | `.agents/skills/` |
+| [OpenCode](https://opencode.ai/docs/skills/) | `~/.config/opencode/skills/` | `.opencode/skills/` |
+| [OpenClaw](https://docs.openclaw.ai/tools/skills) | `~/.openclaw/skills/`（默认共享） | `<workspace>/skills/` 或 `<workspace>/.agents/skills/` |
+| [Gemini CLI](https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/skills.md) | `~/.gemini/skills/` | `.gemini/skills/` |
 
-> Gemini CLI 请使用下面的手动安装方式；内置安装器不提供 `Gemini` 选项。
+- **OpenClaw：** `<workspace>` 是 Agent 的[实际工作区](https://docs.openclaw.ai/concepts/agent-workspace)，不一定是当前 Git 仓库。默认工作区下可放 `~/.openclaw/workspace/skills/code-review/SKILL.md`；若仓库就是工作区，也可提交 `.agents/skills/code-review/SKILL.md`。同名时 `skills/` 优先。`~/.openclaw/skills/` 默认在同一状态目录的 Agent 之间共享，不是项目内的 `.openclaw/skills/`。
+- **Grok Build：** 表中列的是各入口自己的安装目录。`grok` 对 Cursor 目录的扫描受兼容设置控制；不能据此认定只声明 `Cursor` 的条目已验证过 `grok`。
+- **Windsurf：** 仍兼容旧项目目录 `.windsurf/skills/`，新项目使用 `.devin/skills/`。
+- **内置安装器：** Gemini CLI 和 `grok` 终端没有专用选项，请手动安装。上表是手动安装位置；本仓库安装器的 `codex` 选项仍写入 `~/.codex/skills/`。
 
 ## 安装方式
 
@@ -48,7 +52,7 @@ Copy-Item -LiteralPath '.\examples\code-review' -Destination $dest -Recurse -For
 
 重复安装会覆盖同名文件，不会清理旧版本独有的文件。如果改过已安装的 Skill，请先备份。
 
-使用其他工具时，按[平台表](#支持的平台)替换目标目录；项目级安装请使用目标项目内 skills 目录的完整路径。从合集安装时，只复制包含 `SKILL.md` 的单个技能文件夹。
+使用其他工具时，按[安装目录表](#兼容工具)替换目标目录；项目级安装请使用目标项目或工作区内技能目录的完整路径。从合集安装时，只复制包含 `SKILL.md` 的单个技能文件夹。
 
 > WSL 中的 `~` 默认是 Linux 家目录。如果工具运行在 Windows 本机，请用 Windows PowerShell 安装到 Windows 用户目录。
 
@@ -82,13 +86,13 @@ bash install.sh -p codex -s code-review
 
 ### 全局 Skills
 
-- 位置：`~/.cursor/skills/` 或 `~/.codex/skills/`
+- 位置示例：Cursor 的 `~/.cursor/skills/` 或 OpenAI Codex 的 `~/.agents/skills/`
 - 对所有项目生效
 - 适合通用工具类 skills
 
 ### 项目级 Skills
 
-- 位置：`.cursor/skills/` 或 `.codex/skills/`（在项目根目录）
+- 位置示例：Cursor 的 `.cursor/skills/` 或 OpenAI Codex 的 `.agents/skills/`（在项目根目录）
 - 仅对当前项目生效
 - 适合项目特定的 skills
 - 可以提交到 Git，与团队共享
@@ -126,7 +130,7 @@ AI：[如果 code-review skill 安装正确，会按照 skill 的格式输出]
 
 ### 查看已安装的 Skills
 
-以 Cursor 为例：Bash 运行 `ls "$HOME/.cursor/skills"`，Windows PowerShell 运行 `Get-ChildItem -LiteralPath (Join-Path $HOME '.cursor\skills')`。其他工具请替换为平台表中对应的目录。
+以 Cursor 为例：Bash 运行 `ls "$HOME/.cursor/skills"`，Windows PowerShell 运行 `Get-ChildItem -LiteralPath (Join-Path $HOME '.cursor\skills')`。其他工具请替换为安装表中对应的目录。
 
 ### 更新 Skill
 
@@ -138,7 +142,7 @@ AI：[如果 code-review skill 安装正确，会按照 skill 的格式输出]
 
 ## 优先级说明
 
-同名 Skill 同时存在于全局和项目目录时，各平台的加载与优先级规则并不完全相同。为避免加载结果不明确，应避免重复命名，并以本页“支持的平台”表格链接到的官方文档为准。
+同名 Skill 同时存在于用户和项目目录时，各工具的加载与优先级规则并不完全相同。请以[安装目录表](#兼容工具)链接的官方说明为准。
 
 ## 常见问题
 
