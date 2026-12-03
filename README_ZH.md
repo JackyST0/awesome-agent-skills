@@ -13,7 +13,9 @@
   <a href="README.md">English</a> | 简体中文
 </p>
 
-> 这里收录用于代码审查、数据分析、文档写作等任务的 Agent Skill 和合集。你可以按用途浏览或在线搜索，找到与你的工具兼容的 Skill。
+> 这里收录用于代码审查、数据分析、文档写作等任务的 Agent Skill 和合集。
+
+🌐 **[浏览在线目录](https://jackyst0.github.io/awesome-agent-skills/)**：按关键词或兼容工具搜索，也可以按用途和类型筛选。
 
 ## 快速开始
 

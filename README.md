@@ -13,7 +13,9 @@
   English | <a href="README_ZH.md">简体中文</a>
 </p>
 
-> A directory of Agent Skills and collections for code review, data analysis, writing, and more. Browse by task or search online to find skills that work with your tools.
+> A directory of Agent Skills and collections for code review, data analysis, writing, and more.
+
+🌐 **[Browse the online directory](https://jackyst0.github.io/awesome-agent-skills/)** — Search by keyword or compatible tool, or filter by use case and skill type.
 
 ## Quick Start
 
