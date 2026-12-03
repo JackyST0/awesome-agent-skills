@@ -13,7 +13,7 @@
   <a href="README.md">English</a> | 简体中文
 </p>
 
-本目录收录 Agent Skill 和 Skills 合集。实际托管 Skill 的公开 GitHub 仓库必须**至少有 512 星**，官方与社区项目适用[同一套收录标准](CONTRIBUTING.md#中文)。
+> 这里收录用于代码审查、数据分析、文档写作等任务的 Agent Skill 和合集。你可以按用途浏览或在线搜索，找到与你的工具兼容的 Skill。
 
 ## 快速开始
 
@@ -130,7 +130,7 @@
 
 ## Contributing
 
-提交单个 Skill 或合集时，请在两份 README 的同一分类各添加一行。[贡献指南](CONTRIBUTING.md#中文)列出了收录要求，以及 PR 需要附上的 `SKILL.md` 链接。
+无论是官方还是社区项目，实际托管 Skill 的公开 GitHub 仓库都须**至少有 512 星**。请在两份 README 的同一分类各添加一行，并按[贡献指南](CONTRIBUTING.md#中文)在 PR 中附上 `SKILL.md` 链接。
 
 ## 支持项目
 

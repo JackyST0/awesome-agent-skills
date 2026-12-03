@@ -13,7 +13,7 @@
   English | <a href="README_ZH.md">简体中文</a>
 </p>
 
-A curated directory of Agent Skills and collections. The public GitHub repository hosting the skills must have **at least 512 stars**. First-party and community submissions follow the [same criteria](CONTRIBUTING.md#english).
+> A directory of Agent Skills and collections for code review, data analysis, writing, and more. Browse by task or search online to find skills that work with your tools.
 
 ## Quick Start
 
@@ -130,7 +130,7 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 
 ## Contributing
 
-To submit a skill or collection, add one row to the same category in both READMEs. The [contribution guide](CONTRIBUTING.md#english) lists the criteria and the required `SKILL.md` links.
+First-party and community projects follow the same rule: the public GitHub repository hosting the skills must have **at least 512 stars**. Add one row to the same category in both READMEs. See the [contribution guide](CONTRIBUTING.md#english) for the `SKILL.md` links to include in your PR.
 
 ## Support
 
