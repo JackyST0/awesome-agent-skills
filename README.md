@@ -127,6 +127,7 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 | theme-factory | Single Skill | Theme style factory Skill. | Claude Code | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/theme-factory) |
 | algorithmic-art | Single Skill | Algorithmic art generation Skill. | Claude Code | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/algorithmic-art) |
 | slack-gif-creator | Single Skill | Slack GIF creator Skill. | Claude | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator) |
+| heygen-com/hyperframes | Skills Collection | Skills for creating videos from HTML, CSS and GSAP with a coding agent, and migrating Remotion projects. | Claude/Codex/Cursor/Gemini/Copilot/OpenCode | 93.4k | [GitHub](https://github.com/heygen-com/hyperframes/tree/main/skills) |
 
 ## Contributing
 

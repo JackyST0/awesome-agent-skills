@@ -127,6 +127,7 @@
 | theme-factory | 单个 Skill | 主题样式工厂 Skill | Claude Code | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/theme-factory) |
 | algorithmic-art | 单个 Skill | 算法艺术生成 Skill | Claude Code | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/algorithmic-art) |
 | slack-gif-creator | 单个 Skill | Slack GIF 创建 Skill | Claude | 202.4k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator) |
+| heygen-com/hyperframes | Skills 合集 | 用编码 Agent 以 HTML、CSS 和 GSAP 制作视频，并迁移 Remotion 项目的 Skills 合集 | Claude/Codex/Cursor/Gemini/Copilot/OpenCode | 93.4k | [GitHub](https://github.com/heygen-com/hyperframes/tree/main/skills) |
 
 ## Contributing
 
