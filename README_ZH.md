@@ -107,6 +107,9 @@ Skills 可在多个平台使用：
 | OpenAI Codex | `~/.codex/skills/` | `.codex/skills/` |
 | OpenCode | `~/.config/opencode/skills/` | `.opencode/skills/` |
 | OpenClaw | `~/.openclaw/skills/` | `skills/` |
+| Gemini CLI | `~/.gemini/skills/` | `.gemini/skills/` |
+
+Gemini CLI 的目录标签是 `Gemini`。请按[手动安装说明](#如何使用)复制 Skill；内置安装器不提供该平台选项。
 
 ## 如何使用
 

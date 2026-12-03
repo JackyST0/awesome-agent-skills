@@ -22,7 +22,7 @@ const formats = {
   },
 };
 
-const platformLabels = ['Cursor', 'Claude', 'Copilot', 'Windsurf', 'Codex', 'OpenCode', 'OpenClaw'];
+const platformLabels = Object.keys(require('../docs/platforms.json'));
 
 function sourceRepository(url) {
   const match = /^https:\/\/github\.com\/([A-Za-z0-9-]+\/[A-Za-z0-9_.-]+)(?:\/tree\/[^?#\s]+)?$/.exec(url);

@@ -35,6 +35,17 @@ test('rejects malformed table headers, old list rows and duplicate sources', () 
   assert.throws(() => parseCatalog(fixture('en', [enRow, enRow]), 'en'), /duplicate catalog entry/);
 });
 
+test('Gemini is a catalog label by itself and in bilingual multi-platform entries', () => {
+  const english = platforms => parseCatalog(fixture('en', [enRow.replace('Claude/Codex', platforms)]), 'en');
+  const chinese = platforms => parseCatalog(fixture('zh', [zhRow.replace('Codex/Claude', platforms)]), 'zh');
+  assert.equal(english('Gemini')[0].platform, 'gemini');
+  const index = buildIndex(english('Claude/Codex/Cursor/Gemini/Copilot/OpenCode'), chinese('Gemini/OpenCode/Copilot/Cursor/Codex/Claude'));
+  assert.equal(index[0].platform, 'cursor/claude/copilot/codex/opencode/gemini');
+  for (const invalid of ['gemini', 'Gemini CLI', 'Gemini/Gemini', 'All/Gemini']) {
+    assert.throws(() => english(invalid), /invalid platform list/);
+  }
+});
+
 test('translations must agree on the source, use case, type, platforms and stars', () => {
   const english = parseCatalog(fixture('en', [enRow]), 'en');
   const check = markdown => buildIndex(english, parseCatalog(markdown, 'zh'));

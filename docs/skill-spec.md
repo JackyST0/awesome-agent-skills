@@ -201,6 +201,7 @@ allowed-tools: Bash(git:*) Read
 | OpenAI Codex | `~/.codex/skills/` | `.codex/skills/` |
 | OpenCode | `~/.config/opencode/skills/` | `.opencode/skills/` |
 | OpenClaw | `~/.openclaw/skills/` | `skills/` |
+| Gemini CLI | `~/.gemini/skills/` | `.gemini/skills/` |
 
 平台目录和优先级可能变化，安装前请核对[平台使用指南](how-to-use.md#支持的平台)中的官方文档链接。
 

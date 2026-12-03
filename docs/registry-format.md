@@ -167,6 +167,7 @@ Allowed values:
 - `codex`
 - `opencode`
 - `openclaw`
+- `gemini` (Gemini CLI)
 - `all`
 
 Important:

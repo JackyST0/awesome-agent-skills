@@ -76,6 +76,7 @@
 - `Codex` - 仅 Codex
 - `OpenCode` - 仅 OpenCode
 - `OpenClaw` - 仅 OpenClaw
+- `Gemini` - Gemini CLI；仅调用 Gemini 模型或 API 不算支持该平台
 - 多个平台用 `/` 分隔：`Cursor/Claude`（仅列出已验证支持的平台）
 
 ### 用途和类型
@@ -225,6 +226,7 @@ Every use case uses the same six columns. Names and descriptions may be translat
 - `Codex` - Codex only
 - `OpenCode` - OpenCode only
 - `OpenClaw` - OpenClaw only
+- `Gemini` - Gemini CLI; using a Gemini model or API alone does not qualify
 - Multiple platforms separated by `/`: `Cursor/Claude` (list only platforms the project has verified)
 
 ### Use Cases and Types

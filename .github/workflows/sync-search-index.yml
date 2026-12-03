@@ -8,6 +8,7 @@ on:
       - 'README.md'
       - 'README_ZH.md'
       - 'docs/skills.json'
+      - 'docs/platforms.json'
       - 'scripts/sync-search-index.js'
       - 'scripts/catalog.js'
       - 'package.json'

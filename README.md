@@ -121,6 +121,9 @@ Skills work across multiple platforms:
 |Codex      |`~/.codex/skills/`           |`.codex/skills/`    |
 |OpenCode   |`~/.config/opencode/skills/` |`.opencode/skills/` |
 |OpenClaw   |`~/.openclaw/skills/`        |`skills/`           |
+|Gemini CLI |`~/.gemini/skills/`          |`.gemini/skills/`   |
+
+For Gemini CLI (catalog label `Gemini`), use [manual installation](#manual-install); the bundled installer does not target it.
 
 ## Skills by Use Case
 

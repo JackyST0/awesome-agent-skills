@@ -13,8 +13,11 @@
 | [OpenAI Codex](https://developers.openai.com/codex/skills) | ✅ | `~/.codex/skills/` | `.codex/skills/` |
 | [OpenCode](https://opencode.ai/docs/skills/) | ✅ | `~/.config/opencode/skills/` | `.opencode/skills/` |
 | [OpenClaw](https://docs.openclaw.ai/tools/skills) | ✅ | `~/.openclaw/skills/` | `skills/` |
+| [Gemini CLI](https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/skills.md) | ✅ | `~/.gemini/skills/` | `.gemini/skills/` |
 
 > Windsurf 仍兼容旧项目目录 `.windsurf/skills/`，新项目应使用官方当前推荐的 `.devin/skills/`。
+
+> Gemini CLI 请使用下面的手动安装方式；内置安装器不提供 `Gemini` 选项。
 
 ## 安装方式
 
