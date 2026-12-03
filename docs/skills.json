@@ -176,61 +176,6 @@
     "url": "https://github.com/browser-use/browser-use/tree/main/skills/browser-use"
   },
   {
-    "name": "code-review",
-    "nameZh": "code-review",
-    "desc": "智能代码审查示例 Skill",
-    "descEn": "Smart code review example Skill",
-    "stars": "673",
-    "platform": "all",
-    "category": "devtools",
-    "entryType": "single-skill",
-    "url": "https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/code-review"
-  },
-  {
-    "name": "git-commit",
-    "nameZh": "git-commit",
-    "desc": "Git 提交信息生成示例 Skill",
-    "descEn": "Git commit message generator Skill",
-    "stars": "673",
-    "platform": "all",
-    "category": "devtools",
-    "entryType": "single-skill",
-    "url": "https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/git-commit"
-  },
-  {
-    "name": "unit-test-generator",
-    "nameZh": "unit-test-generator",
-    "desc": "单元测试自动生成 Skill",
-    "descEn": "Unit test auto-generator Skill",
-    "stars": "673",
-    "platform": "all",
-    "category": "devtools",
-    "entryType": "single-skill",
-    "url": "https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/unit-test-generator"
-  },
-  {
-    "name": "api-doc-generator",
-    "nameZh": "api-doc-generator",
-    "desc": "API 文档生成 Skill",
-    "descEn": "API documentation generator Skill",
-    "stars": "673",
-    "platform": "all",
-    "category": "devtools",
-    "entryType": "single-skill",
-    "url": "https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/api-doc-generator"
-  },
-  {
-    "name": "debug-helper",
-    "nameZh": "debug-helper",
-    "desc": "代码调试助手 Skill",
-    "descEn": "Code debugging assistant Skill",
-    "stars": "673",
-    "platform": "all",
-    "category": "devtools",
-    "entryType": "single-skill",
-    "url": "https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/debug-helper"
-  },
-  {
     "name": "birdview",
     "nameZh": "birdview",
     "desc": "根据源码生成带证据的架构与约束视图，在实现前审查修改范围，并记录实际验证结果",
