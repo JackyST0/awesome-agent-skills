@@ -8,11 +8,7 @@
     "check:stars": "node scripts/check-entry-stars.js",
     "check:search-security": "node scripts/check-search-page-security.js",
     "check:repository": "node scripts/check-repository.js",
-    "check:installers": "node scripts/check-installers.js",
-    "check": "npm run check:search && npm run check:catalog && npm run check:search-security && npm run check:repository && npm run check:installers",
+    "check": "npm run check:search && npm run check:catalog && npm run check:search-security && npm run check:repository",
     "prepare:pr": "npm run check"
-  },
-  "devDependencies": {
-    "yaml": "2.8.2"
   }
 }

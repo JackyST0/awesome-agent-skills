@@ -30,9 +30,20 @@ test('type and use case are independent, and the platform field is explicit', ()
 
 test('rejects malformed table headers, old list rows and duplicate sources', () => {
   const english = fixture('en', [enRow]);
-  assert.throws(() => parseCatalog(english.replace('Platforms | Stars', 'Stars | Platforms'), 'en'), /expected header/);
+  assert.throws(() => parseCatalog(english.replace('Compatible tools | Stars', 'Stars | Compatible tools'), 'en'), /expected header/);
   assert.throws(() => parseCatalog(english.replace(enRow, '- [Tool](URL) - Old row'), 'en'), /expected a catalog table row/);
   assert.throws(() => parseCatalog(fixture('en', [enRow, enRow]), 'en'), /duplicate catalog entry/);
+});
+
+test('full tool names and exact short labels produce the same bilingual index', () => {
+  const english = platforms => parseCatalog(fixture('en', [enRow.replace('Claude/Codex', platforms)]), 'en');
+  const chinese = platforms => parseCatalog(fixture('zh', [zhRow.replace('Codex/Claude', platforms)]), 'zh');
+  assert.equal(english('Gemini')[0].platform, 'gemini');
+  const index = buildIndex(english('Claude/Codex/Cursor/Gemini/Copilot/OpenCode'), chinese('OpenCode / Gemini CLI / GitHub Copilot / Cursor / OpenAI Codex / Claude Code'));
+  assert.equal(index[0].platform, 'cursor/claude/copilot/codex/opencode/gemini');
+  for (const invalid of ['gemini', 'Gemini API', 'Gemini/Gemini CLI', 'Claude/Claude Code', 'All/Gemini', 'OpenClaw/', 'Claude Desktop']) {
+    assert.throws(() => english(invalid), /invalid compatible tools/);
+  }
 });
 
 test('translations must agree on the source, use case, type, platforms and stars', () => {
@@ -58,4 +69,8 @@ test('star refresh only changes the Stars cell for the exact source repository',
 test('a format-only migration does not count existing URLs as new submissions', () => {
   const legacy = `## Development Tools\n\n- [Tool](${source}) - 512 ⭐ - Example.`;
   assert.deepEqual(previousSourceUrls(legacy), previousSourceUrls(fixture('en', [enRow])));
+  const historical = fixture('en', [enRow]).replaceAll('Compatible tools | Stars', 'Platforms | Stars');
+  assert.deepEqual(previousSourceUrls(historical), new Set([source]));
+  assert.throws(() => parseCatalog(historical, 'en'), /expected header/);
+  assert.throws(() => previousSourceUrls(historical.replace('Platforms | Stars', 'Stars | Platforms')), /expected header/);
 });

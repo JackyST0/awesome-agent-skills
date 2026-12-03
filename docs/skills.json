@@ -184,7 +184,7 @@
     "platform": "all",
     "category": "devtools",
     "entryType": "single-skill",
-    "url": "https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/code-review"
+    "url": "https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/code-review"
   },
   {
     "name": "git-commit",
@@ -195,7 +195,7 @@
     "platform": "all",
     "category": "devtools",
     "entryType": "single-skill",
-    "url": "https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/git-commit"
+    "url": "https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/git-commit"
   },
   {
     "name": "unit-test-generator",
@@ -206,7 +206,7 @@
     "platform": "all",
     "category": "devtools",
     "entryType": "single-skill",
-    "url": "https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/unit-test-generator"
+    "url": "https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/unit-test-generator"
   },
   {
     "name": "api-doc-generator",
@@ -217,7 +217,7 @@
     "platform": "all",
     "category": "devtools",
     "entryType": "single-skill",
-    "url": "https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/api-doc-generator"
+    "url": "https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/api-doc-generator"
   },
   {
     "name": "debug-helper",
@@ -228,7 +228,7 @@
     "platform": "all",
     "category": "devtools",
     "entryType": "single-skill",
-    "url": "https://github.com/JackyST0/awesome-agent-skills/tree/main/examples/debug-helper"
+    "url": "https://github.com/JackyST0/awesome-agent-skills/tree/v1.1.0/examples/debug-helper"
   },
   {
     "name": "birdview",
@@ -295,6 +295,17 @@
     "category": "devtools",
     "entryType": "collection",
     "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering"
+  },
+  {
+    "name": "100x Engineer Skill",
+    "nameZh": "100x Engineer Skill",
+    "desc": "规划开发任务，测试实现，并对指定性质进行形式化验证。需安装 100x CLI、Node.js 22+ 和 Git",
+    "descEn": "Plan coding tasks, test the implementation, and formally verify stated properties. Requires the 100x CLI, Node.js 22+, and Git",
+    "stars": "3.7k",
+    "platform": "cursor/claude/codex",
+    "category": "devtools",
+    "entryType": "collection",
+    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill"
   },
   {
     "name": "anthropics/skills",
@@ -539,6 +550,17 @@
     "url": "https://github.com/antvis/AVA/tree/ai/skills/ava"
   },
   {
+    "name": "alphasift",
+    "nameZh": "alphasift",
+    "desc": "按策略筛选七个市场的股票并排序，评估已保存的筛选结果",
+    "descEn": "Screen and rank stocks across seven markets and evaluate saved screening results",
+    "stars": "656",
+    "platform": "cursor/claude/codex/openclaw",
+    "category": "data",
+    "entryType": "single-skill",
+    "url": "https://github.com/ZhuLinsen/alphasift"
+  },
+  {
     "name": "doc-coauthoring",
     "nameZh": "doc-coauthoring",
     "desc": "文档协作撰写 Skill",
@@ -669,5 +691,16 @@
     "category": "design",
     "entryType": "single-skill",
     "url": "https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator"
+  },
+  {
+    "name": "heygen-com/hyperframes",
+    "nameZh": "heygen-com/hyperframes",
+    "desc": "用编码 Agent 以 HTML、CSS 和 GSAP 制作视频，并迁移 Remotion 项目的 Skills 合集",
+    "descEn": "Skills for creating videos from HTML, CSS and GSAP with a coding agent, and migrating Remotion projects",
+    "stars": "93.4k",
+    "platform": "cursor/claude/copilot/codex/opencode/gemini",
+    "category": "design",
+    "entryType": "collection",
+    "url": "https://github.com/heygen-com/hyperframes/tree/main/skills"
   }
 ]
