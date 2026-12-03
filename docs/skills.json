@@ -297,6 +297,17 @@
     "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering"
   },
   {
+    "name": "100x Engineer Skill",
+    "nameZh": "100x Engineer Skill",
+    "desc": "规划开发任务，测试实现，并对指定性质进行形式化验证。需安装 100x CLI、Node.js 22+ 和 Git",
+    "descEn": "Plan coding tasks, test the implementation, and formally verify stated properties. Requires the 100x CLI, Node.js 22+, and Git",
+    "stars": "3.7k",
+    "platform": "cursor/claude/codex",
+    "category": "devtools",
+    "entryType": "collection",
+    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill"
+  },
+  {
     "name": "anthropics/skills",
     "nameZh": "anthropics/skills",
     "desc": "Anthropic 的文档处理、设计等 Skills",
