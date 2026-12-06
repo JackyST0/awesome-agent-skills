@@ -67,6 +67,7 @@
 | context-engineering | Skills 合集 | 上下文工程和多 Agent 架构 Skills | All | 18.5k | [GitHub](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) |
 | 100x Engineer Skill | Skills 合集 | 规划开发任务，测试实现，并对指定性质进行形式化验证。需安装 `100x` CLI、Node.js 22+ 和 Git | Claude Code / Cursor / OpenAI Codex | 3.7k | [GitHub](https://github.com/DeadInternetStudios/100x-engineer-skill) |
 | cli-printing-press | Skills 合集 | 根据 API 文档或 OpenAPI 规范生成 Go CLI、配套 Skill 和 MCP 服务器，并对生成的 CLI 进行审查、评分和发布。运行需 `cli-printing-press` 程序；标准安装需 Go 1.26.11+ 和 Node.js/npm | Claude Code / OpenAI Codex | 5.1k | [GitHub](https://github.com/mvanhorn/cli-printing-press) |
+| gpt6-prompt-dovahzul | 单个 Skill | 面向 Codex 等字面执行型智能体的提示词架构师 Skill，内置抗上下文压缩磁盘账本、13 套场景骨架与 7 个零依赖 Python 自检/对账脚本 | Claude Code / OpenAI Codex / Grok Build / Antigravity | 1 | [GitHub](https://github.com/lonyness/gpt6-prompt-dovahzul) |
 
 ### 任务与效率
 
