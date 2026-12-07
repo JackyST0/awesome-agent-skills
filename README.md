@@ -89,6 +89,8 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 | career-ops | Single Skill | Open-source AI job search agent for Claude Code, Codex and OpenCode: scans company career pages, scores each job posting 1-5 against your CV, tailors an ATS-friendly resume and tracks applications; you submit every application yourself. No telemetry; your CV goes only to the AI provider you choose. [Website](https://career-ops.org) | Claude Code / OpenAI Codex / OpenCode | 85.6k | [GitHub](https://github.com/career-ops-hq/career-ops) |
 | last30days | Single Skill | Researches any topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web from the last 30 days, ranks results by real engagement (upvotes, likes, prediction-market odds), and writes one cited brief. Reddit, Hacker News, Polymarket and GitHub need no setup. | All | 77.7k | [GitHub](https://github.com/mvanhorn/last30days-skill) |
 
+| star-gate-smoke-test | Single Skill | Temporary row used to verify the star gate workflow; removed after the test. | Claude Code | 0 | [GitHub](https://github.com/ludditenoti-maker/nameio-plugin) |
+
 ### Deployment and Operations
 
 | Name | Type | Description | Compatible tools | Stars | Source |
