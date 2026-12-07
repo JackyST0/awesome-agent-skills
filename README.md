@@ -67,6 +67,7 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 | context-engineering | Skills Collection | Context engineering and multi-Agent architecture. | All | 18.5k | [GitHub](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) |
 | 100x Engineer Skill | Skills Collection | Plan coding tasks, test the implementation, and formally verify stated properties. Requires the `100x` CLI, Node.js 22+, and Git. | Claude Code / Cursor / OpenAI Codex | 4.9k | [GitHub](https://github.com/DeadInternetStudios/100x-engineer-skill) |
 | cli-printing-press | Skills Collection | Generate Go CLIs, companion skills, and MCP servers from API docs or OpenAPI specs, then review, score, and publish the CLIs. Requires the `cli-printing-press` binary; the standard installer needs Go 1.26.11+ and Node.js/npm. | Claude Code / OpenAI Codex | 5.1k | [GitHub](https://github.com/mvanhorn/cli-printing-press) |
+| Agent Primitives (ap) | Skills Collection | Pure-Rust CLI, bundled `SKILL.md`, and 38-tool MCP server (`6`-tool `scoped`/`audit` profiles, `-78.8%` schema bytes) for 10-language AST slicing, CI log compression, 6-gate verification, and local `ap usage` cache-hit tracking. | All | 2 | [GitHub](https://github.com/xgbtxy/ap) |
 
 ### Tasks and Productivity
 
