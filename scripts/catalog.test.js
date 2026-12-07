@@ -1,7 +1,7 @@
 const assert = require('node:assert/strict');
 const test = require('node:test');
-const { formats, parseCatalog, buildIndex } = require('./catalog');
-const { previousSourceUrls } = require('./check-entry-stars');
+const { formats, formatStars, parseCatalog, buildIndex, parseStars } = require('./catalog');
+const { previousSourceUrls, evaluateSources, minimumStars } = require('./check-entry-stars');
 const { updateStarColumn } = require('./update-stars');
 
 const source = 'https://github.com/example/skill/tree/main/skills/tool';
@@ -73,4 +73,46 @@ test('a format-only migration does not count existing URLs as new submissions', 
   assert.deepEqual(previousSourceUrls(historical), new Set([source]));
   assert.throws(() => parseCatalog(historical, 'en'), /expected header/);
   assert.throws(() => previousSourceUrls(historical.replace('Platforms | Stars', 'Stars | Platforms')), /expected header/);
+});
+
+test('star values format and parse consistently', () => {
+  assert.equal(formatStars(0), '0');
+  assert.equal(formatStars(512), '512');
+  assert.equal(formatStars(999), '999');
+  assert.equal(formatStars(1000), '1.0k');
+  assert.equal(formatStars(1234), '1.2k');
+  assert.equal(parseStars('0'), 0);
+  assert.equal(parseStars('512'), 512);
+  assert.equal(parseStars('1.2k'), 1200);
+  assert.equal(parseStars('1k'), 1000);
+  assert.throws(() => parseStars('1.2m'), /Invalid Stars value/);
+});
+
+test('star gate evaluates thresholds, displayed values and unverifiable sources', () => {
+  const entries = [
+    { name: 'Fresh', url: 'https://github.com/example/fresh', stars: '620' },
+    { name: 'Stale but honest', url: 'https://github.com/example/stale', stars: '500' },
+    { name: 'Rounded', url: 'https://github.com/example/rounded', stars: '1.3k' },
+    { name: 'Low', url: 'https://github.com/example/low', stars: '0' },
+    { name: 'Inflated', url: 'https://github.com/example/inflated', stars: '10k' },
+    { name: 'Missing', url: 'https://github.com/example/missing', stars: '600' },
+    { name: 'Skill directory', url: 'https://github.com/example/missing/tree/main/skills/tool', stars: '600' },
+  ];
+  const counts = {
+    'example/fresh': 620,
+    'example/stale': 620,
+    'example/rounded': 1250,
+    'example/low': 0,
+    'example/inflated': 6000,
+  };
+  const results = evaluateSources(entries, repository => {
+    if (!(repository in counts)) throw new Error('HTTP 404');
+    return { visibility: 'public', stargazers_count: counts[repository] };
+  });
+  assert.deepEqual(results.map(result => result.status), [
+    'ok', 'ok', 'ok', 'below-threshold', 'stars-mismatch', 'unverifiable', 'unverifiable',
+  ]);
+  assert.equal(results[0].repository, 'example/fresh');
+  assert.equal(results[5].stars, null);
+  assert.equal(minimumStars, 512);
 });

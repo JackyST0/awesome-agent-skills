@@ -1,0 +1,93 @@
+name: Entry Star Gate
+
+# pull_request_target runs the workflow from the trusted base branch, so it is
+# not held behind the first-time-contributor approval gate. Never check out or
+# execute code from the pull request itself in this workflow.
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: entry-star-gate-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  star-gate:
+    name: Star gate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      PR_NUMBER: ${{ github.event.pull_request.number }}
+      PR_ACTION: ${{ github.event.action }}
+      BASE_SHA: ${{ github.event.pull_request.base.sha }}
+
+    steps:
+      - name: Check out the trusted base branch
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Read the pull request catalog without checking it out
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --depth=1 origin "+refs/pull/${PR_NUMBER}/head"
+          git show "FETCH_HEAD:README.md" > "$RUNNER_TEMP/pr-README.md" || {
+            echo "::warning::README.md could not be read from the pull request."
+            : > "$RUNNER_TEMP/pr-README.md"
+          }
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+
+      - name: Check new catalog sources
+        id: gate
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          args=(--readme "$RUNNER_TEMP/pr-README.md" --json "$RUNNER_TEMP/result.json" --comment "$RUNNER_TEMP/comment.md")
+          if [ "$PR_ACTION" = "opened" ]; then
+            args+=(--auto-close)
+          fi
+          node scripts/check-entry-stars.js "${args[@]}"
+
+      - name: Report the result
+        if: always()
+        run: |
+          set -euo pipefail
+          if [ ! -f "$RUNNER_TEMP/result.json" ]; then
+            echo "The star gate did not produce a result; skipping the report."
+            exit 0
+          fi
+
+          comment_id=$(gh api "repos/${GH_REPO}/issues/${PR_NUMBER}/comments?per_page=100" \
+            --jq '[.[] | select(.body | contains("<!-- entry-star-gate -->")) | .id][0] // empty')
+
+          if [ "$(jq -r '.passed' "$RUNNER_TEMP/result.json")" = "true" ] && [ -z "$comment_id" ]; then
+            echo "Star gate passed; no earlier report to update."
+          elif [ -n "$comment_id" ]; then
+            jq -n --rawfile body "$RUNNER_TEMP/comment.md" '{body: $body}' \
+              | gh api -X PATCH "repos/${GH_REPO}/issues/${PR_NUMBER}/comments/${comment_id}" --input -
+          else
+            jq -n --rawfile body "$RUNNER_TEMP/comment.md" '{body: $body}' \
+              | gh api -X POST "repos/${GH_REPO}/issues/${PR_NUMBER}/comments" --input -
+          fi
+
+          if [ "$(jq -r '.close' "$RUNNER_TEMP/result.json")" = "true" ] && [ "$PR_ACTION" = "opened" ]; then
+            gh pr close "$PR_NUMBER" --repo "$GH_REPO"
+          fi
+
+      - name: Fail when the star gate fails
+        if: steps.gate.outcome == 'failure'
+        run: exit 1

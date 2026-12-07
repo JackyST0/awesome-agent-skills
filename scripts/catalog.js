@@ -37,6 +37,16 @@ function splitTableLine(line) {
   return line.split(/(?<!\\)\|/);
 }
 
+function formatStars(count) {
+  return count >= 1000 ? `${(count / 1000).toFixed(1)}k` : String(count);
+}
+
+function parseStars(value) {
+  const match = /^(\d+(?:\.\d+)?)(k?)$/.exec(value.trim());
+  if (!match) throw new Error(`Invalid Stars value: ${value}`);
+  return Math.round(Number(match[1]) * (match[2] ? 1000 : 1));
+}
+
 function plainText(value) {
   return value.replace(/\\\|/g, '|').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/`([^`]+)`/g, '$1')
     .replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\s+/g, ' ').trim();
@@ -138,4 +148,4 @@ function buildIndex(english, chinese) {
   return index;
 }
 
-module.exports = { formats, parseCatalog, buildIndex, sourceRepository, splitTableLine };
+module.exports = { formats, parseCatalog, buildIndex, sourceRepository, splitTableLine, formatStars, parseStars };

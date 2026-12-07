@@ -2,17 +2,9 @@
 
 const fs = require('fs');
 const https = require('https');
-const { formats, parseCatalog, buildIndex, sourceRepository, splitTableLine } = require('./catalog');
+const { formats, formatStars, parseCatalog, buildIndex, sourceRepository, splitTableLine } = require('./catalog');
 
 const ROOT = require('path').resolve(__dirname, '..');
-
-// Format star count (e.g., 1234 -> 1.2k)
-function formatStars(count) {
-  if (count >= 1000) {
-    return (count / 1000).toFixed(1) + 'k';
-  }
-  return count.toString();
-}
 
 // Fetch repo info from GitHub API, following repository redirects.
 function fetchRepoInfo(repoOrPath, originalRepo = repoOrPath, redirectCount = 0) {

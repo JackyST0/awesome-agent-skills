@@ -124,7 +124,9 @@ npm run check
 
 `npm run check` 会校验双语条目和搜索索引能否生成，并检查搜索页安全、JSON 格式和 Markdown 相对链接。不需要提交 `docs/skills.json`。
 
-PR 检查通过 GitHub API 核对新增或更换链接的条目，不采用 README 里的星数。维护者可在已登录 GitHub CLI 的环境中运行 `npm run check:stars` 核查整个目录；是否真正提供可用的 Skill 仍需审核源码。
+PR 检查通过 GitHub API 核对新增或更换链接的条目，不采用 README 里的星数，并会指出 Stars 列明显高于真实星数的填报值。维护者可在已登录 GitHub CLI 的环境中运行 `npm run check:stars` 核查整个目录；是否真正提供可用的 Skill 仍需审核源码。
+
+新增源仓库低于 512 星时，`Star gate` 会在 PR 中评论具体星数；首次提交的 PR 会被自动关闭，星数达标后可重新提交。
 
 ### 报告问题
 
@@ -260,7 +262,9 @@ npm run check
 
 `npm run check` validates the bilingual entries and search-index generation, and checks search-page security, JSON syntax, and relative Markdown links. You do not need to submit `docs/skills.json`.
 
-PR checks look up new or relinked entries using the GitHub API rather than the displayed star counts. Maintainers can run `npm run check:stars` with an authenticated GitHub CLI to audit the full catalog. Reviewers still verify that the linked source ships usable skills.
+PR checks look up new or relinked entries using the GitHub API rather than the displayed star counts, and flag Stars cells that claim noticeably more stars than the repository has. Maintainers can run `npm run check:stars` with an authenticated GitHub CLI to audit the full catalog. Reviewers still verify that the linked source ships usable skills.
+
+When a new source repository has fewer than 512 stars, the `Star gate` check comments the actual count on the PR. A first submission is closed automatically; you are welcome to resubmit once the repository reaches the threshold.
 
 ### Report Issues
 
