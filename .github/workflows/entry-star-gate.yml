@@ -3,6 +3,11 @@ name: Entry Star Gate
 # pull_request_target runs the workflow from the trusted base branch, so it is
 # not held behind the first-time-contributor approval gate. Never check out or
 # execute code from the pull request itself in this workflow.
+#
+# GitHub blocks pull_request_target by default in public repositories. The
+# repository-level Actions policy "Allow pull_request_target for the entry star
+# gate" allows it for this file only; without that policy the run fails at
+# startup with no jobs.
 
 on:
   pull_request_target:
