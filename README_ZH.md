@@ -128,6 +128,7 @@
 | algorithmic-art | 单个 Skill | 算法艺术生成 Skill | Claude Code | 205.2k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/algorithmic-art) |
 | slack-gif-creator | 单个 Skill | Slack GIF 创建 Skill | Claude | 205.2k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator) |
 | heygen-com/hyperframes | Skills 合集 | 用编码 Agent 以 HTML、CSS 和 GSAP 制作视频，并迁移 Remotion 项目的 Skills 合集 | Claude/Codex/Cursor/Gemini/Copilot/OpenCode | 96.8k | [GitHub](https://github.com/heygen-com/hyperframes/tree/main/skills) |
+| mint-threejs-skills | Skills 合集 | 面向浏览器端 Three.js 应用、GLB 模型查看器与 3D 资产工作流的 Agent Skills 合集 | Claude/Codex/Cursor/Gemini/Copilot | 128 | [GitHub](https://github.com/mintdotgg/mint-threejs-skills) |
 
 ## Contributing
 
