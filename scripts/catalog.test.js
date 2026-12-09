@@ -1,7 +1,7 @@
 const assert = require('node:assert/strict');
 const test = require('node:test');
 const { formats, formatStars, parseCatalog, buildIndex, parseStars } = require('./catalog');
-const { previousSourceUrls, evaluateSources, minimumStars } = require('./check-entry-stars');
+const { previousSourceUrls, lenientSourceEntries, evaluateSources, minimumStars } = require('./check-entry-stars');
 const { updateStarColumn } = require('./update-stars');
 
 const source = 'https://github.com/example/skill/tree/main/skills/tool';
@@ -97,6 +97,7 @@ test('star gate evaluates thresholds, displayed values and unverifiable sources'
     { name: 'Inflated', url: 'https://github.com/example/inflated', stars: '10k' },
     { name: 'Missing', url: 'https://github.com/example/missing', stars: '600' },
     { name: 'Skill directory', url: 'https://github.com/example/missing/tree/main/skills/tool', stars: '600' },
+    { name: 'Bad stars cell', url: 'https://github.com/example/badcell', stars: '' },
   ];
   const counts = {
     'example/fresh': 620,
@@ -104,15 +105,25 @@ test('star gate evaluates thresholds, displayed values and unverifiable sources'
     'example/rounded': 1250,
     'example/low': 0,
     'example/inflated': 6000,
+    'example/badcell': 700,
   };
   const results = evaluateSources(entries, repository => {
     if (!(repository in counts)) throw new Error('HTTP 404');
     return { visibility: 'public', stargazers_count: counts[repository] };
   });
   assert.deepEqual(results.map(result => result.status), [
-    'ok', 'ok', 'ok', 'below-threshold', 'stars-mismatch', 'unverifiable', 'unverifiable',
+    'ok', 'ok', 'ok', 'below-threshold', 'stars-mismatch', 'unverifiable', 'unverifiable', 'ok',
   ]);
   assert.equal(results[0].repository, 'example/fresh');
   assert.equal(results[5].stars, null);
+  assert.equal(results[7].displayed, null);
   assert.equal(minimumStars, 512);
+});
+
+test('a malformed row still exposes its source to the star gate', () => {
+  const broken = fixture('en', ['| Broken | Skill | Bad type. | Claude | 0 | [GitHub](https://github.com/example/broken) |']);
+  assert.throws(() => parseCatalog(broken, 'en'), /valid type/);
+  assert.deepEqual(lenientSourceEntries(broken), [
+    { name: 'Broken', url: 'https://github.com/example/broken', stars: '0' },
+  ]);
 });

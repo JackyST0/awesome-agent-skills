@@ -61,8 +61,19 @@ jobs:
         continue-on-error: true
         run: |
           set -euo pipefail
-          args=(--readme "$RUNNER_TEMP/pr-README.md" --json "$RUNNER_TEMP/result.json" --comment "$RUNNER_TEMP/comment.md")
+          auto_close=false
           if [ "$PR_ACTION" = "opened" ]; then
+            auto_close=true
+          elif [ "$PR_ACTION" = "synchronize" ]; then
+            # A push after a maintainer reopened the PR should not close it again.
+            reopened=$(gh api --paginate --slurp "repos/${GH_REPO}/issues/${PR_NUMBER}/timeline?per_page=100" \
+              | jq '[.[][] | select(.event == "reopened")] | length')
+            if [ "$reopened" = "0" ]; then
+              auto_close=true
+            fi
+          fi
+          args=(--readme "$RUNNER_TEMP/pr-README.md" --json "$RUNNER_TEMP/result.json" --comment "$RUNNER_TEMP/comment.md")
+          if [ "$auto_close" = "true" ]; then
             args+=(--auto-close)
           fi
           node scripts/check-entry-stars.js "${args[@]}"
@@ -89,8 +100,11 @@ jobs:
               | gh api -X POST "repos/${GH_REPO}/issues/${PR_NUMBER}/comments" --input -
           fi
 
-          if [ "$(jq -r '.close' "$RUNNER_TEMP/result.json")" = "true" ] && [ "$PR_ACTION" = "opened" ]; then
-            gh pr close "$PR_NUMBER" --repo "$GH_REPO"
+          if [ "$(jq -r '.close' "$RUNNER_TEMP/result.json")" = "true" ]; then
+            state=$(gh pr view "$PR_NUMBER" --repo "$GH_REPO" --json state --jq .state)
+            if [ "$state" = "OPEN" ]; then
+              gh pr close "$PR_NUMBER" --repo "$GH_REPO"
+            fi
           fi
 
       - name: Fail when the star gate fails

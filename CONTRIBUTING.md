@@ -126,7 +126,7 @@ npm run check
 
 PR 检查通过 GitHub API 核对新增或更换链接的条目，不采用 README 里的星数，并会指出 Stars 列明显高于真实星数的填报值。维护者可在已登录 GitHub CLI 的环境中运行 `npm run check:stars` 核查整个目录；是否真正提供可用的 Skill 仍需审核源码。
 
-新增源仓库低于 512 星时，`Star gate` 会在 PR 中评论具体星数；首次提交的 PR 会被自动关闭，星数达标后可重新提交。
+新增源仓库低于 512 星时，`Star gate` 会在 PR 中评论具体星数并自动关闭 PR（维护者重新打开后不再自动关闭）；星数达标后可重新提交。
 
 ### 报告问题
 
@@ -264,7 +264,7 @@ npm run check
 
 PR checks look up new or relinked entries using the GitHub API rather than the displayed star counts, and flag Stars cells that claim noticeably more stars than the repository has. Maintainers can run `npm run check:stars` with an authenticated GitHub CLI to audit the full catalog. Reviewers still verify that the linked source ships usable skills.
 
-When a new source repository has fewer than 512 stars, the `Star gate` check comments the actual count on the PR. A first submission is closed automatically; you are welcome to resubmit once the repository reaches the threshold.
+When a new source repository has fewer than 512 stars, the `Star gate` check comments the actual count and closes the PR; it stops closing after a maintainer reopens it. You are welcome to resubmit once the repository reaches the threshold.
 
 ### Report Issues
 

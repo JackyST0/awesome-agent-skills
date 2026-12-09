@@ -3,7 +3,7 @@
 const { execFileSync } = require('node:child_process');
 const fs = require('node:fs');
 const path = require('node:path');
-const { formats, formatStars, parseCatalog, parseStars, sourceRepository } = require('./catalog');
+const { formats, formatStars, parseCatalog, parseStars, sourceRepository, splitTableLine } = require('./catalog');
 
 const root = path.resolve(__dirname, '..');
 const minimumStars = 512;
@@ -17,6 +17,32 @@ function previousSourceUrls(markdown) {
     return new Set(parseCatalog(markdown, 'en', { allowLegacyHeader: true }).map(entry => entry.url));
   }
   return new Set(Array.from(markdown.matchAll(/^- \[[^\]]+\]\((https:\/\/github\.com\/[^)\s]+)\) - /gm), match => match[1].replace(/\/$/, '')));
+}
+
+// When a row breaks the catalog format, fall back to the last cell of every table
+// row so a low-star submission cannot dodge the gate with malformed markdown.
+function lenientSourceEntries(markdown) {
+  const entries = [];
+  for (const line of markdown.split(/\r?\n/)) {
+    const trimmed = line.trim();
+    if (!trimmed.startsWith('|') || !trimmed.endsWith('|')) continue;
+    const cells = splitTableLine(trimmed).slice(1, -1).map(cell => cell.trim());
+    if (cells.length < 2) continue;
+    const link = /^\[[^\]]+\]\(([^\s)]+)\)$/.exec(cells[cells.length - 1]);
+    if (!link) continue;
+    const url = link[1].replace(/\/$/, '');
+    try {
+      sourceRepository(url);
+    } catch {
+      continue;
+    }
+    entries.push({
+      name: cells[0].replace(/`/g, '').trim() || url,
+      url,
+      stars: cells.length >= 5 ? cells[cells.length - 2] : '',
+    });
+  }
+  return entries;
 }
 
 function argument(name) {
@@ -46,7 +72,12 @@ function fetchRepositoryMetadata(repository) {
 function evaluateSources(entries, resolve, minimum = minimumStars) {
   return entries.map(entry => {
     const repository = sourceRepository(entry.url);
-    const displayed = parseStars(entry.stars);
+    let displayed = null;
+    try {
+      displayed = parseStars(entry.stars);
+    } catch {
+      displayed = null;
+    }
     const result = { name: entry.name, repository, url: entry.url, displayed };
     let metadata;
     try {
@@ -56,7 +87,7 @@ function evaluateSources(entries, resolve, minimum = minimumStars) {
     }
     const stars = metadata.stargazers_count;
     if (stars < minimum) return { ...result, stars, status: 'below-threshold', detail: '' };
-    if (displayed - stars > starsTolerance) return { ...result, stars, status: 'stars-mismatch', detail: '' };
+    if (displayed !== null && displayed - stars > starsTolerance) return { ...result, stars, status: 'stars-mismatch', detail: '' };
     return { ...result, stars, status: 'ok', detail: '' };
   });
 }
@@ -75,24 +106,24 @@ function cell(value) {
 }
 
 function renderComment(results, { minimum, close, error }) {
-  const status = error ? 'could not run' : results.some(result => result.status !== 'ok') ? 'failed' : 'passed';
+  const failures = results.filter(result => result.status !== 'ok');
+  const status = error && !results.length ? 'could not run' : error || failures.length ? 'failed' : 'passed';
   const lines = [commentMarker, `### Star gate: ${status}`, ''];
   if (error) {
-    lines.push(`The catalog table in \`README.md\` could not be read: ${error}`, '', 'Please fix the table and push a new commit.');
-    return `${lines.join('\n')}\n`;
+    lines.push(`The catalog table in \`README.md\` has a format error: ${error}`, '', 'Fix the table so the full validation can pass; the star result below comes from a lenient scan of the added rows.', '');
   }
   if (!results.length) {
-    lines.push('This PR adds no new or relinked catalog sources, so there is nothing to verify.');
+    if (!error) lines.push('This PR adds no new or relinked catalog sources, so there is nothing to verify.');
     return `${lines.join('\n')}\n`;
   }
 
   lines.push('| Entry | Source repository | Stars | README | Result |', '| --- | --- | --- | --- | --- |');
   for (const result of results) {
     const stars = result.stars === null ? '—' : result.stars.toLocaleString('en-US');
-    lines.push(`| ${cell(result.name)} | \`${result.repository}\` | ${stars} | ${result.displayed.toLocaleString('en-US')} | ${statusLabel(result, minimum)} |`);
+    const displayed = result.displayed === null ? '—' : result.displayed.toLocaleString('en-US');
+    lines.push(`| ${cell(result.name)} | \`${result.repository}\` | ${stars} | ${displayed} | ${statusLabel(result, minimum)} |`);
   }
 
-  const failures = results.filter(result => result.status !== 'ok');
   if (failures.some(result => result.status === 'below-threshold')) {
     lines.push('', `Every catalog entry must point at a public GitHub repository with at least **${minimum} stars** at review time; first-party and community submissions follow the same rule. See [CONTRIBUTING.md](https://github.com/${process.env.GITHUB_REPOSITORY || 'JackyST0/awesome-agent-skills'}/blob/main/CONTRIBUTING.md#inclusion-requirements).`);
   }
@@ -104,7 +135,7 @@ function renderComment(results, { minimum, close, error }) {
   }
   if (close) {
     lines.push('', 'This PR was closed automatically because a source repository is below the threshold. You are welcome to resubmit once it reaches the minimum.');
-  } else if (failures.length) {
+  } else if (failures.length || error) {
     lines.push('', 'The check re-runs on every push; update the PR when the sources qualify.');
   }
   return `${lines.join('\n')}\n`;
@@ -116,20 +147,38 @@ function main() {
   const commentPath = argument('--comment');
   const autoClose = flag('--auto-close');
 
+  let head;
   let entries = [];
   let previousUrls = new Set();
   let parseError;
+  let baseFailed = false;
+
   try {
-    entries = parseCatalog(fs.readFileSync(readmePath, 'utf8'), 'en');
-    if (process.env.BASE_SHA) {
-      const previous = execFileSync('git', ['show', `${process.env.BASE_SHA}:README.md`], { cwd: root, encoding: 'utf8' });
-      previousUrls = previousSourceUrls(previous);
-    }
+    head = fs.readFileSync(readmePath, 'utf8');
   } catch (error) {
     parseError = error.message;
   }
+  if (head !== undefined) {
+    try {
+      entries = parseCatalog(head, 'en');
+    } catch (error) {
+      parseError = error.message;
+      entries = lenientSourceEntries(head);
+    }
+  }
+  if (process.env.BASE_SHA) {
+    try {
+      const previous = execFileSync('git', ['show', `${process.env.BASE_SHA}:README.md`], { cwd: root, encoding: 'utf8' });
+      previousUrls = previousSourceUrls(previous);
+    } catch (error) {
+      baseFailed = true;
+      parseError = parseError || `cannot read README.md at ${process.env.BASE_SHA}: ${error.message}`;
+    }
+  }
 
-  const results = parseError ? [] : evaluateSources(entries.filter(entry => !previousUrls.has(entry.url)), fetchRepositoryMetadata);
+  const results = head !== undefined && !baseFailed
+    ? evaluateSources(entries.filter(entry => !previousUrls.has(entry.url)), fetchRepositoryMetadata)
+    : [];
   const failures = results.filter(result => result.status !== 'ok');
   const close = autoClose && results.some(result => result.status === 'below-threshold');
   const report = {
@@ -166,4 +215,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = { previousSourceUrls, evaluateSources, minimumStars, commentMarker };
+module.exports = { previousSourceUrls, lenientSourceEntries, evaluateSources, minimumStars, commentMarker };
