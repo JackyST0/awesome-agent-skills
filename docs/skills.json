@@ -440,6 +440,17 @@
     "url": "https://github.com/mvanhorn/last30days-skill"
   },
   {
+    "name": "printing-press-library",
+    "nameZh": "printing-press-library",
+    "desc": "600 多个 pp-* Skill，每个对应一个非官方 API 客户端 CLI（体育、出行、餐饮、开发工具等），另附一个用于查找合适 Skill 的发现 Skill。每个 Skill 需安装对应的 Go CLI 程序；部分服务需要自己的账号或 API Key",
+    "descEn": "Over 600 focused pp-* skills, one per unofficial API client CLI (sports, travel, food, dev tools and more), plus a discovery skill that finds the right one. Each skill installs a Go CLI binary; some services need your own account or API key",
+    "stars": "2.2k",
+    "platform": "cursor/claude/codex/openclaw",
+    "category": "productivity",
+    "entryType": "collection",
+    "url": "https://github.com/mvanhorn/printing-press-library"
+  },
+  {
     "name": "microsoft/azure-skills",
     "nameZh": "microsoft/azure-skills",
     "desc": "用于 Azure 服务部署、故障排查与运维的 Skills",
