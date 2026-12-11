@@ -264,6 +264,17 @@
     "url": "https://github.com/mvanhorn/cli-printing-press"
   },
   {
+    "name": "cocoindex-code",
+    "nameZh": "cocoindex-code",
+    "desc": "面向编码 Agent 的 AST 语义代码搜索：用 tree-sitter 按语法切块，嵌入向量由本地模型或云端模型生成并存入 sqlite-vec，增量重建索引；提供 ccc 命令行、Agent Skill 和 stdio MCP 服务器。需安装 ccc CLI（uv tool install 'cocoindex-code[full]'）",
+    "descEn": "AST-based semantic code search for coding agents: tree-sitter chunks, embeddings in sqlite-vec from a local model or a cloud provider, incremental re-indexing; ccc CLI, agent skill and stdio MCP server. Requires the ccc CLI (uv tool install 'cocoindex-code[full]')",
+    "stars": "3.0k",
+    "platform": "cursor/claude/codex",
+    "category": "devtools",
+    "entryType": "single-skill",
+    "url": "https://github.com/cocoindex-io/cocoindex-code/tree/main/skills/ccc"
+  },
+  {
     "name": "anthropics/skills",
     "nameZh": "anthropics/skills",
     "desc": "Anthropic 的文档处理、设计等 Skills",
