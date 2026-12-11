@@ -19,8 +19,21 @@ function previousSourceUrls(markdown) {
   return new Set(Array.from(markdown.matchAll(/^- \[[^\]]+\]\((https:\/\/github\.com\/[^)\s]+)\) - /gm), match => match[1].replace(/\/$/, '')));
 }
 
-// When a row breaks the catalog format, fall back to the last cell of every table
-// row so a low-star submission cannot dodge the gate with malformed markdown.
+function githubSource(cell) {
+  const match = /\[[^\]]+\]\((https:\/\/github\.com\/[^)\s]+)\)/.exec(cell);
+  if (!match) return null;
+  const url = match[1].replace(/\/$/, '');
+  try {
+    sourceRepository(url);
+    return url;
+  } catch {
+    return null;
+  }
+}
+
+// When a row breaks the catalog format, fall back to the source link in the last
+// cell, then to a link embedded in the name cell, so a low-star submission cannot
+// dodge the gate with malformed or truncated markdown.
 function lenientSourceEntries(markdown) {
   const entries = [];
   for (const line of markdown.split(/\r?\n/)) {
@@ -28,16 +41,11 @@ function lenientSourceEntries(markdown) {
     if (!trimmed.startsWith('|') || !trimmed.endsWith('|')) continue;
     const cells = splitTableLine(trimmed).slice(1, -1).map(cell => cell.trim());
     if (cells.length < 2) continue;
-    const link = /^\[[^\]]+\]\(([^\s)]+)\)$/.exec(cells[cells.length - 1]);
-    if (!link) continue;
-    const url = link[1].replace(/\/$/, '');
-    try {
-      sourceRepository(url);
-    } catch {
-      continue;
-    }
+    let url = cells.length >= 6 ? githubSource(cells[cells.length - 1]) : null;
+    if (!url) url = githubSource(cells[0]);
+    if (!url) continue;
     entries.push({
-      name: cells[0].replace(/`/g, '').trim() || url,
+      name: cells[0].replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[`*]/g, '').trim() || url,
       url,
       stars: cells.length >= 5 ? cells[cells.length - 2] : '',
     });

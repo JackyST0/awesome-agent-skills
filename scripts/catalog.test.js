@@ -127,3 +127,11 @@ test('a malformed row still exposes its source to the star gate', () => {
     { name: 'Broken', url: 'https://github.com/example/broken', stars: '0' },
   ]);
 });
+
+test('a truncated row keeps its source link from the name cell', () => {
+  const truncated = fixture('en', ['| **[Truncated](https://github.com/example/truncated)** | Only a description. |']);
+  assert.throws(() => parseCatalog(truncated, 'en'), /expected 6 columns/);
+  assert.deepEqual(lenientSourceEntries(truncated), [
+    { name: 'Truncated', url: 'https://github.com/example/truncated', stars: '' },
+  ]);
+});
