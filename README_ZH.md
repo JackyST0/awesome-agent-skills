@@ -67,6 +67,7 @@
 | context-engineering | Skills 合集 | 上下文工程和多 Agent 架构 Skills | All | 18.5k | [GitHub](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) |
 | 100x Engineer Skill | Skills 合集 | 规划开发任务，测试实现，并对指定性质进行形式化验证。需安装 `100x` CLI、Node.js 22+ 和 Git | Claude Code / Cursor / OpenAI Codex | 4.9k | [GitHub](https://github.com/DeadInternetStudios/100x-engineer-skill) |
 | cli-printing-press | Skills 合集 | 根据 API 文档或 OpenAPI 规范生成 Go CLI、配套 Skill 和 MCP 服务器，并对生成的 CLI 进行审查、评分和发布。运行需 `cli-printing-press` 程序；标准安装需 Go 1.26.11+ 和 Node.js/npm | Claude Code / OpenAI Codex | 5.1k | [GitHub](https://github.com/mvanhorn/cli-printing-press) |
+| cocoindex-code | 单个 Skill | 面向编码 Agent 的 AST 语义代码搜索：用 tree-sitter 按语法切块，嵌入向量由本地模型或云端模型生成并存入 sqlite-vec，增量重建索引；提供 `ccc` 命令行、Agent Skill 和 stdio MCP 服务器。需安装 `ccc` CLI（`uv tool install 'cocoindex-code[full]'`） | Claude Code / OpenAI Codex / Cursor | 3.0k | [GitHub](https://github.com/cocoindex-io/cocoindex-code/tree/main/skills/ccc) |
 
 ### 任务与效率
 
