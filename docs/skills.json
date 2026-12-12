@@ -187,6 +187,17 @@
     "url": "https://github.com/Qiuner/birdview"
   },
   {
+    "name": "Archify",
+    "nameZh": "Archify",
+    "desc": "将自然语言、Mermaid 或代码仓库转为 10 种离线交互 HTML 图表、4 套风格一页式解答、源码静态架构诊断与 GitHub PR / GitLab MR 变更图解。需本地 Node.js 环境",
+    "descEn": "Interactive HTML diagrams (10 types), 4-style one-page explainers, static Architecture Diagnosis, and GitHub PR / GitLab MR diff walkthroughs from plain language, Mermaid, or codebases. Requires local Node.js",
+    "stars": "108.0k",
+    "platform": "cursor/claude/copilot/codex/opencode",
+    "category": "devtools",
+    "entryType": "collection",
+    "url": "https://github.com/tt-a1i/archify"
+  },
+  {
     "name": "task-observer",
     "nameZh": "task-observer",
     "desc": "观察工作会话，记录 Skills 失效之处，并将修正转化为 Skills 改进建议",
