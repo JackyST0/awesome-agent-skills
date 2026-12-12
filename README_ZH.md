@@ -60,6 +60,7 @@
 | expo/skills | Skills 合集 | Expo/React Native 开发 Skills | All | 4.3k | [GitHub](https://github.com/expo/skills) |
 | browser-use/browser-use | 单个 Skill | 浏览器自动化 Skill | All | 122.9k | [GitHub](https://github.com/browser-use/browser-use/tree/main/skills/browser-use) |
 | birdview | 单个 Skill | 根据源码生成带证据的架构与约束视图，在实现前审查修改范围，并记录实际验证结果 | Claude Code / OpenAI Codex | 715 | [GitHub](https://github.com/Qiuner/birdview) |
+| Archify | Skills 合集 | 将自然语言、Mermaid 或代码仓库转为 10 种离线交互 HTML 图表、4 套风格一页式解答、源码静态架构诊断与 GitHub PR / GitLab MR 变更图解。需本地 Node.js 环境 | Claude Code / OpenAI Codex / Cursor / OpenCode / GitHub Copilot / Devin | 108.0k | [GitHub](https://github.com/tt-a1i/archify) |
 | task-observer | 单个 Skill | 观察工作会话，记录 Skills 失效之处，并将修正转化为 Skills 改进建议 | Claude Code | 4.1k | [GitHub](https://github.com/rebelytics/one-skill-to-rule-them-all) |
 | reverse-engineer-anything | 单个 Skill | 用 REA CLI/MCP 分析二进制与 JavaScript/Electron 应用并保留证据；原生深度分析需自备 Hopper、Ghidra 或 IDA | OpenAI Codex | 491.7k | [GitHub](https://github.com/morluto/rea/tree/main/.agents/skills/reverse-engineer-anything) |
 | claude-code-workflows | Skills 合集 | 生产级开发工作流，自动化质量检查 | Claude Code | 725 | [GitHub](https://github.com/shinpr/claude-code-workflows) |
