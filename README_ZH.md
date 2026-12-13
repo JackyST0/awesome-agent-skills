@@ -91,6 +91,7 @@
 | career-ops | 单个 Skill | 开源的 AI 求职智能体：扫描公司招聘页面，对照你的简历为每个职位打 1-5 分，定制 ATS 友好的简历并跟踪申请；每份申请都由你自己提交。无遥测，简历只发送给你选择的 AI 服务。 | Claude Code / OpenAI Codex / OpenCode | 86.9k | [GitHub](https://github.com/career-ops-hq/career-ops) |
 | last30days | 单个 Skill | 调研任意话题在过去 30 天内的 Reddit、X、YouTube、TikTok、Hacker News、Polymarket、GitHub 和网页讨论，按真实互动数据（点赞、投票、预测市场赔率）排序，生成一份带引用的简报。Reddit、Hacker News、Polymarket 和 GitHub 无需配置 | All | 81.6k | [GitHub](https://github.com/mvanhorn/last30days-skill) |
 | printing-press-library | Skills 合集 | 600 多个 `pp-*` Skill，每个对应一个非官方 API 客户端 CLI（体育、出行、餐饮、开发工具等），另附一个用于查找合适 Skill 的发现 Skill。每个 Skill 需安装对应的 Go CLI 程序；部分服务需要自己的账号或 API Key | Cursor / Claude Code / OpenAI Codex / OpenClaw | 2.2k | [GitHub](https://github.com/mvanhorn/printing-press-library) |
+| COG-second-brain | Skills 合集 | 自我进化的 Obsidian 第二大脑：49 个 Skill 覆盖头脑风暴记录、每日简报、每周复盘、人脉 CRM 和知识整理，另附 10 个执行与验证 Agent | Cursor / Claude Code / OpenAI Codex / Gemini CLI / Kiro | 1.6k | [GitHub](https://github.com/huytieu/COG-second-brain) |
 
 ### 部署运维
 
