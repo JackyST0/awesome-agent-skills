@@ -87,14 +87,14 @@ jobs:
             exit 0
           fi
 
-          comment_id=$(gh api "repos/${GH_REPO}/issues/${PR_NUMBER}/comments?per_page=100" \
-            --jq '[.[] | select(.body | contains("<!-- entry-star-gate -->")) | .id][0] // empty')
+          comment_id=$(gh api --paginate --slurp "repos/${GH_REPO}/issues/${PR_NUMBER}/comments?per_page=100" \
+            | jq -r 'first(.[][] | select(.user.login == "github-actions[bot]" and (.body | startswith("<!-- entry-star-gate -->"))) | .id) // empty')
 
           if [ "$(jq -r '.passed' "$RUNNER_TEMP/result.json")" = "true" ] && [ -z "$comment_id" ]; then
             echo "Star gate passed; no earlier report to update."
           elif [ -n "$comment_id" ]; then
             jq -n --rawfile body "$RUNNER_TEMP/comment.md" '{body: $body}' \
-              | gh api -X PATCH "repos/${GH_REPO}/issues/${PR_NUMBER}/comments/${comment_id}" --input -
+              | gh api -X PATCH "repos/${GH_REPO}/issues/comments/${comment_id}" --input - --silent
           else
             jq -n --rawfile body "$RUNNER_TEMP/comment.md" '{body: $body}' \
               | gh api -X POST "repos/${GH_REPO}/issues/${PR_NUMBER}/comments" --input -
