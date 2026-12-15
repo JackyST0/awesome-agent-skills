@@ -473,6 +473,17 @@
     "url": "https://github.com/mvanhorn/printing-press-library"
   },
   {
+    "name": "COG-second-brain",
+    "nameZh": "COG-second-brain",
+    "desc": "自我进化的 Obsidian 第二大脑：49 个 Skill 覆盖头脑风暴记录、每日简报、每周复盘、人脉 CRM 和知识整理，另附 10 个执行与验证 Agent",
+    "descEn": "Self-evolving Obsidian second brain: 49 skills for braindumps, daily briefs, weekly reviews, a people CRM and knowledge consolidation, plus 10 worker and verifier agents",
+    "stars": "1.6k",
+    "platform": "cursor/claude/codex/gemini",
+    "category": "productivity",
+    "entryType": "collection",
+    "url": "https://github.com/huytieu/COG-second-brain"
+  },
+  {
     "name": "microsoft/azure-skills",
     "nameZh": "microsoft/azure-skills",
     "desc": "用于 Azure 服务部署、故障排查与运维的 Skills",
