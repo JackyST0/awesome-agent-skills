@@ -109,6 +109,7 @@
 | jiangshan-atlas | 单个 Skill | 中国历史地图与古诗地名、人物轨迹定位可视化 Skill | All | 10.6k | [GitHub](https://github.com/DeanChensj/jiangshan-map/tree/main/skills/jiangshan-atlas) |
 | ava | 单个 Skill | 连接文件和数据库，复用业务口径，核对查询结果并生成交互图表 | Claude Code / OpenAI Codex | 1.7k | [GitHub](https://github.com/antvis/AVA/tree/ai/skills/ava) |
 | alphasift | 单个 Skill | 按策略筛选七个市场的股票并排序，评估已保存的筛选结果 | Cursor / Claude Code / OpenAI Codex / OpenClaw | 758 | [GitHub](https://github.com/ZhuLinsen/alphasift) |
+| website-traffic-lookup | 单个 Skill | 查询网站月访问量估算、流量渠道分布、主要国家来源、RDAP 注册信息与批量域名对比，附观测日期与置信度标注 | Claude Code / Cursor / OpenAI Codex | 2 | [GitHub](https://github.com/vaneform/vaneform-mcp/tree/main/skills/website-traffic-lookup) |
 
 ### 写作
 
