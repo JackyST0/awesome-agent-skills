@@ -74,6 +74,7 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 
 | Name | Type | Description | Compatible tools | Stars | Source |
 | --- | --- | --- | --- | --- | --- |
+| aplai | Skill | Free job-application skill (apl.ai): direct ATS search, verified PDF tailoring, approval gate, and Gmail receipts. | Claude Code / Cursor / Codex / Meta Muse / Grok Bot | - | [GitHub](https://github.com/knat01/aplai-free-job-agent) |
 | anthropics/skills | Skills Collection | Anthropic's skills for document processing, design, and other tasks. | Claude Code | 207.9k | [GitHub](https://github.com/anthropics/skills) |
 | ComposioHQ/awesome-claude-skills | Skills Collection | Claude Skills collection by Composio. | Cursor / Claude Code / OpenAI Codex | 81.6k | [GitHub](https://github.com/ComposioHQ/awesome-claude-skills) |
 | best-skills | Skills Collection | High-quality Skills collection for paper writing, dev workflow, and content creation. | Cursor / Claude Code / OpenAI Codex / OpenClaw | 3.3k | [GitHub](https://github.com/xstongxue/best-skills) |
