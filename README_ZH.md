@@ -132,6 +132,7 @@
 | algorithmic-art | 单个 Skill | 算法艺术生成 Skill | Claude Code | 207.9k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/algorithmic-art) |
 | slack-gif-creator | 单个 Skill | Slack GIF 创建 Skill | Claude | 207.9k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator) |
 | heygen-com/hyperframes | Skills 合集 | 用编码 Agent 以 HTML、CSS 和 GSAP 制作视频，并迁移 Remotion 项目的 Skills 合集 | Claude/Codex/Cursor/Gemini/Copilot/OpenCode | 102.7k | [GitHub](https://github.com/heygen-com/hyperframes/tree/main/skills) |
+| bklit/bklit-ui | Skills 合集 | 在 React 和 React Native 应用中安装、组合、主题化和设计 Bklit UI 动画图表组件，从 Recharts、shadcn/ui 图表和 TanStack Charts 迁移，并为图表部件找到准确名称的 Skills 合集 | Cursor / Claude Code | 2.2k | [GitHub](https://github.com/bklit/bklit-ui/tree/main/skills) |
 
 ## Contributing
 
