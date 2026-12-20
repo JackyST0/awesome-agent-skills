@@ -92,6 +92,7 @@
 | last30days | 单个 Skill | 调研任意话题在过去 30 天内的 Reddit、X、YouTube、TikTok、Hacker News、Polymarket、GitHub 和网页讨论，按真实互动数据（点赞、投票、预测市场赔率）排序，生成一份带引用的简报。Reddit、Hacker News、Polymarket 和 GitHub 无需配置 | All | 84.3k | [GitHub](https://github.com/mvanhorn/last30days-skill) |
 | printing-press-library | Skills 合集 | 600 多个 `pp-*` Skill，每个对应一个非官方 API 客户端 CLI（体育、出行、餐饮、开发工具等），另附一个用于查找合适 Skill 的发现 Skill。每个 Skill 需安装对应的 Go CLI 程序；部分服务需要自己的账号或 API Key | Cursor / Claude Code / OpenAI Codex / OpenClaw | 2.2k | [GitHub](https://github.com/mvanhorn/printing-press-library) |
 | COG-second-brain | Skills 合集 | 自我进化的 Obsidian 第二大脑：49 个 Skill 覆盖头脑风暴记录、每日简报、每周复盘、人脉 CRM 和知识整理，另附 10 个执行与验证 Agent | Cursor / Claude Code / OpenAI Codex / Gemini CLI | 1.6k | [GitHub](https://github.com/huytieu/COG-second-brain) |
+| traxy-ai/traxy-plugin | Skills 合集 | 面向 B2B 团队的 AI GTM 引擎，支持通过 MCP 查找 B2B 潜在客户、ICP 客户开发以及可选人工审批的 LinkedIn 和邮件外联。 | Cursor / Claude Code / ChatGPT / Gemini | 0 | [GitHub](https://github.com/traxy-ai/traxy-plugin) |
 
 ### 部署运维
 
