@@ -109,6 +109,7 @@
 | jiangshan-atlas | 单个 Skill | 中国历史地图与古诗地名、人物轨迹定位可视化 Skill | All | 10.6k | [GitHub](https://github.com/DeanChensj/jiangshan-map/tree/main/skills/jiangshan-atlas) |
 | ava | 单个 Skill | 连接文件和数据库，复用业务口径，核对查询结果并生成交互图表 | Claude Code / OpenAI Codex | 1.7k | [GitHub](https://github.com/antvis/AVA/tree/ai/skills/ava) |
 | alphasift | 单个 Skill | 按策略筛选七个市场的股票并排序，评估已保存的筛选结果 | Cursor / Claude Code / OpenAI Codex / OpenClaw | 758 | [GitHub](https://github.com/ZhuLinsen/alphasift) |
+| china-hospital-lookup | 单个 Skill | 基于 Zenodo CC-BY-4.0 开源数据集与免鉴权只读 MCP，查询中国大陆 13 城 112 家核验涉外国际医院、公立限价参考、医疗签证边界与中英就诊短语 | Claude Code / OpenAI Codex / Cursor / OpenClaw | 0 | [GitHub](https://github.com/ChinaMedVisit/china-tier3a-imc-healthcare-dataset/tree/main/skills/china-hospital-lookup) |
 
 ### 写作
 

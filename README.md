@@ -109,6 +109,7 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 | jiangshan-atlas | Single Skill | Interactive Chinese historical atlas Skill for locating ancient places, classical poems, and figure trajectories. | All | 10.6k | [GitHub](https://github.com/DeanChensj/jiangshan-map/tree/main/skills/jiangshan-atlas) |
 | ava | Single Skill | Analyze files and databases, reuse business definitions, verify calculations, and generate interactive charts. | Claude Code / OpenAI Codex | 1.7k | [GitHub](https://github.com/antvis/AVA/tree/ai/skills/ava) |
 | alphasift | Single Skill | Screen and rank stocks across seven markets and evaluate saved screening results. | Cursor / Claude Code / OpenAI Codex / OpenClaw | 758 | [GitHub](https://github.com/ZhuLinsen/alphasift) |
+| china-hospital-lookup | Single Skill | Look up 112 verified English-accessible international hospitals across 13 Mainland Chinese cities, published municipal fee caps (Zenodo CC-BY-4.0), and medical visa rules via dataset or zero-auth MCP. | Claude Code / OpenAI Codex / Cursor / OpenClaw | 0 | [GitHub](https://github.com/ChinaMedVisit/china-tier3a-imc-healthcare-dataset/tree/main/skills/china-hospital-lookup) |
 
 ### Writing
 
