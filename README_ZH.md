@@ -43,6 +43,7 @@
 
 | 名称 | 类型 | 描述 | 兼容工具 | Stars | 源码 |
 | --- | --- | --- | --- | --- | --- |
+| mockatoo | 单个 Skill | 为本地开发和 Playwright 端到端测试配置托管 Mock OAuth 登录服务（支持 Google、Microsoft、GitHub、Apple、Discord、LinkedIn、X 和 Facebook）。 | All | 2 | [GitHub](https://github.com/mockatoo/connectors/tree/main/skills/mockatoo) |
 | microsoft/skills | Skills 合集 | 微软为使用 Azure SDK 提供的 Skills 合集 | Claude Code / GitHub Copilot / OpenCode | 3.4k | [GitHub](https://github.com/microsoft/skills) |
 | github/awesome-copilot | Skills 合集 | GitHub Copilot 的可复用 Skills，每个 Skill 都有独立目录 | GitHub Copilot | 42.3k | [GitHub](https://github.com/github/awesome-copilot/tree/main/skills) |
 | SkillKit 方法集 | Skills 合集 | 用于调试、测试、规划和团队交接的 Skills | — | 1.6k | [GitHub](https://github.com/rohitg00/skillkit/tree/main/packages/core/src/methodology/packs) |

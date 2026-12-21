@@ -43,6 +43,7 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 
 | Name | Type | Description | Compatible tools | Stars | Source |
 | --- | --- | --- | --- | --- | --- |
+| mockatoo | Single Skill | Set up a hosted mock OAuth provider for Google, Microsoft, GitHub, Apple, Discord, LinkedIn, X, and Facebook in local dev and Playwright E2E tests. | All | 2 | [GitHub](https://github.com/mockatoo/connectors/tree/main/skills/mockatoo) |
 | microsoft/skills | Skills Collection | Microsoft's collection of skills for working with Azure SDKs. | Claude Code / GitHub Copilot / OpenCode | 3.4k | [GitHub](https://github.com/microsoft/skills) |
 | GitHub Awesome Copilot | Skills Collection | Reusable skills for GitHub Copilot, with a separate directory for each skill. | GitHub Copilot | 42.3k | [GitHub](https://github.com/github/awesome-copilot/tree/main/skills) |
 | SkillKit methodology packs | Skills Collection | Skills for debugging, testing, planning, and team handoffs. | — | 1.6k | [GitHub](https://github.com/rohitg00/skillkit/tree/main/packages/core/src/methodology/packs) |
