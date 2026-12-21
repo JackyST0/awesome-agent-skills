@@ -484,6 +484,17 @@
     "url": "https://github.com/huytieu/COG-second-brain"
   },
   {
+    "name": "ai-tutor",
+    "nameZh": "ai-tutor",
+    "desc": "依据资料规划学习与测验，通过权限表确认变更并限制操作",
+    "descEn": "Plan source-grounded study sessions with permission-gated actions",
+    "stars": "514",
+    "platform": "claude",
+    "category": "productivity",
+    "entryType": "single-skill",
+    "url": "https://github.com/lynote-ai/ai-study-agent/tree/main/skills/ai-tutor"
+  },
+  {
     "name": "microsoft/azure-skills",
     "nameZh": "microsoft/azure-skills",
     "desc": "用于 Azure 服务部署、故障排查与运维的 Skills",
