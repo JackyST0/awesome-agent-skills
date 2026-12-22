@@ -135,6 +135,8 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 | heygen-com/hyperframes | Skills Collection | Skills for creating videos from HTML, CSS and GSAP with a coding agent, and migrating Remotion projects. | Claude/Codex/Cursor/Gemini/Copilot/OpenCode | 111.1k | [GitHub](https://github.com/heygen-com/hyperframes/tree/main/skills) |
 | bklit/bklit-ui | Skills Collection | Skills for installing, composing, theming and styling Bklit UI animated chart components in React and React Native apps, migrating Recharts, shadcn/ui charts and TanStack Charts, and naming chart parts. | Cursor / Claude Code | 2.2k | [GitHub](https://github.com/bklit/bklit-ui/tree/main/skills) |
 
+| Tencent/Admuse | Skills Collection | Tencent's open-source ad-creative skill pack: turn a product photo into a high-performing ad video with your agent. 123 samples distilled from winning ads, 119 personas, 10 skills, 80+ effects; tech report on arXiv (2612.28881). | Claude Code/Codex/Cursor | - | [GitHub](https://github.com/Tencent/Admuse) |
+
 ## Contributing
 
 First-party and community projects follow the same rule: the public GitHub repository hosting the skills must have **at least 512 stars**. Add one row to the same category in both READMEs. See the [contribution guide](CONTRIBUTING.md#english) for the `SKILL.md` links to include in your PR.
