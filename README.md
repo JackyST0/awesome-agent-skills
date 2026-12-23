@@ -69,7 +69,7 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 | 100x Engineer Skill | Skills Collection | Plan coding tasks, test the implementation, and formally verify stated properties. Requires the `100x` CLI, Node.js 22+, and Git. | Claude Code / Cursor / OpenAI Codex | 8.4k | [GitHub](https://github.com/DeadInternetStudios/100x-engineer-skill) |
 | cli-printing-press | Skills Collection | Generate Go CLIs, companion skills, and MCP servers from API docs or OpenAPI specs, then review, score, and publish the CLIs. Requires the `cli-printing-press` binary; the standard installer needs Go 1.26.11+ and Node.js/npm. | Claude Code / OpenAI Codex | 5.1k | [GitHub](https://github.com/mvanhorn/cli-printing-press) |
 | cocoindex-code | Single Skill | AST-based semantic code search for coding agents: tree-sitter chunks, embeddings in sqlite-vec from a local model or a cloud provider, incremental re-indexing; `ccc` CLI, agent skill and stdio MCP server. Requires the `ccc` CLI (`uv tool install 'cocoindex-code[full]'`). | Claude Code / OpenAI Codex / Cursor | 3.0k | [GitHub](https://github.com/cocoindex-io/cocoindex-code/tree/main/skills/ccc) |
-| free-llm-apis | Single Skill | Guides users to select an LLM provider with a permanent free tier and configure the API key. | — | — | [GitHub](https://github.com/mnfst/awesome-free-llm-apis/tree/main/free-llm-apis) |
+| free-llm-apis | Single Skill | Guides users to select an LLM provider with a permanent free tier and configure the API key. | All | 15.7k | [GitHub](https://github.com/mnfst/awesome-free-llm-apis/tree/main/free-llm-apis) |
 
 ### Tasks and Productivity
 
