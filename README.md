@@ -134,6 +134,7 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 | algorithmic-art | Single Skill | Algorithmic art generation Skill. | Claude Code | 210.3k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/algorithmic-art) |
 | slack-gif-creator | Single Skill | Slack GIF creator Skill. | Claude | 210.3k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator) |
 | heygen-com/hyperframes | Skills Collection | Skills for creating videos from HTML, CSS and GSAP with a coding agent, and migrating Remotion projects. | Claude/Codex/Cursor/Gemini/Copilot/OpenCode | 111.1k | [GitHub](https://github.com/heygen-com/hyperframes/tree/main/skills) |
+| magic-ui | Single Skill | Select and install Magic UI components in React and check accessibility. | — | 24.4k | [GitHub](https://github.com/magicuidesign/magicui/tree/main/skills/magic-ui) |
 | bklit/bklit-ui | Skills Collection | Skills for installing, composing, theming and styling Bklit UI animated chart components in React and React Native apps, migrating Recharts, shadcn/ui charts and TanStack Charts, and naming chart parts. | Cursor / Claude Code | 2.2k | [GitHub](https://github.com/bklit/bklit-ui/tree/main/skills) |
 
 ## Contributing
