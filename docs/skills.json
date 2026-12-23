@@ -286,6 +286,17 @@
     "url": "https://github.com/cocoindex-io/cocoindex-code/tree/main/skills/ccc"
   },
   {
+    "name": "free-llm-apis",
+    "nameZh": "free-llm-apis",
+    "desc": "引导用户选择提供永久免费额度的 LLM 服务商，并配置 API 密钥",
+    "descEn": "Guides users to select an LLM provider with a permanent free tier and configure the API key",
+    "stars": "15.7k",
+    "platform": "unspecified",
+    "category": "devtools",
+    "entryType": "single-skill",
+    "url": "https://github.com/mnfst/awesome-free-llm-apis/tree/main/free-llm-apis"
+  },
+  {
     "name": "anthropics/skills",
     "nameZh": "anthropics/skills",
     "desc": "Anthropic 的文档处理、设计等 Skills",
