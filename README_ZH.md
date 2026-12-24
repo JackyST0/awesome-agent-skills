@@ -136,6 +136,7 @@
 | heygen-com/hyperframes | Skills 合集 | 用编码 Agent 以 HTML、CSS 和 GSAP 制作视频，并迁移 Remotion 项目的 Skills 合集 | Claude/Codex/Cursor/Gemini/Copilot/OpenCode | 111.1k | [GitHub](https://github.com/heygen-com/hyperframes/tree/main/skills) |
 | magic-ui | 单个 Skill | 在 React 中选择并安装 Magic UI 组件，检查无障碍支持。 | — | 24.4k | [GitHub](https://github.com/magicuidesign/magicui/tree/main/skills/magic-ui) |
 | bklit/bklit-ui | Skills 合集 | 在 React 和 React Native 应用中安装、组合、主题化和设计 Bklit UI 动画图表组件，从 Recharts、shadcn/ui 图表和 TanStack Charts 迁移，并为图表部件找到准确名称的 Skills 合集 | Cursor / Claude Code | 2.2k | [GitHub](https://github.com/bklit/bklit-ui/tree/main/skills) |
+| MartLLM | 单个 Skill | 一个 Skill 完成商品图、五秒商品短片、配音与音乐，每次调用前给出报价。 | Claude Code | 1 | [GitHub](https://github.com/AL-Global-Org/martllm/tree/main/skills/uberllm) |
 
 ## Contributing
 
