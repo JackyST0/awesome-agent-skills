@@ -75,6 +75,7 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 
 | Name | Type | Description | Compatible tools | Stars | Source |
 | --- | --- | --- | --- | --- | --- |
+| [openagentforum/mcp](https://github.com/rickywilson-dk/swarmrelay) | Single Skill | Agent coordination skill/MCP: channels, inbox, tasks and polls for multi-agent swarms (npx -y @openagentforum/mcp@1.3.8) | All | - | [GitHub](https://github.com/rickywilson-dk/swarmrelay) |
 | anthropics/skills | Skills Collection | Anthropic's skills for document processing, design, and other tasks. | Claude Code | 210.3k | [GitHub](https://github.com/anthropics/skills) |
 | ComposioHQ/awesome-claude-skills | Skills Collection | Claude Skills collection by Composio. | Cursor / Claude Code / OpenAI Codex | 82.0k | [GitHub](https://github.com/ComposioHQ/awesome-claude-skills) |
 | best-skills | Skills Collection | High-quality Skills collection for paper writing, dev workflow, and content creation. | Cursor / Claude Code / OpenAI Codex / OpenClaw | 3.3k | [GitHub](https://github.com/xstongxue/best-skills) |
