@@ -94,6 +94,7 @@
 | printing-press-library | Skills 合集 | 600 多个 `pp-*` Skill，每个对应一个非官方 API 客户端 CLI（体育、出行、餐饮、开发工具等），另附一个用于查找合适 Skill 的发现 Skill。每个 Skill 需安装对应的 Go CLI 程序；部分服务需要自己的账号或 API Key | Cursor / Claude Code / OpenAI Codex / OpenClaw | 2.2k | [GitHub](https://github.com/mvanhorn/printing-press-library) |
 | COG-second-brain | Skills 合集 | 自我进化的 Obsidian 第二大脑：49 个 Skill 覆盖头脑风暴记录、每日简报、每周复盘、人脉 CRM 和知识整理，另附 10 个执行与验证 Agent | Cursor / Claude Code / OpenAI Codex / Gemini CLI | 1.6k | [GitHub](https://github.com/huytieu/COG-second-brain) |
 | ai-tutor | 单个 Skill | 依据资料规划学习与测验，通过权限表确认变更并限制操作。 | Claude Code | 514 | [GitHub](https://github.com/lynote-ai/ai-study-agent/tree/main/skills/ai-tutor) |
+| Wondel.ai Skills | Skills 合集 | 67 个 Skill，把知名商业、设计和工程书籍中的方法用到你自己的产品上 | Claude Code / OpenAI Codex / Cursor / GitHub Copilot / Gemini CLI / OpenCode / OpenClaw | 3.8k | [GitHub](https://github.com/wondelai/skills) |
 
 ### 部署运维
 

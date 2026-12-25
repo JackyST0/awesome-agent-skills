@@ -94,6 +94,7 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 | printing-press-library | Skills Collection | Over 600 focused `pp-*` skills, one per unofficial API client CLI (sports, travel, food, dev tools and more), plus a discovery skill that finds the right one. Each skill installs a Go CLI binary; some services need your own account or API key. | Cursor / Claude Code / OpenAI Codex / OpenClaw | 2.2k | [GitHub](https://github.com/mvanhorn/printing-press-library) |
 | COG-second-brain | Skills Collection | Self-evolving Obsidian second brain: 49 skills for braindumps, daily briefs, weekly reviews, a people CRM and knowledge consolidation, plus 10 worker and verifier agents. | Cursor / Claude Code / OpenAI Codex / Gemini CLI | 1.6k | [GitHub](https://github.com/huytieu/COG-second-brain) |
 | ai-tutor | Single Skill | Plan source-grounded study sessions with permission-gated actions. | Claude Code | 514 | [GitHub](https://github.com/lynote-ai/ai-study-agent/tree/main/skills/ai-tutor) |
+| Wondel.ai Skills | Skills Collection | 67 skills that apply methods from well-known business, design and engineering books to your own product. | Claude Code / OpenAI Codex / Cursor / GitHub Copilot / Gemini CLI / OpenCode / OpenClaw | 3.8k | [GitHub](https://github.com/wondelai/skills) |
 
 ### Deployment and Operations
 
