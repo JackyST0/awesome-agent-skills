@@ -31,24 +31,40 @@ function githubSource(cell) {
   }
 }
 
+function bulletSourceEntry(line) {
+  const match = /^-\s+\*{0,2}\[([^\]]+)\]\((https:\/\/github\.com\/[^)\s]+)\)\*{0,2}(?:\s+-\s+.*)?$/.exec(line.trim());
+  if (!match) return null;
+  const url = match[2].replace(/\/$/, '');
+  try {
+    sourceRepository(url);
+  } catch {
+    return null;
+  }
+  return { name: match[1].trim() || url, url, stars: '' };
+}
+
 // When a row breaks the catalog format, fall back to the source link in the last
-// cell, then to a link embedded in the name cell, so a low-star submission cannot
-// dodge the gate with malformed or truncated markdown.
+// cell, a link embedded in the name cell, or the legacy bullet form. This keeps a
+// low-star submission from dodging the gate with malformed markdown.
 function lenientSourceEntries(markdown) {
   const entries = [];
   for (const line of markdown.split(/\r?\n/)) {
     const trimmed = line.trim();
-    if (!trimmed.startsWith('|') || !trimmed.endsWith('|')) continue;
-    const cells = splitTableLine(trimmed).slice(1, -1).map(cell => cell.trim());
-    if (cells.length < 2) continue;
-    let url = cells.length >= 6 ? githubSource(cells[cells.length - 1]) : null;
-    if (!url) url = githubSource(cells[0]);
-    if (!url) continue;
-    entries.push({
-      name: cells[0].replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[`*]/g, '').trim() || url,
-      url,
-      stars: cells.length >= 5 ? cells[cells.length - 2] : '',
-    });
+    if (trimmed.startsWith('|') && trimmed.endsWith('|')) {
+      const cells = splitTableLine(trimmed).slice(1, -1).map(cell => cell.trim());
+      if (cells.length < 2) continue;
+      let url = cells.length >= 6 ? githubSource(cells[cells.length - 1]) : null;
+      if (!url) url = githubSource(cells[0]);
+      if (!url) continue;
+      entries.push({
+        name: cells[0].replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[`*]/g, '').trim() || url,
+        url,
+        stars: cells.length >= 5 ? cells[cells.length - 2] : '',
+      });
+      continue;
+    }
+    const bullet = bulletSourceEntry(trimmed);
+    if (bullet) entries.push(bullet);
   }
   return entries;
 }

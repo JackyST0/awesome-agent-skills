@@ -135,3 +135,10 @@ test('a truncated row keeps its source link from the name cell', () => {
     { name: 'Truncated', url: 'https://github.com/example/truncated', stars: '' },
   ]);
 });
+
+test('a legacy bullet row still exposes its source to the star gate', () => {
+  const legacy = `## Skills by Use Case\n\n### Development and Testing\n\n- **[Legacy](https://github.com/example/legacy/tree/main/skill)** - Old catalog format\n\n### Tasks and Productivity\n### Deployment and Operations\n### Data Processing\n### Writing\n### Design`;
+  assert.deepEqual(lenientSourceEntries(legacy), [
+    { name: 'Legacy', url: 'https://github.com/example/legacy/tree/main/skill', stars: '' },
+  ]);
+});
