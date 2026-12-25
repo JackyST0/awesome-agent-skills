@@ -122,6 +122,7 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 | pdf | Single Skill | Portable document format processing Skill. | Claude Code | 210.3k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/pdf) |
 | pptx | Single Skill | PowerPoint presentation generator Skill. | Claude Code | 210.3k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/pptx) |
 | xlsx | Single Skill | Excel spreadsheet processing Skill. | Claude Code | 210.3k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/xlsx) |
+- **[neougc/agent-skills](https://github.com/neougc/agent-skills)** - MIT Agent Skills for planning short-form video ad scripts, checking live 15-model video pricing (no API key required), and running quote-guarded shot-by-shot video remakes.
 
 ### Design
 
