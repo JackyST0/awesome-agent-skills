@@ -111,6 +111,7 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 | jiangshan-atlas | Single Skill | Interactive Chinese historical atlas Skill for locating ancient places, classical poems, and figure trajectories. | All | 11.0k | [GitHub](https://github.com/DeanChensj/jiangshan-map/tree/main/skills/jiangshan-atlas) |
 | ava | Single Skill | Analyze files and databases, reuse business definitions, verify calculations, and generate interactive charts. | Claude Code / OpenAI Codex | 1.7k | [GitHub](https://github.com/antvis/AVA/tree/ai/skills/ava) |
 | alphasift | Single Skill | Screen and rank stocks across seven markets and evaluate saved screening results. | Cursor / Claude Code / OpenAI Codex / OpenClaw | 796 | [GitHub](https://github.com/ZhuLinsen/alphasift) |
+| pid-tuning | Single Skill | Compare PID response logs and check gain changes against bounds and step limits with Python 3.10+. | OpenAI Codex | 932 | [GitHub](https://github.com/KINGSTON-115/llm-pid-tuner/tree/dev/skills/pid-tuning) |
 
 ### Writing
 

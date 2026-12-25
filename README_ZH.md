@@ -111,6 +111,7 @@
 | jiangshan-atlas | 单个 Skill | 中国历史地图与古诗地名、人物轨迹定位可视化 Skill | All | 11.0k | [GitHub](https://github.com/DeanChensj/jiangshan-map/tree/main/skills/jiangshan-atlas) |
 | ava | 单个 Skill | 连接文件和数据库，复用业务口径，核对查询结果并生成交互图表 | Claude Code / OpenAI Codex | 1.7k | [GitHub](https://github.com/antvis/AVA/tree/ai/skills/ava) |
 | alphasift | 单个 Skill | 按策略筛选七个市场的股票并排序，评估已保存的筛选结果 | Cursor / Claude Code / OpenAI Codex / OpenClaw | 796 | [GitHub](https://github.com/ZhuLinsen/alphasift) |
+| pid-tuning | 单个 Skill | 用 Python 3.10+ 对比 PID 响应日志，检查增益调整是否超出指定范围或单步变化上限。 | OpenAI Codex | 932 | [GitHub](https://github.com/KINGSTON-115/llm-pid-tuner/tree/dev/skills/pid-tuning) |
 
 ### 写作
 
