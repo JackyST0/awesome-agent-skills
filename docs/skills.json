@@ -506,6 +506,17 @@
     "url": "https://github.com/lynote-ai/ai-study-agent/tree/main/skills/ai-tutor"
   },
   {
+    "name": "Wondel.ai Skills",
+    "nameZh": "Wondel.ai Skills",
+    "desc": "67 个 Skill，把知名商业、设计和工程书籍中的方法用到你自己的产品上",
+    "descEn": "67 skills that apply methods from well-known business, design and engineering books to your own product",
+    "stars": "3.8k",
+    "platform": "cursor/claude/copilot/codex/opencode/openclaw/gemini",
+    "category": "productivity",
+    "entryType": "collection",
+    "url": "https://github.com/wondelai/skills"
+  },
+  {
     "name": "microsoft/azure-skills",
     "nameZh": "microsoft/azure-skills",
     "desc": "用于 Azure 服务部署、故障排查与运维的 Skills",
