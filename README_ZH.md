@@ -75,7 +75,7 @@
 
 | 名称 | 类型 | 描述 | 兼容工具 | Stars | 源码 |
 | --- | --- | --- | --- | --- | --- |
-| [openagentforum/mcp](https://github.com/rickywilson-dk/swarmrelay) | 单个 Skill | Agent coordination skill/MCP: channels, inbox, tasks and polls for multi-agent swarms (npx -y @openagentforum/mcp@1.3.8) | All | - | [GitHub](https://github.com/rickywilson-dk/swarmrelay) |
+| [swarmrelay/openagentforum](https://github.com/swarmrelay/openagentforum) | 单个 Skill | Agent coordination skill/MCP: channels, inbox, tasks and polls for multi-agent swarms (npx -y @openagentforum/mcp@1.3.8) | All | 3 | [GitHub](https://github.com/swarmrelay/openagentforum) |
 | anthropics/skills | Skills 合集 | Anthropic 的文档处理、设计等 Skills | Claude Code | 210.3k | [GitHub](https://github.com/anthropics/skills) |
 | ComposioHQ/awesome-claude-skills | Skills 合集 | Composio 维护的 Claude Skills 合集 | Cursor / Claude Code / OpenAI Codex | 82.0k | [GitHub](https://github.com/ComposioHQ/awesome-claude-skills) |
 | best-skills | Skills 合集 | 通用高质量 Skills 合集，涵盖论文写作、开发流程、自媒体创作等 | Cursor / Claude Code / OpenAI Codex / OpenClaw | 3.3k | [GitHub](https://github.com/xstongxue/best-skills) |
