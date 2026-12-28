@@ -70,6 +70,7 @@
 | cli-printing-press | Skills 合集 | 根据 API 文档或 OpenAPI 规范生成 Go CLI、配套 Skill 和 MCP 服务器，并对生成的 CLI 进行审查、评分和发布。运行需 `cli-printing-press` 程序；标准安装需 Go 1.26.11+ 和 Node.js/npm | Claude Code / OpenAI Codex | 5.1k | [GitHub](https://github.com/mvanhorn/cli-printing-press) |
 | cocoindex-code | 单个 Skill | 面向编码 Agent 的 AST 语义代码搜索：用 tree-sitter 按语法切块，嵌入向量由本地模型或云端模型生成并存入 sqlite-vec，增量重建索引；提供 `ccc` 命令行、Agent Skill 和 stdio MCP 服务器。需安装 `ccc` CLI（`uv tool install 'cocoindex-code[full]'`） | Claude Code / OpenAI Codex / Cursor | 3.0k | [GitHub](https://github.com/cocoindex-io/cocoindex-code/tree/main/skills/ccc) |
 | free-llm-apis | 单个 Skill | 引导用户选择提供永久免费额度的 LLM 服务商，并配置 API 密钥 | — | 15.7k | [GitHub](https://github.com/mnfst/awesome-free-llm-apis/tree/main/free-llm-apis) |
+| fixlane-security | 单个 Skill | 通过公开的 Fixlane Streamable HTTP MCP 服务检查本机开发软件与浏览器是否存在已知 CVE 或恶意包安全事件，并返回经审核的修复步骤（只读、免鉴权） | Claude Code / Cursor / OpenAI Codex / ChatGPT | 0 | [GitHub](https://github.com/lightsmite/fixlane-plugin) |
 
 ### 任务与效率
 
@@ -95,6 +96,7 @@
 | COG-second-brain | Skills 合集 | 自我进化的 Obsidian 第二大脑：49 个 Skill 覆盖头脑风暴记录、每日简报、每周复盘、人脉 CRM 和知识整理，另附 10 个执行与验证 Agent | Cursor / Claude Code / OpenAI Codex / Gemini CLI | 1.6k | [GitHub](https://github.com/huytieu/COG-second-brain) |
 | ai-tutor | 单个 Skill | 依据资料规划学习与测验，通过权限表确认变更并限制操作。 | Claude Code | 514 | [GitHub](https://github.com/lynote-ai/ai-study-agent/tree/main/skills/ai-tutor) |
 | Wondel.ai Skills | Skills 合集 | 67 个 Skill，把知名商业、设计和工程书籍中的方法用到你自己的产品上 | Claude Code / OpenAI Codex / Cursor / GitHub Copilot / Gemini CLI / OpenCode / OpenClaw | 3.8k | [GitHub](https://github.com/wondelai/skills) |
+| jobrona | 单个 Skill | 通过远程 Jobrona MCP 服务按技能、岗位、国家、薪资和远程条件检索 800 万+ 雇主直招职位、匹配简历并查询薪资基准（公开检索 + OAuth 2.1） | Claude Code / Cursor / OpenAI Codex / ChatGPT | 0 | [GitHub](https://github.com/lightsmite/jobrona-mcp) |
 
 ### 部署运维
 
@@ -112,6 +114,7 @@
 | jiangshan-atlas | 单个 Skill | 中国历史地图与古诗地名、人物轨迹定位可视化 Skill | All | 11.0k | [GitHub](https://github.com/DeanChensj/jiangshan-map/tree/main/skills/jiangshan-atlas) |
 | ava | 单个 Skill | 连接文件和数据库，复用业务口径，核对查询结果并生成交互图表 | Claude Code / OpenAI Codex | 1.7k | [GitHub](https://github.com/antvis/AVA/tree/ai/skills/ava) |
 | alphasift | 单个 Skill | 按策略筛选七个市场的股票并排序，评估已保存的筛选结果 | Cursor / Claude Code / OpenAI Codex / OpenClaw | 796 | [GitHub](https://github.com/ZhuLinsen/alphasift) |
+| ygift-telegram-gifts | 单个 Skill | 通过公开只读的 YGift MCP 服务查询 Telegram 收藏礼物估值（Stars/TON/USD）、属性稀有度、历史价格、近期成交与最低挂单 | Claude Code / Cursor / OpenAI Codex / ChatGPT | 0 | [GitHub](https://github.com/lightsmite/giftchecker-mcp) |
 
 ### 写作
 
