@@ -70,6 +70,7 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 | cli-printing-press | Skills Collection | Generate Go CLIs, companion skills, and MCP servers from API docs or OpenAPI specs, then review, score, and publish the CLIs. Requires the `cli-printing-press` binary; the standard installer needs Go 1.26.11+ and Node.js/npm. | Claude Code / OpenAI Codex | 5.1k | [GitHub](https://github.com/mvanhorn/cli-printing-press) |
 | cocoindex-code | Single Skill | AST-based semantic code search for coding agents: tree-sitter chunks, embeddings in sqlite-vec from a local model or a cloud provider, incremental re-indexing; `ccc` CLI, agent skill and stdio MCP server. Requires the `ccc` CLI (`uv tool install 'cocoindex-code[full]'`). | Claude Code / OpenAI Codex / Cursor | 3.0k | [GitHub](https://github.com/cocoindex-io/cocoindex-code/tree/main/skills/ccc) |
 | free-llm-apis | Single Skill | Guides users to select an LLM provider with a permanent free tier and configure the API key. | — | 15.7k | [GitHub](https://github.com/mnfst/awesome-free-llm-apis/tree/main/free-llm-apis) |
+| fixlane-security | Single Skill | Check installed developer software and browsers against reviewed CVE and malicious-package security incidents via the public Fixlane Streamable HTTP MCP server (read-only, no auth). | Claude Code / Cursor / OpenAI Codex / ChatGPT | 0 | [GitHub](https://github.com/lightsmite/fixlane-plugin) |
 
 ### Tasks and Productivity
 
@@ -95,6 +96,7 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 | COG-second-brain | Skills Collection | Self-evolving Obsidian second brain: 49 skills for braindumps, daily briefs, weekly reviews, a people CRM and knowledge consolidation, plus 10 worker and verifier agents. | Cursor / Claude Code / OpenAI Codex / Gemini CLI | 1.6k | [GitHub](https://github.com/huytieu/COG-second-brain) |
 | ai-tutor | Single Skill | Plan source-grounded study sessions with permission-gated actions. | Claude Code | 514 | [GitHub](https://github.com/lynote-ai/ai-study-agent/tree/main/skills/ai-tutor) |
 | Wondel.ai Skills | Skills Collection | 67 skills that apply methods from well-known business, design and engineering books to your own product. | Claude Code / OpenAI Codex / Cursor / GitHub Copilot / Gemini CLI / OpenCode / OpenClaw | 3.8k | [GitHub](https://github.com/wondelai/skills) |
+| jobrona | Single Skill | Search 8M+ live employer ATS jobs by skill, role, country, salary and remote filters, match resumes, and inspect salary benchmarks via the remote Jobrona MCP server (public search + OAuth 2.1). | Claude Code / Cursor / OpenAI Codex / ChatGPT | 0 | [GitHub](https://github.com/lightsmite/jobrona-mcp) |
 
 ### Deployment and Operations
 
@@ -112,6 +114,7 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 | jiangshan-atlas | Single Skill | Interactive Chinese historical atlas Skill for locating ancient places, classical poems, and figure trajectories. | All | 11.0k | [GitHub](https://github.com/DeanChensj/jiangshan-map/tree/main/skills/jiangshan-atlas) |
 | ava | Single Skill | Analyze files and databases, reuse business definitions, verify calculations, and generate interactive charts. | Claude Code / OpenAI Codex | 1.7k | [GitHub](https://github.com/antvis/AVA/tree/ai/skills/ava) |
 | alphasift | Single Skill | Screen and rank stocks across seven markets and evaluate saved screening results. | Cursor / Claude Code / OpenAI Codex / OpenClaw | 796 | [GitHub](https://github.com/ZhuLinsen/alphasift) |
+| ygift-telegram-gifts | Single Skill | Look up Telegram collectible gift valuations (Stars, TON, USD), trait rarity, price history, recent sales, market movers and cheapest listings via the public read-only YGift MCP server. | Claude Code / Cursor / OpenAI Codex / ChatGPT | 0 | [GitHub](https://github.com/lightsmite/giftchecker-mcp) |
 
 ### Writing
 
