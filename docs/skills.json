@@ -594,6 +594,17 @@
     "url": "https://github.com/ZhuLinsen/alphasift"
   },
   {
+    "name": "pid-tuning",
+    "nameZh": "pid-tuning",
+    "desc": "用 Python 3.10+ 对比 PID 响应日志，检查增益调整是否超出指定范围或单步变化上限",
+    "descEn": "Compare PID response logs and check gain changes against bounds and step limits with Python 3.10+",
+    "stars": "932",
+    "platform": "unspecified",
+    "category": "data",
+    "entryType": "single-skill",
+    "url": "https://github.com/KINGSTON-115/llm-pid-tuner/tree/dev/skills/pid-tuning"
+  },
+  {
     "name": "doc-coauthoring",
     "nameZh": "doc-coauthoring",
     "desc": "文档协作撰写 Skill",
