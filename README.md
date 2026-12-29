@@ -138,6 +138,7 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 | heygen-com/hyperframes | Skills Collection | Skills for creating videos from HTML, CSS and GSAP with a coding agent, and migrating Remotion projects. | Claude/Codex/Cursor/Gemini/Copilot/OpenCode | 115.1k | [GitHub](https://github.com/heygen-com/hyperframes/tree/main/skills) |
 | magic-ui | Single Skill | Select and install Magic UI components in React and check accessibility. | — | 24.6k | [GitHub](https://github.com/magicuidesign/magicui/tree/main/skills/magic-ui) |
 | bklit/bklit-ui | Skills Collection | Skills for installing, composing, theming and styling Bklit UI animated chart components in React and React Native apps, migrating Recharts, shadcn/ui charts and TanStack Charts, and naming chart parts. | Cursor / Claude Code | 2.3k | [GitHub](https://github.com/bklit/bklit-ui/tree/main/skills) |
+| luroa-ko-drama-shorts-skill | Single Skill | Validate multi-shot 9:16 shorts, anime series, and 3D cartoon storyboard specs (4-15s native audio, 8 ratios) and connect to Luroa OpenAPI 3.1 / Remote MCP. | Claude Code / OpenAI Codex / Gemini CLI / Cursor | 0 | [GitHub](https://github.com/ck1387/luroa-ko-drama-shorts-skill) |
 
 ## Contributing
 

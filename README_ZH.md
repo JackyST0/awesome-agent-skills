@@ -138,6 +138,7 @@
 | heygen-com/hyperframes | Skills 合集 | 用编码 Agent 以 HTML、CSS 和 GSAP 制作视频，并迁移 Remotion 项目的 Skills 合集 | Claude/Codex/Cursor/Gemini/Copilot/OpenCode | 115.1k | [GitHub](https://github.com/heygen-com/hyperframes/tree/main/skills) |
 | magic-ui | 单个 Skill | 在 React 中选择并安装 Magic UI 组件，检查无障碍支持。 | — | 24.6k | [GitHub](https://github.com/magicuidesign/magicui/tree/main/skills/magic-ui) |
 | bklit/bklit-ui | Skills 合集 | 在 React 和 React Native 应用中安装、组合、主题化和设计 Bklit UI 动画图表组件，从 Recharts、shadcn/ui 图表和 TanStack Charts 迁移，并为图表部件找到准确名称的 Skills 合集 | Cursor / Claude Code | 2.3k | [GitHub](https://github.com/bklit/bklit-ui/tree/main/skills) |
+| luroa-ko-drama-shorts-skill | 单个 Skill | 校验 9:16 竖屏短剧、动漫分集与 3D 卡通多镜头分镜规格（4-15 秒原生音频、8 画幅）并接入 Luroa OpenAPI 3.1 / 远端 MCP。 | Claude Code / OpenAI Codex / Gemini CLI / Cursor | 0 | [GitHub](https://github.com/ck1387/luroa-ko-drama-shorts-skill) |
 
 ## Contributing
 
