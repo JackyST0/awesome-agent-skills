@@ -113,6 +113,7 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 | ava | Single Skill | Analyze files and databases, reuse business definitions, verify calculations, and generate interactive charts. | Claude Code / OpenAI Codex | 1.8k | [GitHub](https://github.com/antvis/AVA/tree/ai/skills/ava) |
 | alphasift | Single Skill | Screen and rank stocks across seven markets and evaluate saved screening results. | Cursor / Claude Code / OpenAI Codex / OpenClaw | 844 | [GitHub](https://github.com/ZhuLinsen/alphasift) |
 | pid-tuning | Single Skill | Compare PID response logs and check gain changes against bounds and step limits with Python 3.10+. | — | 934 | [GitHub](https://github.com/KINGSTON-115/llm-pid-tuner/tree/dev/skills/pid-tuning) |
+| hk-property-search | Single Skill | Live Hong Kong real estate search (360+ official new launches & 100k+ residential resale/rental listings) via free text-only API with school net & MTR filters. | Claude Code / OpenAI Codex / Cursor / OpenClaw | 0 | [GitHub](https://github.com/suhuaiyyyy/hk-property-search) |
 
 ### Writing
 
