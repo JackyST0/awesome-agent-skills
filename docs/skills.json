@@ -768,5 +768,16 @@
     "category": "design",
     "entryType": "collection",
     "url": "https://github.com/bklit/bklit-ui/tree/main/skills"
+  },
+  {
+    "name": "fournarin/claymation",
+    "nameZh": "fournarin/claymation",
+    "desc": "用 Three.js 代码制作粘土定格动画风格的 3D 场景、循环动画、网页和小游戏",
+    "descEn": "Make 3D scenes, loops, web pages and small games that look like stop-motion clay, sculpted in code with Three.js",
+    "stars": "513",
+    "platform": "cursor/claude/codex",
+    "category": "design",
+    "entryType": "single-skill",
+    "url": "https://github.com/fournarin/claymation/tree/main/skills/claymation"
   }
 ]
