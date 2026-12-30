@@ -132,6 +132,7 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 | frontend-design | Single Skill | Frontend UI design Skill. | Claude Code | 212.9k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/frontend-design) |
 | brand-guidelines | Single Skill | Brand design guidelines Skill. | Claude Code | 212.9k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/brand-guidelines) |
 | canvas-design | Single Skill | Canvas design Skill. | Claude Code | 212.9k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/canvas-design) |
+| gikyapi-skills | Skills Collection | 26 MIT-licensed AI video, image, music & 3D generation skills (Seedance 2.5, Kling 4.0, Sora 2, Veo 3.1, Nano Banana 3, Suno) for Giky API. | Claude Code, Cursor, Codex | — | [GitHub](https://github.com/GikyAPI/gikyapi-skills) |
 | theme-factory | Single Skill | Theme style factory Skill. | Claude Code | 212.9k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/theme-factory) |
 | algorithmic-art | Single Skill | Algorithmic art generation Skill. | Claude Code | 212.9k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/algorithmic-art) |
 | slack-gif-creator | Single Skill | Slack GIF creator Skill. | Claude | 212.9k | [GitHub](https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator) |
