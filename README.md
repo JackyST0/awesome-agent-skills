@@ -113,6 +113,7 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 | ava | Single Skill | Analyze files and databases, reuse business definitions, verify calculations, and generate interactive charts. | Claude Code / OpenAI Codex | 1.8k | [GitHub](https://github.com/antvis/AVA/tree/ai/skills/ava) |
 | alphasift | Single Skill | Screen and rank stocks across seven markets and evaluate saved screening results. | Cursor / Claude Code / OpenAI Codex / OpenClaw | 844 | [GitHub](https://github.com/ZhuLinsen/alphasift) |
 | pid-tuning | Single Skill | Compare PID response logs and check gain changes against bounds and step limits with Python 3.10+. | — | 934 | [GitHub](https://github.com/KINGSTON-115/llm-pid-tuner/tree/dev/skills/pid-tuning) |
+| picgrep | Single Skill | Search, count, and filter local images and screenshots with object detection, spatial relations, OCR regex, CLIP/SigLIP 2, and labeled contact sheets. | Claude Code / OpenAI Codex / Gemini CLI / Cursor / Pi | 1 | [GitHub](https://github.com/sunmodza/picgrep/tree/main/.agents/skills/picgrep) |
 
 ### Writing
 
