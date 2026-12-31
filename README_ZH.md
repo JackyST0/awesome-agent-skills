@@ -139,6 +139,7 @@
 | magic-ui | 单个 Skill | 在 React 中选择并安装 Magic UI 组件，检查无障碍支持。 | — | 24.6k | [GitHub](https://github.com/magicuidesign/magicui/tree/main/skills/magic-ui) |
 | bklit/bklit-ui | Skills 合集 | 在 React 和 React Native 应用中安装、组合、主题化和设计 Bklit UI 动画图表组件，从 Recharts、shadcn/ui 图表和 TanStack Charts 迁移，并为图表部件找到准确名称的 Skills 合集 | Cursor / Claude Code | 2.3k | [GitHub](https://github.com/bklit/bklit-ui/tree/main/skills) |
 | fournarin/claymation | 单个 Skill | 用 Three.js 代码制作粘土定格动画风格的 3D 场景、循环动画、网页和小游戏 | Claude Code / OpenAI Codex / Cursor | 513 | [GitHub](https://github.com/fournarin/claymation/tree/main/skills/claymation) |
+| iart-ai/motion-skills | Skills 合集 | 用编码 Agent 制作动效和视频的 Skills 合集：文字动画、图表动画、讲解视频、字幕条和 Remotion | Claude Code / OpenAI Codex / Cursor / Gemini CLI | 4.0k | [GitHub](https://github.com/iart-ai/motion-skills/tree/main/skills) |
 
 ## Contributing
 
