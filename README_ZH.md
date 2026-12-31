@@ -70,6 +70,7 @@
 | cli-printing-press | Skills 合集 | 根据 API 文档或 OpenAPI 规范生成 Go CLI、配套 Skill 和 MCP 服务器，并对生成的 CLI 进行审查、评分和发布。运行需 `cli-printing-press` 程序；标准安装需 Go 1.26.11+ 和 Node.js/npm | Claude Code / OpenAI Codex | 5.2k | [GitHub](https://github.com/mvanhorn/cli-printing-press) |
 | cocoindex-code | 单个 Skill | 面向编码 Agent 的 AST 语义代码搜索：用 tree-sitter 按语法切块，嵌入向量由本地模型或云端模型生成并存入 sqlite-vec，增量重建索引；提供 `ccc` 命令行、Agent Skill 和 stdio MCP 服务器。需安装 `ccc` CLI（`uv tool install 'cocoindex-code[full]'`） | Claude Code / OpenAI Codex / Cursor | 3.0k | [GitHub](https://github.com/cocoindex-io/cocoindex-code/tree/main/skills/ccc) |
 | free-llm-apis | 单个 Skill | 引导用户选择提供永久免费额度的 LLM 服务商，并配置 API 密钥 | — | 16.0k | [GitHub](https://github.com/mnfst/awesome-free-llm-apis/tree/main/free-llm-apis) |
+| ward-audit | 单个 Skill | 面向 Claude Code 与 Codex 本地会话日志的只读安全审计：检测敏感文件访问、密钥泄露、破坏性命令与网络调用，零遥测。需安装 `ward` CLI（`brew install whereisdw/ward/ward`） | Claude Code / OpenAI Codex | 2 | [GitHub](https://github.com/whereisdw/ward/tree/main/skills/ward-audit) |
 
 ### 任务与效率
 
