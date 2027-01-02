@@ -113,6 +113,7 @@ Choose a section by what you want to do. **Type** distinguishes a single skill f
 | ava | Single Skill | Analyze files and databases, reuse business definitions, verify calculations, and generate interactive charts. | Claude Code / OpenAI Codex | 1.8k | [GitHub](https://github.com/antvis/AVA/tree/ai/skills/ava) |
 | alphasift | Single Skill | Screen and rank stocks across seven markets and evaluate saved screening results. | Cursor / Claude Code / OpenAI Codex / OpenClaw | 844 | [GitHub](https://github.com/ZhuLinsen/alphasift) |
 | pid-tuning | Single Skill | Compare PID response logs and check gain changes against bounds and step limits with Python 3.10+. | — | 934 | [GitHub](https://github.com/KINGSTON-115/llm-pid-tuner/tree/dev/skills/pid-tuning) |
+| google-maps-scraper | Single Skill | Save Google Maps business listings to a CSV with phones, websites, emails and social links. Needs Python 3.9+, Chrome and a clone of the kit. | Cursor / Claude Code / OpenAI Codex | 3.0k | [GitHub](https://github.com/Mahanaicoach/google-maps-scraper-kit/tree/master/.claude/skills/google-maps-scraper) |
 
 ### Writing
 
