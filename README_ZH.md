@@ -113,6 +113,7 @@
 | ava | 单个 Skill | 连接文件和数据库，复用业务口径，核对查询结果并生成交互图表 | Claude Code / OpenAI Codex | 1.8k | [GitHub](https://github.com/antvis/AVA/tree/ai/skills/ava) |
 | alphasift | 单个 Skill | 按策略筛选七个市场的股票并排序，评估已保存的筛选结果 | Cursor / Claude Code / OpenAI Codex / OpenClaw | 844 | [GitHub](https://github.com/ZhuLinsen/alphasift) |
 | pid-tuning | 单个 Skill | 用 Python 3.10+ 对比 PID 响应日志，检查增益调整是否超出指定范围或单步变化上限。 | — | 934 | [GitHub](https://github.com/KINGSTON-115/llm-pid-tuner/tree/dev/skills/pid-tuning) |
+| google-maps-scraper | 单个 Skill | 将 Google 地图商家信息保存为 CSV，含电话、网站、邮箱和社交链接；需要 Python 3.9+、Chrome，并克隆该工具仓库 | Cursor / Claude Code / OpenAI Codex | 3.0k | [GitHub](https://github.com/Mahanaicoach/google-maps-scraper-kit/tree/master/.claude/skills/google-maps-scraper) |
 
 ### 写作
 
